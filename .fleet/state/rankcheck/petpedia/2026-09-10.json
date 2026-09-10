@@ -1,0 +1,108 @@
+{
+  "site": "petpedia",
+  "domain": "pet.tipspedia.kr",
+  "checkedAt": "2026-09-10T22:46:38.160Z",
+  "engine": "naver",
+  "results": [
+    {
+      "keyword": "강아지",
+      "hit": false
+    },
+    {
+      "keyword": "고양이",
+      "hit": false
+    },
+    {
+      "keyword": "반려견",
+      "hit": false
+    },
+    {
+      "keyword": "반려묘",
+      "hit": false
+    },
+    {
+      "keyword": "사료",
+      "hit": false
+    },
+    {
+      "keyword": "습식사료",
+      "hit": false
+    },
+    {
+      "keyword": "건사료",
+      "hit": false
+    },
+    {
+      "keyword": "화식",
+      "hit": false
+    },
+    {
+      "keyword": "강아지사료추천",
+      "hit": false
+    },
+    {
+      "keyword": "고양이사료추천",
+      "hit": false
+    },
+    {
+      "keyword": "사료성분",
+      "hit": false
+    },
+    {
+      "keyword": "사료알레르기",
+      "hit": false
+    },
+    {
+      "keyword": "기호성",
+      "hit": false
+    },
+    {
+      "keyword": "간식",
+      "hit": false
+    },
+    {
+      "keyword": "덴탈껌",
+      "hit": false
+    },
+    {
+      "keyword": "영양제",
+      "hit": false
+    },
+    {
+      "keyword": "관절영양제",
+      "hit": false
+    },
+    {
+      "keyword": "눈영양제",
+      "hit": false
+    },
+    {
+      "keyword": "유산균",
+      "hit": false
+    },
+    {
+      "keyword": "슬개골탈구",
+      "hit": false
+    },
+    {
+      "keyword": "관절염",
+      "hit": false
+    },
+    {
+      "keyword": "피부병",
+      "hit": false
+    },
+    {
+      "keyword": "아토피",
+      "hit": false
+    },
+    {
+      "keyword": "귀청소",
+      "hit": false
+    },
+    {
+      "keyword": "치석",
+      "hit": false
+    }
+  ]
+}
