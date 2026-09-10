@@ -1,0 +1,268 @@
+{
+  "site": "petpedia",
+  "label": "펫피디아",
+  "domain": "pet.tipspedia.kr",
+  "repo": "playskang-svg/pet-tipspedia",
+  "type": "publish",
+  "createdAt": "2026-09-10T22:48:40.670Z",
+  "updatedAt": "2026-09-10T22:48:40.671Z",
+  "createdBy": "actions/34538989287",
+  "titles": [
+    {
+      "keyword": "인플루엔자예방접종",
+      "volume": 1410,
+      "grade": "1위가능",
+      "title": "인플루엔자예방접종, 입양 전에 알아야 할 성격과 관리 비용",
+      "hook": "연간 관리비·성향",
+      "intent": "입양 후 후회하지 않으려는 독자",
+      "alternatives": [
+        "인플루엔자예방접종, 오래 함께하려면 챙길 생활 관리 포인트",
+        "인플루엔자예방접종, 잘 걸리는 질환과 미리 볼 검진 항목"
+      ]
+    },
+    {
+      "keyword": "토이푸들수명",
+      "volume": 1400,
+      "grade": "1위가능",
+      "title": "토이푸들수명, 지켜봐도 되는 경우와 바로 병원 갈 신호",
+      "hook": "응급 신호 구분",
+      "intent": "불안한 보호자",
+      "alternatives": [
+        "토이푸들수명, 병원 가기 전 적어두면 진료가 빨라지는 것",
+        "토이푸들수명, 나이·품종별로 의심해볼 원인 정리"
+      ]
+    },
+    {
+      "keyword": "강아지치석스프레이",
+      "volume": 1400,
+      "grade": "상위가능",
+      "title": "강아지치석스프레이, 입양 전에 알아야 할 성격과 관리 비용",
+      "hook": "연간 관리비·성향",
+      "intent": "입양 후 후회하지 않으려는 독자",
+      "alternatives": [
+        "강아지치석스프레이, 오래 함께하려면 챙길 생활 관리 포인트",
+        "강아지치석스프레이, 잘 걸리는 질환과 미리 볼 검진 항목"
+      ]
+    },
+    {
+      "keyword": "개사료20KG",
+      "volume": 1430,
+      "grade": "상위가능",
+      "title": "개사료20KG, 성분표 앞 다섯 줄로 가려내는 기준",
+      "hook": "원재료 표기 순서 읽는 법",
+      "intent": "사료를 고르는 보호자",
+      "alternatives": [
+        "개사료20KG, 바꿀 때 탈 안 나게 섞는 비율과 기간",
+        "개사료20KG, 나이·체중별 급여량 계산해보기"
+      ]
+    },
+    {
+      "keyword": "폐렴예방접종가격",
+      "volume": 1350,
+      "grade": "1위가능",
+      "title": "폐렴예방접종가격, 잘 걸리는 질환과 미리 볼 검진 항목",
+      "hook": "품종 호발 질환",
+      "intent": "입양했거나 입양을 고민하는 보호자",
+      "alternatives": [
+        "폐렴예방접종가격, 입양 전에 알아야 할 성격과 관리 비용",
+        "폐렴예방접종가격, 오래 함께하려면 챙길 생활 관리 포인트"
+      ]
+    },
+    {
+      "keyword": "강아지가수분해간식",
+      "volume": 1330,
+      "grade": "상위가능",
+      "title": "강아지가수분해간식, 바꿀 때 탈 안 나게 섞는 비율과 기간",
+      "hook": "사료 전환 단계",
+      "intent": "사료 교체 후 설사가 걱정되는 보호자",
+      "alternatives": [
+        "강아지가수분해간식, 성분표 앞 다섯 줄로 가려내는 기준",
+        "강아지가수분해간식, 나이·체중별 급여량 계산해보기"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-09-10T22:48:36.424Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "인플루엔자예방접종",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8261485292",
+          "name": "마망수유일지 쌍둥이수유일지 신생아수유일지 내맘대로속지바꾸는 다이어리수유일지 모듈러다이어리 칸이큰수유일지 칸이넓은수유일지 maman",
+          "price": 15900,
+          "priceFormatted": "15,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/wpYW3RqNk23K8EtrwntCmEp6idUBXdowBzuL1bv5MmcYiTOIUlPZPYrqaZN6glg7bPiOqgp1a-jmi9mRgJUJjPmyr6F8SJIqgsw-qYhPuggVQUDE0Gm7316bCrJYaSzYZO2E14F5veJehLhmoQ3bVUHitc6HGK-uyUEUqFNLZ2Xq4kXeVXGnOzNoci7bgGk17cotgDJ96gOr5MVJ19clVgkR_7V9UxDaUvKfA-CVeTAUTS2Dq_BRUFzjgzeaVGQxps5Rf2UJ4Onw2XDEbSgVAoP-c63gBaC9OlEDSbLcIjItTx6NNzX4jW4sQc81EYNC1q2sxgXPdbfb0B_ecLpQyerK0oxfRVBtQRrBMAVHggMJbBEvfuEmDRLjvN9K5qiX-WHk8yXaPpZF68Sj3HduHZOhj5ZbUJ4pTwdKgF15EJhtIb9MPE2lkXg71fDbtQ-shiGliY7b7ATMH9YHIWEEyaTjf1zQ39xZWDu0BX6ikEuoLPJT93ERR_EA0YeanzNIuJ31J3OAzMB0L4jSJmVIlXDhBpngHvzfNo032mIwk9xyg-ZmTez1",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8261485292&itemId=23800061586&vendorItemId=90823990480&traceid=V0-153-e238a1ff6fd392fe&requestid=20260911074836159155289962&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-10T22:48:37.327Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "토이푸들수명",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "6990589299",
+          "name": "네이처타임즈 부들푸들 후드 강아지 봉제인형 + 강아지 키링 랜덤발송, 20cm, 와인베이지, 1세트",
+          "price": 13100,
+          "priceFormatted": "13,100원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/_ZzI1m5emn1x-wu4_Tiu7DkdBGeqyY11Wa1XPlJju9_mEFBS2ceFRNSGqqVe3FymXqNUqiInrPJ3qG6AnZtzlNiAx7NKs7uXDeQmrZgb53ZPzcRFpGWYaX99tAtw8t-zah21awQOVanC10GINQzoWDpBYtNfzdTumocHXIeM7zt843XY7FuKWpppx2MVoWCdyEK23qoV_sFoGyFl9UlKsZv3AlUFX_SrdHuTnEL5bZ9ayhau4RPTuHnR8AbnUivbEIOPzPySWv59h-pPXgBdMuK0G52J8IHVY13G1TWPO7lhePWFwKyj-ha7Bdc0t2mzY7fk8LOf9nmRmH_bIVcXzTxXqOnhZsFrTNuL_Z6okGK5wZbK2H8PpAEVpk8gSbAe0OyXCRwBlyKTgtMVq8XfLoLkqDVllcFJlPi-F51STcohBQAAlGsX_GjlUwQUqmgxdo_Ves1dcsHM3P2mVq3p8_uMixsyvmMPzqvnjhE1iEy7-W6qqpoROk3p1HdACf-E-lWNW81rYE4kdd5BnbA6TQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=6990589299&itemId=17108293185&vendorItemId=84282015277&traceid=V0-153-beb5d98e258237af&clickBeacon=c2889ba0-ad69-11f1-9888-646803d8317d%7E3&requestid=20260911074837139076631514&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9216346792",
+          "name": "[푸들나무] 뽀송애니멀 바스락 터그놀이",
+          "price": 6200,
+          "priceFormatted": "6,200원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Iuu6pAWRiQu6SdYsItoseWahoZzFEGxAsKIcerdqWZoFSvw7-WFf39BX3hzJ5NfLGwO8WhKT5TSo2fGIM5BwSb7fjfIamfwkR5qmLWKUOUY4aL007sFVbpWjL6LKPkB9Rl4lcX0ZrustVuBmcvs-ArnAHu_cAQv7C_qYvggmanqqh7BDWBIHwtPxlvmV7-2NMVLDh9sBbTS9ghwcr8cx0nJoYN-Llnbo-WnVUKhOZEFsn6tjv3YjgHX9n6BAphIEOZnVxVvA_H9XiGX5znORzhh9fwPONuhxJ5-a70rp1ZYy1L8h1UkpGIAP3XsZVs9kjdk-1FxKPsSWvzSHdAP1YzcHic_mvZk1BxVMoLZzlNEAdcZkUvR0oRGIqqSFZxqc8ksTVq_2frH9_awOIeSFm2xevPbMgkh8TTj3w0DI0jO78nxTehaz_6EUtoxJqhIweA9kN3n6jSdv2tFbVaRJpUfcnn5t544EenDOkDux3gY4lSOavIzVRMFi648ieDCs52_u613ADAgTRhacdSBsqMXe6qE7jCA7nEC9WvLnL29Xypf943tHnrF-",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9216346792&itemId=27203839625&vendorItemId=94171173925&traceid=V0-153-a4f6ab76860487ff&requestid=20260911074837139076631514&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-10T22:48:38.370Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "강아지치석스프레이",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8405261953",
+          "name": "몽셰펫 반려동물 덴탈 스프레이 뿌리는 치약 구취/치석제거",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/pY3V8gsR8t8NDEz8pUnGE5iFcQ08SZO5d--39kxdev8cwzBNjkJzElwPgqAu7zK4_7ZinBjSq_DwjDFDbGHmKoMgu1_3WqYVCJfAwuqjcNiQjxNKVqP1E0m1T2vRP9CQLhCezPLzp2hu41Yrm_gDq4cWzjebPYSlPXKVwNXw54FAWPTcbxtPeQnBGZ9xhAEMdrwlVwPzwS_Iv87sWkJ5eYiyXM4_pX0DT23gvUb6e8O2DuVbz40DokiVuNJ_iSjx1frDBzOZMAOXRl4rTdSU7gsded5iPXdhGOwGZu2FCMCQdn-mDfhX14afSrFfGMz7lHAUSrr0_qJOXxcePriZ1WQ4hQS7FsYcytGpcwAp4my30jYOLtkQBNB-J0Yp1gBThpRVQ1yi3xIymCD24r2U7GDDW0O8hfnxxaWxPw9hatmqMC9U7DAvmdPU-cXO7pwyybh5Cp_2vaCFUOgPJbFItgje2gWmFAjl8I5lrPIMlU8e3nF9Sn3eGgmKVMCd4LWwqceNlmyTGxgdasZdg0XSmQM0Ud9GZjtvamqnvW6LnecrWszg-kCG",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8405261953&itemId=24299160584&vendorItemId=95281277115&traceid=V0-153-d07efa0bf260c834&requestid=20260911074837640051122786&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7881954179",
+          "name": "유어벳 펫 덴탈 스프레이 100ml, 강아지 고양이 치석 치태 입냄새 제거",
+          "price": 25120,
+          "priceFormatted": "25,120원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/EAZIO8ALMtjKzw5iEGGiqwkurFcR3gtzhZ203hPv4igzsO57crad76wX9S_qUFMruWwRtNHckcESuPycYrqj98OU7QViTwyGsLmqwAWH8RV297On4pRvwCrOzIU__mJXpDdTwTHaixqGfi8pbSGzJ58liESSgNDjagG6VjELDh5Sv6Y_-8AU19l1xMjUtntphMGJyQGPip2IEFHndfw-FKWglFtnwmL4XB_Exfva8ninH-s8g5E3FoI2VH9yIqEx5cblQFojdj_zNiB2evGLQ98t_2WugsK00NlYpRFZLIc9JIoeAS6SYF-CqkkiWjyru21p3Epgy1yUbDEIklqR2IcmGTRiMplOQAzGpSZCqnaPQoyWrfmtyG0Ntho32SInUOIYypje5wX4konsbW00vBtzcMi5ptY3yaGSQnr-t5aCbiF85EsxVIOVICatEK_l4UInv_lysj4DsZt06GyrHv1n_5jJEfizM6TBzJbw7JtmRgupW-4BssTL_kIj_e7BIeuaF7uj2JVIEEsRZE9jNTJ7AkAM7Vn8gDBcU8NOmNzaYOD5PiGpng==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7881954179&itemId=21557720524&vendorItemId=95323250686&traceid=V0-153-e813962d92e9e700&requestid=20260911074837640051122786&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-10T22:48:39.516Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개사료20KG",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "7851618720",
+          "name": "팜스코 1년 이상 도그닥터히트 건식사료",
+          "price": 23400,
+          "priceFormatted": "23,400원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/QTAGax13nSTJGvt2QbkrS0U4Rx6wlCqAXRQnKCRtkUdMf-p8zC2-1Oi-KCDMec61RH3up-mozR9JaAtVCvtEU_SbZP0zWzw5qE8INFtFJa7iI1UjsC6ctgAD2jRar5JVAXULKxb_mDe_gYDMmbslbSxKCtWBAlkvo4FaLLy4_Y6UC96DGGea2sEIcIlQG4vWe6fH8aH8EZ1SzUmhh-jul4s44v-irZoNRq48Z0VYGCldFGfiuwLpwGCowE0MfO-ZuU3OzLjFlVgw4dEpwC9ymmW5ZxMf94AuH-jWfXs8Cqg4gFN2Apnz4GpKPvQCHCsNOqkpBNyTStoSQsOwEStK8TsCYb2sCZQ0ARnYIL6H5YAtw9nsBjkfWOUdC8KkKS8p7mQDr67rVD4g1YaTCxEHuaa3O8YNUCq0_GpDkzlfjENvPs2Jxm8s-XdNJlM0_SexrSZ7O6mnt7PhDZgatzKNuYpVZRbJ7Hl5mP5lu-RmcyPIbYxWldewMbb7SixHSKspfJ1CfeRykYkH3ZhoD4zq_nqxTe0g-eGq_BXHSQI_36BHPNFyrrM6MZeK",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7851618720&itemId=2338549321&vendorItemId=88459109499&traceid=V0-153-679a1fc57a2af943&requestid=20260911074839275010762627&token=31850C%7CMIXED&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7342277783",
+          "name": "도그랑 전연령 강아지 진도 골드 건식사료",
+          "price": 28630,
+          "priceFormatted": "28,630원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1TzHwKBgsoyn-Uco1Vbm3hjJKqvZtgqZ3CkoDF6EPgxyXiyTLnFbXKQN1lysENJx1fogsVk-GHoVyFBfxg5krmVjU7RrRnkHzFvSJJFyfF2zR_nP2-zowa7RlfFrVnX3VN_dqlbbhaTVtu9y8g6wIk6KHn2a64b0nhnidzVUnToLcXt190FHpErImI8xWc4WSNBy88sGP9cTJiPTRlS81EqHeWCdKZHp3ORA8SfrfgCppBLOyqjYgh9m9kktYdL3WebR1A2bt-twl7HQ7PsOPD1OZaz2CETOdNcQ_DktAwAtAQNY71O5Mo5HwANPf4NnpxmYN9bv_k4k96OGuDCWbxh3N69YnHR4QhkyMJXc3p35j47pgoHPfMlGcvSOZTpOTSunhFSODfJYdm9YaaqjGlCTmYaGN3zhZeSqZvMzjrdgiFZcpF_gKiN0FlAUagS2xtKAvTv011r96Mg3s8x-FLFeJ38kVgVKiJCK6xdjpYOEJ5WyOPHsgvTOfp0Wt4mLARihyCL3B9TdBKowyYKXSx_3Ln0KQcakgiE=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7342277783&itemId=14147571815&vendorItemId=86892927217&traceid=V0-153-6dcbf808c33122b2&requestid=20260911074839275010762627&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-10T22:48:40.070Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9638394447",
+          "name": "야생화 금영화(혼합,노랑) 1kg C27, 혼합, 1kg",
+          "price": 53000,
+          "priceFormatted": "53,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/tcvbslQpoABzvrcqtZt7LMU1tIzKmf6rkq6ztHFbvD0uyKOLsQSXY9BGpMnVemvyvNxgEORyMOaefd5GP2iJDOi5w87FCKS2BmTorej1zk179zL5kVS30ql9V6u_PI4vCUzjy8uFkiKVzVDJ4CJi_dZaHeNI5xWRJnV2xDO6NTvzmL4FqUAKCRGAyctqTKTGJISDb6mhAbx2kug-RiZJoH4-47slnk-JoS9jyxTwDXLpBceH9HXs9FvNMhZCDY4JCRZeF0a1_KjxGpzLpcQDuIh0NgflYq8W1Q5yeQZQHHa410LIf9a2Z--3xnOuULzMdxKS8gxAY8fgjhRBvNc44TX36fb3xeeLVCD3_9zP3F7nYKaxO3RWGEA796SzLnMLjNzEsNDksibmyHt9ORo2fkLIh0wEl_6EuxYwo3W86fGSSEpylpUHI_VnbrZ9HCY7gjVF-3MAAlQHJQunikrW08Nh6GUlgZLW-6zKcZHWgUN7eUyb0_ri2TI2-nANsF2JRjbt_ZjtfqExq1epj9CO3c1krHmAjwPlOroTwcY0",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9638394447&itemId=28796942332&vendorItemId=95732444424&traceid=V0-153-b841356769eac4dd&clickBeacon=c4277e90-ad69-11f1-88b5-0f99185f40c6%7E3&requestid=20260911074839863051942257&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 33000,
+          "priceFormatted": "33,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/JSD7K2zsXK2AwRn8JbWt0q47EzWEyf-LSJMiBeAG3qsPlrx8lC9FI7FmsEZyw6D6Ut4LrTXmrEGCpKhw_4sbi-A2RtmplNv2va766NgCuLRyF4hz2bb4gtB3pnuvhCxG3xvkKuTKmWA4mMmBZ52KJXI2SjKSVV8SBmAzBo0g_EKwHJpW_pSM260JhzI7m3LtPr1hEf4_Nzso0C2-iELpjnDCd7uU5jPEV5QvOUWbOCPnZcCaUgpi_Sl2gzK2j6L5FpZdAe59Z7m0Ca8XQW54UJu0Yd8xoSOt0EYQEZL3VY951dYwdjcCPeUKHa560ibXx23eQXzUo-H3hFaOtxLH6KTngVSemEWSEIoJnm1_NFd7GHN4Y-nAg454DR--AgceahpxIfHhsq9HBD3GZ2qVu8VbTnoV-hSqDaCa8_Mxt_I62QHw8kyfjzkmS4iVLtolUMpSnDJ2xbaLwEjzBXvtyIyRsL6xPjRz247Rh34BwN-MM6NcmUStj7Eha8S4ky2zvacjpPHSGlglJnnuMPROlMtKhFWyFRQUaxwBGOlaqIjPtDIZbkPe-VM=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625337&vendorItemId=95726343658&traceid=V0-153-dab245bb8b21b936&requestid=20260911074839863051942257&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-10T22:48:40.635Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "강아지가수분해간식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9355435770",
+          "name": "레디펫고 동물병원 저알러지 가수분해 강아지 간식 홍삼이랑유산균 4종 패키지, 1.2kg, 1세트, 4종세트",
+          "price": 48000,
+          "priceFormatted": "48,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/g4GhoYI1sKMAxobCgwMvW8dgdK9d-BdS2ek7FEX3973yujRPtGfCbITaREwfFnqEBsJ7CzQTgxAcLF4gS699FlUaxsZAaEcIYIXwIAnn-MWofm94NiitU7c6KF68u4p0YLrfze094JueQQbjFi-raO_jM2yO1n8FZq3XwcaSi-CU8793LURaOn6KmRZMH0uBwQUhOJFAoic-O1kiWWDjNoatIvEWU0__jDIMQKU0zDJ39P0Y9Ri9tyY6F4gqGgX_hA9vfrxfYXvp4wAMcy8R_kVOvmKr9RbLwrwCNnJmgP62g7hXPv9dpVvYwEt3ASu3fEgg24YL59kfpAg6vdj5zaPFMeT6P_3DfEz548NBlvXezFqrTO_6zJ5cYQypMRdFGvGK4xL3G7m7RiqU6LXfgSwBWKPDsEvCzj1-KI88MgOryFQFDFkiJkIW2_N18dhy9pAV00judKocquC1lmg8YPXjJvMcV5ISaZZRU3E8CakNx27kBWp5StDprei0JhqTWiKvMRhSkW2O1JliFWptyB8UtLqG7oxi-a3DglV04A==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9355435770&itemId=27755307339&vendorItemId=89521085631&traceid=V0-153-f0cb58cbc03c5979&clickBeacon=c4807400-ad69-11f1-af9d-029b38f9121e%7E3&requestid=20260911074840399246947602&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9328753722",
+          "name": "야아부르니 강아지 알러지밸런스 가수분해 간식 스테이크큐브",
+          "price": 10050,
+          "priceFormatted": "10,050원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/XnsphMimSh0MqRMwXjIY3qwoYsRcpg_rWgaQCoRZ_f_u8_jvjpcMZl9WoaQ3B4ytFeBeuJn-gaPY9mxwTXZjMZgM2Rh4QHHY8EHuiIoPbQaWqBhWHzJU36TbuCOJxgM8KHkcGcqyheuOzMWshhYDvQPjBdID1SrN0hGDVkdO92e6pOb5GCDysZUwOXTmOT6ue-5lNhB9Lkh941KTYEowluo3akfTMMlW0jZ_dfZa5waJPA9Gj4BlSnLaXvp9Sykt112wkc7-lp3izBMRLRMr7DSHb_4zMFhErn0Vf82V4hNBETGXQC9iB4cVFb4wmBiDdpNEvLLS2rYqo9kNu2iHXUIDgBXYPpbXHiwmTVk8YANpwMw8sH8Ncm401Opgy9bI0VzVRpTgW1sGEh0Gi7SnNnsUICxdw9OBeyogXbFCWZpd1nL51C6Eqs8skok3rFH49WbM7W9ZmMKpDZ0k0E68MbTg8dPTuopuHdhJXfm8HjH50yUqSpBRjevB6RloZNGe4TKjf3sVtWlAAJ1gHSB8DcV9YWH1tka6gw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9328753722&itemId=27655873627&vendorItemId=94618230750&traceid=V0-153-ce13d46370606b3c&requestid=20260911074840399246947602&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    }
+  ]
+}
