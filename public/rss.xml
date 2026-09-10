@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>pet.tipspedia.kr</title>
+    <link>https://pet.tipspedia.kr/</link>
+    <description>pet.tipspedia.kr 최신 글</description>
+    <language>ko</language>
+    <lastBuildDate>Wed, 09 Sep 2026 06:12:43 GMT</lastBuildDate>
+    <atom:link href="https://pet.tipspedia.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>/</title>
+      <link>https://pet.tipspedia.kr/</link>
+      <description>/</description>
+      <pubDate>Wed, 09 Sep 2026 06:12:43 GMT</pubDate>
+      <guid isPermaLink="true">https://pet.tipspedia.kr/</guid>
+    </item>
+  </channel>
+</rss>

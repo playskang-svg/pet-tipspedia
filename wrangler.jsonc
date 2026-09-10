@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pet-tipspedia",
+  "main": "worker.ts",
+  "compatibility_date": "2026-09-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "routes": [
+    { "pattern": "pet.tipspedia.kr", "custom_domain": true }
+  ],
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // 라우트별 메타·본문을 Worker가 갈아 끼워야 하므로 에셋보다 먼저 실행한다.
+    // 기본값(false)이면 /dog/maltese 요청이 index.html로 바로 응답돼 프리렌더가 무력화된다.
+    "run_worker_first": true
+  },
+  "observability": {
+    "enabled": true
+  }
+}
