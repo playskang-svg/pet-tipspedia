@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-10T22:48:40.671Z",
-  "createdBy": "actions/34538989287",
+  "updatedAt": "2026-09-11T22:49:33.111Z",
+  "createdBy": "actions/34655420060",
   "titles": [
     {
       "keyword": "인플루엔자예방접종",
@@ -259,6 +259,166 @@
           "priceFormatted": "10,050원",
           "imageUrl": "https://ads-partners.coupang.com/image1/XnsphMimSh0MqRMwXjIY3qwoYsRcpg_rWgaQCoRZ_f_u8_jvjpcMZl9WoaQ3B4ytFeBeuJn-gaPY9mxwTXZjMZgM2Rh4QHHY8EHuiIoPbQaWqBhWHzJU36TbuCOJxgM8KHkcGcqyheuOzMWshhYDvQPjBdID1SrN0hGDVkdO92e6pOb5GCDysZUwOXTmOT6ue-5lNhB9Lkh941KTYEowluo3akfTMMlW0jZ_dfZa5waJPA9Gj4BlSnLaXvp9Sykt112wkc7-lp3izBMRLRMr7DSHb_4zMFhErn0Vf82V4hNBETGXQC9iB4cVFb4wmBiDdpNEvLLS2rYqo9kNu2iHXUIDgBXYPpbXHiwmTVk8YANpwMw8sH8Ncm401Opgy9bI0VzVRpTgW1sGEh0Gi7SnNnsUICxdw9OBeyogXbFCWZpd1nL51C6Eqs8skok3rFH49WbM7W9ZmMKpDZ0k0E68MbTg8dPTuopuHdhJXfm8HjH50yUqSpBRjevB6RloZNGe4TKjf3sVtWlAAJ1gHSB8DcV9YWH1tka6gw==",
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9328753722&itemId=27655873627&vendorItemId=94618230750&traceid=V0-153-ce13d46370606b3c&requestid=20260911074840399246947602&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-11T22:49:29.395Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 33000,
+          "priceFormatted": "33,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/aoBXnuYn6E04c4apahAdH4tOe69suEyhv8n7B4G-kWAlPmslxGNysDGF_ILB-_6xKSwJr1ue8ZJ7nDsL62GdTtNlDt1hkApYpmDFxbS2iamn6xGgifJiFfOoXPkNs-pthUgJdCPOTFqMF8GLBUkDVPZaUR4AsolNOdxwlFF7xvcaHhcEoxsJcHcAMhMIVN30eezl11HJt_SHJa8GL64r5rWNX7qwjtaxYU0Sm21boTwPLJxZr7wAKlzzG3BcVXnvjXYLVuwxMmldASer_NbCdVRIdcg2CHOaF2RFs4VAH0jb56bcRPcRQILpUm2pIZoxHFTaL4Xsxh4IGgDrenEsZE4SDTnQOx9iChnOcfRR7cmt09CYy_3bgr68Dp4TUfPKPeU8SkYpJBQWXpzJQWTCFAvoinb1ayNll-CR0qzezceR84baW6puiBYp7ilJdzdg7HeArqI2w8jgC7aVim3dEtAjEWaCrkPyoBRNDGWFz0_s49iOP30n_99s0cUoDmy5g1xqBak4Hc4jsL2oXfTxw4dc1F3xqJYwxpzLcU6IhvopH8LF-Fl7EQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625337&vendorItemId=95726343658&traceid=V0-153-dab245bb8b21b936&requestid=20260912074929186231804163&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/SQdQJwid5Jn3KEfqSX23kZpEJpW_EORjOiRrhrrmzbkZe02VDhX554rA12ebvbY20Fys5qTyv1w6pb1m6bJJE4n2OWMDPecIzs-d-s63OJcHtSWOfWLQdz-QjtPFVOrjD3DeV8sSdY90ydKNpNqF9QpUMrXkvDsuTBtC_Rg4HMySoLhWb9vN5-2duJZtcdk96zZogzSXLLGQ7bDYou99hZ6sjDUWICVerr3Eo0PlX9BVxJ-ZEgaKRn7rJdbi1INR5kEf85u8EvucOG4Nry_qCR38ceiO-wel2KrA2z4ZZM-GgAxAzSE9s56v0L0IwJkAoyMRDTDC7NNq79Pi3DRAqHxJkXcvqpnEnC8PvQpmW3miDFHPFMhRw3WomZ_Z8qm1hQmk7kHpR4VXjsDMSGjyAoGHsoOzL48SNxI3QpDdwU2jnH2JcOb1JPBAxeM_G2iF2cv6oamzVSPrTQqP56_xiASQFliUSG0B9EceG_m3pVwBc2RtBshszryIoLlsZkIZKvXnMjbDnpv07BXyPNgfDJNDGbgW4zmYcGzHpT-F2i1p1u5TYeMIVA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260912074929186231804163&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-11T22:49:29.870Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "토이푸들수명",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "6990589299",
+          "name": "네이처타임즈 부들푸들 후드 강아지 봉제인형 + 강아지 키링 랜덤발송, 20cm, 와인베이지, 1세트",
+          "price": 13100,
+          "priceFormatted": "13,100원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/y6YQbOfiKe1aw_kjyzYTv7vIZC3UwWEA6TIBDAc6V0fJGD13vz9ESMvn2bOknyooOlNpDU5hiifJPuzJM2O-55tVMsd2n01ZEa0XsOlXqirx-6IjBNKP_HlND813Q1_ndLMEGEUTxz3TWycbgGqE4BHR7Io25qMZ7t6eMyHBYqpzaebO8gZfgAD3sHQxYOGrvoSjt8Z5gcv_MrysRtYalA7Zmq3G6-KlaX7B8z9FaKrjal7GDDUbNBzWZm58lLuW8den4RZsnHkw2EuUjmEQM5I7yqt_bqYtkASCR6zI1kOUfVZEE1kF4yALHLe79Z6Fq_ZVOWcyhIRrPp1uQLurmdJ1sZJ1Qwxt_qcdaLyB8ectqlA-KgZBBS1l7IwQkM6XhtJc6REPdZorxfPai3fKmLb6MJ81XQXdDdXoxgUiCiBYNFMn9-lIomSjoTMN229vuSIhq63rYdGZztOJNmfPokYQ1K7Q9nfA0C6ZqgqeqLhCylVnb__Tu-wHX1oJ1xxVxVsgxepppSPFyi-zHdCe",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=6990589299&itemId=17108293185&vendorItemId=84282015277&traceid=V0-153-beb5d98e258237af&clickBeacon=0c3f82d0-ae33-11f1-9048-e9294092ab81%7E3&requestid=20260912074929664324765809&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9216346792",
+          "name": "[푸들나무] 뽀송애니멀 바스락 터그놀이",
+          "price": 6200,
+          "priceFormatted": "6,200원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/qXGTUgQRN7agZV9FqcndSQ8zseN85K9kIvqG6YYAZkXTdsijF6ACtenKLcticg5rwIOChkUJN1Vp9I7mxV0Ca9iAZCoEMv4mWPHly7FRTfWypG_4otdmefCO01aHcJqEaVmicqWPs_JthanaWdU4Pd9l8lS-hx9oU81fn9cRRbiGOH49QKWukJ4V1w_7GnFx-_4ohava3Pf7xB0WQOkqyq3BKUWIc92zwyoY_f_bMsoEOUHjQrZeMPtQKfrj7YeGCCEnqnhH8hbB0Gd_b8FVp59VIZfw_jwmRFb4Sj04vRSTEJ7WR8CWaP0Bmh0pQFXsFnMz4TpL_CvYd9m9PEjGCHDzKl54mdOPbJlM-z3-oVQTrRP62t5lZQ7Qqvt_NkJ5ntoukA3_SQDSan2ZV3CVSyONtSNEoL_iqLSGjRF8y9kh6yqysg1O7vibgUZ1ilV5b6t2x-3gRxStlytsMXHQjGexGfx9UKhQJ3BOF3LcQSI-ody-cuIoFftGSMLFZ_sGQ4mR2Tj6umMU0ZdYcRvbFKF7iuJt6VTUWb4LahrYUWyi8OwLoZESvgds",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9216346792&itemId=27203839625&vendorItemId=94171173925&traceid=V0-153-a4f6ab76860487ff&requestid=20260912074929664324765809&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-11T22:49:31.149Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "강아지치석스프레이",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8405261953",
+          "name": "몽셰펫 반려동물 덴탈 스프레이 뿌리는 치약 구취/치석제거",
+          "price": 14900,
+          "priceFormatted": "14,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/TlTD5ZJrdWRlnUqATsXHLFpKd75VSryPmq_3X8vSNVzxqK8SOFBZYdoTL9_7M-vLF69-f08lArlu_YqcYXi2PIdAXB_BHZRFsS3e1QMcs7tsKEWeIZcYFyA4pcl--NPMUlk_Ekrp5ZMT2Vfi1FUYAUai-cqEhPG2QrSh1lqDhziZxb8Jm68hoYZ-8wuSlAr0ENgK-SSDzHShB8-mnd-a2yTShWTDSj5j3gb97ZMYCTE2QC_smFYDBlmn49RE2_aa1MEhYcMpyK0eVvrsiVBOB8precBMBz4PSuPqv234QNDq6APJ_4n0kRt_EqeeBq7hz-FuIS10uaNxDTdeOPi6e02ANvmgAPAvzj9Ro9iHxJIN-xpB1zVwutL2dxtOWx2sMuKEfS9NJVHpuXm9bGIT1Wh2xWWnyznpH129c0YrmJwaz3IkaFVTlYXMA_5XSiWN5a8Hb_mXbD0pDNaG7RamsMlsQXsMWG0M2-tRSXtQzIb-BeoRCssrp2t1BYfj09vHxvoH7fXjzxE7vOZU57YsJfaW5UHe_yFkxfG6P20-cFuqoswvB-Ls",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8405261953&itemId=24299160584&vendorItemId=95281277115&traceid=V0-153-d07efa0bf260c834&requestid=20260912074930909233458787&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7881954179",
+          "name": "유어벳 펫 덴탈 스프레이 100ml, 강아지 고양이 치석 치태 입냄새 제거",
+          "price": 25120,
+          "priceFormatted": "25,120원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/qbneGjEjkxGBw3FgqUuJKdlAq7k8m5Q7Odgd-SY4yaEnw2uI7X_AHiKnjOt-BSSqs_egmkeX7DP78CH1BpOCK4NkWLhW_Z0vpgmiBDqpVbjxn7d4rcNTwi8mbDpGwbBJmqGWg1aVgwfz6a4FoWQ2aYiGEEmugi8mCfzGYhpgM2-He9AASMV-CeJpPRcU4-lXVy9lrvjECI0_qMEjLEXx1Q4SDcBI-2xu0DoP6gfN3PEWkXIeDjDeWSeSs_Y7dH8CqfDPEvkHbqxHEJ1nq1_j1JKmxb3dDAhScyCrPVIsThafuLHgrCgMzUm8uAsdBujCTjDC7Z077bSxPxTiZB1cHu8CwMqBBG4b07dhjxUPBhSWu6L_9OLzYlqzDeyssLyXyPaG0AyX4zSNtapNCFKJU3-_-ady-81tDCgu6fAELptkJaAKO3chWF5-6yJ2rIjGVvHgUc4MbWFb1BK_qEA1IIYe9pzbfpAF-n_YLNRCilzLXaFn8B_qdWDsvIoTSLYpil5hd_2l9lZ0Y15wLpmrZvITp1YHrWx7HSfSRdAi_z3RRKEcJ4U=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7881954179&itemId=21557720524&vendorItemId=95323250686&traceid=V0-153-e813962d92e9e700&requestid=20260912074930909233458787&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-11T22:49:32.268Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개사료20KG",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "91279518",
+          "name": "천하제일 스피루20kg 작은알",
+          "price": 44180,
+          "priceFormatted": "44,180원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/pHA0Sib_880PDuispP1b3Lscfv6Vr6pG5VhdO2Fxc6eMLTH9x1Ch2i8Wv-9mw26ZjmpnrEYASl706-zXv3it4Gn7hsapi08okVbhseV5lOYrG6oj8c2TwSDxZHunO-t8GVjYjB4n0MGjSBYlXndEREJkSdW21Q7aJgnpavdEmpXoioJzr0CI7UvCGP4RxOvRCcfbln92GDshrJ_djE38ugpoXoMldB9JW5cydt4J6JJ0b25WrJezjizk2Kp-glds3WPhTg4jDzsFzCBGU3mzgWemuCcfkBYN6OTL2V2BE0kOMlR4hXFliZNbIbSfTx9aZra0YqO7xVhMpMfjm37jHCg45xNh6kfXkFL2LARitCOFhUCUd9IrcFZjYYS14JWl050uSBMjv-UMq34iR6KSXv_mFSpOIgG0eWuh8qLpjbARJUWuco4jqH0cv_dDh48AP-yy5_VBOq8tEpI2i1zCkFXYLBuBXQRfIRC7DKIX5PFFAmZtQGWXfVXtwfPrY6iHLXbnTQuOgnz5auA9KBLaf8N3ELZ15AJMQxDKvv3tDoJqkDm2CNOF",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=91279518&itemId=527222987&vendorItemId=73967468783&traceid=V0-153-3e964b0a072c917a&requestid=20260912074932062059137289&token=31850C%7CMIXED&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8771723580",
+          "name": "해피랑 파워리더",
+          "price": 50000,
+          "priceFormatted": "50,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/q4S0M3b2PdqaxAojqxMSYkkDXdAkXIAih3tuMbNFNw5aVtHll80TjAJRodaD1pSttf52hkb6-jQzB82lVK-mHd6-KGHJp9aF7IWahMG73csk91DIBhSnJJCV1Wfcyb8nRYs5AUtzdwdyOz7aqZdDAC2_5_CQtoVlda8snJ1SNFbXFkzn91AoTH_M7xcruOF0-Ow_M3NrwcTX3jj0-xrbDmxKv0eBZljJ_-7KEfSuTgiuwkVCJBtjcf9LI8tQBkow7Bn638YhGW1nZFkCIzYPyaUupx-GhnMdlGXtv-MrVqHF3Wno2XP2vkSFQOTzhjXIcRy9SY-ow8nPWakBewmtNEn50l_THVDKTOTOI-v2AHdfHAnwb7vvvu5Qv2VFkU1Lt7MQc1QBTq5iUDsFyg95UlvoF8g8ymKGLzOtpLxvbTOQ57FyeCYzX6OM0NY1LnTx7a8-BpCC6LdSaMsAN2-OKWphhBjaWcCzG_KG43P30dwb5OhAdHNWbPbDem0ljWd6E3fSMmkvPalViHDtZhPgjtpfMcwDGKqVtAo2ngFT9ifwMvTd4cSYVMc=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8771723580&itemId=27968926572&vendorItemId=94926850049&traceid=V0-153-4e21b30874d3f66d&requestid=20260912074932062059137289&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-11T22:49:33.067Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "강아지가수분해간식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9355435770",
+          "name": "레디펫고 동물병원 저알러지 가수분해 강아지 간식 홍삼이랑유산균 4종 패키지, 1.2kg, 1세트, 4종세트",
+          "price": 48000,
+          "priceFormatted": "48,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/umOZZ7mFr5f-_zkPun8gqA_8rJdEjc1Al199apHqfvhSJgEf4G7vGRGMmEzvXjUBFViX7MwE67pA_ex8xYPba0dlDaxplN-A17SHpmB4Fef4hooo2X66aRbyCQ7FTHkJm4cFrPci5nz75C24Q4w8Z2PbfvtOecQ-tut6fj7lA-PdoJRGa0nmWfMKqyQBqfRciBw0qzLla2Goafsi16VkHqJxUJTitGHo-b-z3Pm-SkATKnY5lftu5QxB1Tiy0GSdaIt7L5VgW7ujyf83nujHJ9VRALm6IPVhX7MxR3RmuaNIsBOf9Pgtk_XyFi4EZCneLJ3c-cEp2s-FSTcF3CagRoD25f5g9v1KsGa-TBU2PpTyRckuxd7QZSq0OYFC8KnXJm_qPQkBHrWbjHLWS89JHwv29N7cno2cY5wLLH0HsoZxs-qTdZTEBI1NoGl_aReH2-jf_5sJIVN13gl1npw80XPKlJj880MJKzOHv2MkYXB9fzUIIxvi6QcRqPLEvVpm1qXnM0tD8-TNy9_ae9Hwx0xODazTkU9K2B5Cp-U0",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9355435770&itemId=27755307339&vendorItemId=89521085631&traceid=V0-153-f0cb58cbc03c5979&clickBeacon=0e2a3bd0-ae33-11f1-b00f-6e1ee30c596e%7E3&requestid=20260912074932821303242089&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7529907123",
+          "name": "레디펫고 강아지 홍삼이랑유산균  가수분해 영양간식",
+          "price": 13700,
+          "priceFormatted": "13,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/zezutEHkj_40rgJ_zSWDizI7WJOjlHppUUXRSh0PZ8kTawQqME3xSTcPULmX8YjXKEyPGdYxmvrvKjxtxgvScXGyz_qSLS6Qfw-Ycb8aMNuvd4mmZQnlTuQNNqvYduwVr4VrLUyFL5bdw5chdaY9P98LC5yea4Mk5gLiHMREEx_l2ygsA9rY0NLKNLiRoUwPyQX7-eGBhJaDPNHnSnguFQHC4HAirTHATaHzz7udH6kdDUnOccjmvVMgrbhAu0EsGDkwZavQmBk7cn-BChWdd6YfjfZFKXmGBtI2J2W9jJ20ofXuWE7UcS87AjFEODVehqsW1YTVpo_zlt6-kNwQBNUplfsp1g62Cv29nBQ9SFWN0H5HHN4eXZh2307qSpoYaACdLNFGEI9P4omnn7yfqSJPiAX_2S3V2wF6txVleKmdGkBNxa8d8SgTBuogdfpYu3-z1bRFVYgvkX2GRxN6fGBUh02ZRfS3-3Mc5cokK1H3tcJVxbNQIidv3zMciuLhYMVYMpZrdVBeobdi8dJR07-5QEmk8RgAUA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7529907123&itemId=25744739894&vendorItemId=95128477541&traceid=V0-153-426ee4072e543d04&requestid=20260912074932821303242089&token=31850C%7CMIXED&pt=0&slot=2",
           "isRocket": true,
           "isFreeShipping": false
         }
