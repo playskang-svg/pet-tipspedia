@@ -1,0 +1,1586 @@
+{
+  "site": "petpedia",
+  "scoredAt": "2026-09-11T22:49:27.687Z",
+  "rows": [
+    {
+      "keyword": "폐렴예방접종가격",
+      "from": "구충제",
+      "volume": 1360,
+      "volumePc": 110,
+      "volumeMobile": 1250,
+      "adComp": "높음",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ksd.kahp.or.kr",
+          1
+        ],
+        [
+          "ksn.kahp.or.kr",
+          2
+        ],
+        [
+          "incheon.kahp.or.kr",
+          3
+        ],
+        [
+          "ulsan.kahp.or.kr",
+          4
+        ],
+        [
+          "nip.kdca.go.kr",
+          5
+        ],
+        [
+          "daegu.kahp.or.kr",
+          9
+        ],
+        [
+          "westbusan.kahp.or.kr",
+          10
+        ],
+        [
+          "gwangju.kahp.or.kr",
+          11
+        ],
+        [
+          "www.hteoo.xyz",
+          16
+        ],
+        [
+          "news.hidoc.co.kr",
+          17
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 11,
+      "grade": "1위가능",
+      "why": "1위 관공서(ksd.kahp.or.kr) — 신청 절차만 있고 비용·준비물·소요시간을 정리해주지 않는다. 실용 콘텐츠로 비집을 수 있다.",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "토이푸들수명",
+      "from": "강아지",
+      "volume": 1380,
+      "volumePc": 140,
+      "volumeMobile": 1240,
+      "adComp": "중간",
+      "adDepth": 5,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.wikipedia.org",
+          1
+        ],
+        [
+          "namu.wiki",
+          3
+        ],
+        [
+          "www.dangnyang.com",
+          4
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "1위가능",
+      "why": "1위 백과(ko.wikipedia.org) — 정의만 있고 실행 정보가 없다.",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "강아지치석스프레이",
+      "from": "사료성분",
+      "volume": 1390,
+      "volumePc": 130,
+      "volumeMobile": 1260,
+      "adComp": "높음",
+      "adDepth": 7,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "pigdog.co.kr",
+          1
+        ],
+        [
+          "conyhub.kr",
+          2
+        ],
+        [
+          "health-food.salefinder.co.kr",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(pigdog.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지가수분해간식",
+      "from": "사료성분",
+      "volume": 1320,
+      "volumePc": 230,
+      "volumeMobile": 1090,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.moguchonforpet.co.kr",
+          1
+        ],
+        [
+          "coolenjoy.net",
+          2
+        ],
+        [
+          "byrule.oopy.io",
+          2
+        ],
+        [
+          "reviewstorage.oopy.io",
+          8
+        ],
+        [
+          "hotdealer.shop",
+          9
+        ],
+        [
+          "elegancepet.com",
+          10
+        ],
+        [
+          "www.youtube.com",
+          12
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 7,
+      "grade": "상위가능",
+      "why": "겨냥한 글 2건 · 1위 전문사이트(www.moguchonforpet.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "개사료20KG",
+      "from": "습식사료",
+      "volume": 1430,
+      "volumePc": 180,
+      "volumeMobile": 1250,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "ko.accio.com",
+          1
+        ],
+        [
+          "www.11st.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 1,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "상위가능",
+      "why": "겨냥한 글 1건 · 1위 전문사이트(ko.accio.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "프로바이오틱스유산균추천",
+      "from": "영양제",
+      "volume": 1360,
+      "volumePc": 240,
+      "volumeMobile": 1120,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.kca.go.kr",
+          1
+        ],
+        [
+          "www.pillyze.com",
+          1
+        ],
+        [
+          "sameus.cc",
+          1
+        ],
+        [
+          "www.khff.or.kr",
+          1
+        ],
+        [
+          "toptip.co.kr",
+          2
+        ],
+        [
+          "healduck.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 관공서(www.kca.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "강아지슬개골수술비용",
+      "from": "영양제",
+      "volume": 1470,
+      "volumePc": 170,
+      "volumeMobile": 1300,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.youtube.com",
+          4
+        ],
+        [
+          "petmoamap.com",
+          5
+        ],
+        [
+          "www.pethealthplus.kr",
+          6
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 영상(www.youtube.com)",
+      "incumbent": "영상"
+    },
+    {
+      "keyword": "강아지슬개골보호대",
+      "from": "영양제",
+      "volume": 1460,
+      "volumePc": 170,
+      "volumeMobile": 1290,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "meongsiljang.com",
+          1
+        ],
+        [
+          "mypetlife.co.kr",
+          1
+        ],
+        [
+          "www.domeggook.com",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(meongsiljang.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "락토바실러스유산균",
+      "from": "영양제",
+      "volume": 1450,
+      "volumePc": 190,
+      "volumeMobile": 1260,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "cuh.chungbuk.ac.kr",
+          1
+        ],
+        [
+          "www.queen.co.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(cuh.chungbuk.ac.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "류마티스관절염원인",
+      "from": "관절염",
+      "volume": 1380,
+      "volumePc": 160,
+      "volumeMobile": 1220,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.snuh.org",
+          1
+        ],
+        [
+          "mjh.or.kr",
+          3
+        ],
+        [
+          "www.amc.seoul.kr",
+          5
+        ],
+        [
+          "www.koa.or.kr",
+          8
+        ],
+        [
+          "www.snubh.org",
+          10
+        ],
+        [
+          "www.youtube.com",
+          23
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 3,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 3건 · 1위 전문사이트(www.snuh.org)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지밥안먹을때",
+      "from": "습식사료",
+      "volume": 1500,
+      "volumePc": 80,
+      "volumeMobile": 1420,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.youtube.com",
+          5
+        ],
+        [
+          "doggrade.com",
+          7
+        ],
+        [
+          "www.hillspet.co.kr",
+          8
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 26,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 26건 · 1위 영상(www.youtube.com)",
+      "incumbent": "영상"
+    },
+    {
+      "keyword": "강아지신부전증상",
+      "from": "습식사료",
+      "volume": 1360,
+      "volumePc": 90,
+      "volumeMobile": 1270,
+      "adComp": "높음",
+      "adDepth": 3,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "kkaebievet.com",
+          5
+        ],
+        [
+          "www.youtube.com",
+          5
+        ],
+        [
+          "meongsiljang.com",
+          7
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 13,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 13건 · 1위 전문사이트(kkaebievet.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지치석제거껌",
+      "from": "사료성분",
+      "volume": 1360,
+      "volumePc": 300,
+      "volumeMobile": 1060,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "haruallday.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건 · 1위 전문사이트(haruallday.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "아토피에좋은음식",
+      "from": "관절염",
+      "volume": 1360,
+      "volumePc": 170,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.snuh.org",
+          1
+        ],
+        [
+          "lib.yongin.go.kr",
+          3
+        ],
+        [
+          "www.amc.seoul.kr",
+          4
+        ],
+        [
+          "www.allergy.or.kr",
+          5
+        ],
+        [
+          "www.insunet.co.kr",
+          9
+        ],
+        [
+          "nikom.or.kr",
+          10
+        ],
+        [
+          "my-doctor.io",
+          12
+        ],
+        [
+          "www.youtube.com",
+          13
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 23,
+      "ourRank": null,
+      "domainCount": 8,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 23건 · 1위 전문사이트(www.snuh.org)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "귀여운강아지사진",
+      "from": "강아지",
+      "volume": 1320,
+      "volumePc": 240,
+      "volumeMobile": 1080,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "carat.im",
+          1
+        ],
+        [
+          "widget-club.com",
+          1
+        ],
+        [
+          "play.google.com",
+          1
+        ],
+        [
+          "mimi-panda.com",
+          2
+        ],
+        [
+          "www.fashionlitmus.co.kr",
+          2
+        ],
+        [
+          "www.magnific.com",
+          3
+        ],
+        [
+          "www.tiktok.com",
+          3
+        ],
+        [
+          "www.mangoboard.net",
+          3
+        ],
+        [
+          "www.youtube.com",
+          4
+        ],
+        [
+          "filmora.wondershare.kr",
+          6
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 11,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(carat.im)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지사료샘플",
+      "from": "강아지",
+      "volume": 1440,
+      "volumePc": 210,
+      "volumeMobile": 1230,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "meongsiljang.com",
+          1
+        ],
+        [
+          "www.boneapety.com",
+          1
+        ],
+        [
+          "oasykorea.co.kr",
+          7
+        ],
+        [
+          "boneapety.com",
+          8
+        ],
+        [
+          "www.ddorong2pet.com",
+          9
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 전문사이트(meongsiljang.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "장에좋은유산균",
+      "from": "영양제",
+      "volume": 1430,
+      "volumePc": 160,
+      "volumeMobile": 1270,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "reviewmoa.oopy.io",
+          1
+        ],
+        [
+          "www.nhis.or.kr",
+          1
+        ],
+        [
+          "reviewdamda.oopy.io",
+          2
+        ],
+        [
+          "www.amc.seoul.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 5,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 5건 · 1위 개인블로그(reviewmoa.oopy.io)",
+      "incumbent": "개인블로그"
+    },
+    {
+      "keyword": "다이어트영양제",
+      "from": "구내염",
+      "volume": 1380,
+      "volumePc": 340,
+      "volumeMobile": 1040,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.snuh.org",
+          1
+        ],
+        [
+          "www.lilible.com",
+          2
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 11,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 11건 · 1위 전문사이트(www.snuh.org)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지치석껌",
+      "from": "사료성분",
+      "volume": 1500,
+      "volumePc": 210,
+      "volumeMobile": 1290,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "playe.co.kr",
+          1
+        ],
+        [
+          "reviewmoa.oopy.io",
+          1
+        ],
+        [
+          "www.wadiz.io",
+          2
+        ],
+        [
+          "mypetlife.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 10건 · 1위 전문사이트(playe.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "공단건강검진",
+      "from": "구충제",
+      "volume": 1500,
+      "volumePc": 440,
+      "volumeMobile": 1060,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.nhis.or.kr",
+          1
+        ],
+        [
+          "www.kahp.or.kr",
+          3
+        ],
+        [
+          "www.cmcsungmo.or.kr",
+          4
+        ],
+        [
+          "www.wooldul.co.kr",
+          5
+        ],
+        [
+          "www.nrc.go.kr",
+          7
+        ],
+        [
+          "www.wmcsb.co.kr",
+          9
+        ],
+        [
+          "www.snuh.org",
+          10
+        ],
+        [
+          "www.isongdo.com",
+          11
+        ],
+        [
+          "www.kdh.or.kr",
+          12
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 9,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 6건 · 1위 관공서(www.nhis.or.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "강아지호텔링",
+      "from": "펫호텔",
+      "volume": 1500,
+      "volumePc": 120,
+      "volumeMobile": 1380,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.bravecto.co.kr",
+          2
+        ],
+        [
+          "www.lawtalk.co.kr",
+          4
+        ],
+        [
+          "www.daangn.com",
+          8
+        ],
+        [
+          "dogtralpark.netlify.app",
+          9
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 17,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 17건 · 1위 전문사이트(www.bravecto.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "반려견놀이터",
+      "from": "펫호텔",
+      "volume": 1490,
+      "volumePc": 220,
+      "volumeMobile": 1270,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "news.seoul.go.kr",
+          1
+        ],
+        [
+          "korean.visitseoul.net",
+          3
+        ],
+        [
+          "www.djjunggu.go.kr",
+          5
+        ],
+        [
+          "itour.incheon.go.kr",
+          6
+        ],
+        [
+          "www.dongjak.go.kr",
+          7
+        ],
+        [
+          "www.suwon.go.kr",
+          9
+        ],
+        [
+          "korean.visitkorea.or.kr",
+          10
+        ],
+        [
+          "animal.gg.go.kr",
+          14
+        ],
+        [
+          "www.youtube.com",
+          20
+        ],
+        [
+          "mediahub.seoul.go.kr",
+          21
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 25,
+      "ourRank": null,
+      "domainCount": 12,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 25건 · 1위 관공서(news.seoul.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "동결건조사료",
+      "from": "습식사료",
+      "volume": 1460,
+      "volumePc": 230,
+      "volumeMobile": 1230,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "blanccat.com",
+          1
+        ],
+        [
+          "mypetlife.co.kr",
+          3
+        ],
+        [
+          "petworld21.co.kr",
+          3
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 전문사이트(blanccat.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지보양식",
+      "from": "습식사료",
+      "volume": 1460,
+      "volumePc": 320,
+      "volumeMobile": 1140,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "mypetlife.co.kr",
+          1
+        ],
+        [
+          "www.youtube.com",
+          1
+        ],
+        [
+          "www.hillspet.co.kr",
+          1
+        ],
+        [
+          "primereview.oopy.io",
+          2
+        ],
+        [
+          "www.sisters.or.kr",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 14건 · 1위 전문사이트(mypetlife.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "저칼로리간식",
+      "from": "습식사료",
+      "volume": 1320,
+      "volumePc": 340,
+      "volumeMobile": 980,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "various.foodsafetykorea.go.kr",
+          1
+        ],
+        [
+          "ko.accio.com",
+          1
+        ],
+        [
+          "www.10000recipe.com",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 8,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 8건 · 1위 관공서(various.foodsafetykorea.go.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "기침가래약",
+      "from": "구내염",
+      "volume": 1490,
+      "volumePc": 140,
+      "volumeMobile": 1350,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.isgh.co.kr",
+          3
+        ],
+        [
+          "health.kr",
+          7
+        ],
+        [
+          "www.youtube.com",
+          19
+        ],
+        [
+          "namu.wiki",
+          20
+        ],
+        [
+          "mobile.hidoc.co.kr",
+          21
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 10건 · 1위 전문사이트(www.isgh.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지연어",
+      "from": "습식사료",
+      "volume": 1400,
+      "volumePc": 50,
+      "volumeMobile": 1350,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "mukdaeng.com",
+          1
+        ],
+        [
+          "mypetlife.co.kr",
+          2
+        ],
+        [
+          "chapchap.studiokdm.com",
+          3
+        ],
+        [
+          "www.hillspet.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 22,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 22건 · 1위 전문사이트(mukdaeng.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "천장관절염",
+      "from": "영양제",
+      "volume": 1400,
+      "volumePc": 220,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.godoil.com",
+          2
+        ],
+        [
+          "mpainclinic.com",
+          3
+        ],
+        [
+          "www.snuh.org",
+          4
+        ],
+        [
+          "www.youtube.com",
+          6
+        ],
+        [
+          "leadheal2.com",
+          9
+        ],
+        [
+          "saeumhospital.kr",
+          11
+        ],
+        [
+          "saeumhealth.kr",
+          11
+        ],
+        [
+          "www.saeumhospital.kr",
+          11
+        ],
+        [
+          "www.barunsesang.co.kr",
+          12
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 29,
+      "ourRank": null,
+      "domainCount": 9,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 29건 · 1위 전문사이트(www.godoil.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지양치",
+      "from": "사료성분",
+      "volume": 1360,
+      "volumePc": 180,
+      "volumeMobile": 1180,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "mypetlife.co.kr",
+          1
+        ],
+        [
+          "www.youtube.com",
+          3
+        ],
+        [
+          "www.mogwai.co.kr",
+          5
+        ],
+        [
+          "www.k-health.com",
+          6
+        ],
+        [
+          "playe.co.kr",
+          10
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 19,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 19건 · 1위 전문사이트(mypetlife.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지눈물",
+      "from": "펫호텔",
+      "volume": 1360,
+      "volumePc": 160,
+      "volumeMobile": 1200,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "mypetlife.co.kr",
+          2
+        ],
+        [
+          "www.youtube.com",
+          3
+        ],
+        [
+          "www.fitpetmall.com",
+          4
+        ],
+        [
+          "www.salgoonews.com",
+          5
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 26,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 26건 · 1위 전문사이트(mypetlife.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "펫보험추천",
+      "from": "먼치킨",
+      "volume": 1350,
+      "volumePc": 290,
+      "volumeMobile": 1060,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "direct.hi.co.kr",
+          1
+        ],
+        [
+          "store.meritzfire.com",
+          2
+        ],
+        [
+          "ipetdirect.co.kr",
+          2
+        ],
+        [
+          "everstory.co.kr",
+          4
+        ],
+        [
+          "www.youtube.com",
+          5
+        ],
+        [
+          "sites.google.com",
+          10
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 10,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 10건 · 1위 전문사이트(direct.hi.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "골관절염",
+      "from": "관절염",
+      "volume": 1430,
+      "volumePc": 370,
+      "volumeMobile": 1060,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "namu.wiki",
+          1
+        ],
+        [
+          "www.amc.seoul.kr",
+          5
+        ],
+        [
+          "health.kdca.go.kr",
+          6
+        ],
+        [
+          "www.msdmanuals.com",
+          7
+        ],
+        [
+          "www.nhis.or.kr",
+          8
+        ],
+        [
+          "www.snubh.org",
+          10
+        ],
+        [
+          "www.cmcujb.or.kr",
+          11
+        ],
+        [
+          "www.bohun.or.kr",
+          12
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 42,
+      "ourRank": null,
+      "domainCount": 8,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 42건 · 1위 백과(namu.wiki)",
+      "incumbent": "백과"
+    },
+    {
+      "keyword": "인천탈모",
+      "from": "털빠짐",
+      "volume": 1430,
+      "volumePc": 190,
+      "volumeMobile": 1240,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.mammothincheon.com",
+          4
+        ],
+        [
+          "www.balmers.co.kr",
+          12
+        ],
+        [
+          "doctornow.co.kr",
+          13
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 22,
+      "ourRank": null,
+      "domainCount": 3,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 22건 · 1위 전문사이트(www.mammothincheon.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "퍼피사료",
+      "from": "습식사료",
+      "volume": 1380,
+      "volumePc": 200,
+      "volumeMobile": 1180,
+      "adComp": "높음",
+      "adDepth": 9,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.hillspet.co.kr",
+          1
+        ],
+        [
+          "evinutri.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 2,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 7건 · 1위 전문사이트(www.hillspet.co.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "탈모관리",
+      "from": "털빠짐",
+      "volume": 1340,
+      "volumePc": 320,
+      "volumeMobile": 1020,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.nhis.or.kr",
+          1
+        ],
+        [
+          "www.gysarang.com",
+          2
+        ],
+        [
+          "www.amc.seoul.kr",
+          4
+        ],
+        [
+          "www.samsunghospital.com",
+          6
+        ],
+        [
+          "www.cancer.go.kr",
+          13
+        ],
+        [
+          "namu.wiki",
+          22
+        ],
+        [
+          "www.hira.or.kr",
+          23
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 12,
+      "ourRank": null,
+      "domainCount": 7,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 12건 · 1위 관공서(www.nhis.or.kr)",
+      "incumbent": "관공서"
+    },
+    {
+      "keyword": "수원탈모",
+      "from": "털빠짐",
+      "volume": 1340,
+      "volumePc": 440,
+      "volumeMobile": 900,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "1skinderma.com",
+          4
+        ],
+        [
+          "www.goodoc.co.kr",
+          9
+        ],
+        [
+          "doctornow.co.kr",
+          10
+        ],
+        [
+          "suwon.momoprs.com",
+          12
+        ],
+        [
+          "www.cmcvincent.or.kr",
+          13
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 17,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 17건 · 1위 전문사이트(1skinderma.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "폐에좋은영양제",
+      "from": "구내염",
+      "volume": 1500,
+      "volumePc": 120,
+      "volumeMobile": 1380,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.11st.co.kr",
+          1
+        ],
+        [
+          "www.amc.seoul.kr",
+          2
+        ],
+        [
+          "www.youtube.com",
+          2
+        ],
+        [
+          "www.samsunghospital.com",
+          3
+        ],
+        [
+          "my-nutri.co.kr",
+          3
+        ],
+        [
+          "www.lungca.or.kr",
+          4
+        ],
+        [
+          "health-food.salefinder.co.kr",
+          4
+        ],
+        [
+          "kormedi.com",
+          5
+        ]
+      ],
+      "bigCount": 2,
+      "targeted": 7,
+      "ourRank": null,
+      "domainCount": 8,
+      "grade": "의도불일치",
+      "why": "1위 쇼핑(www.11st.co.kr) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
+      "incumbent": "쇼핑"
+    },
+    {
+      "keyword": "스피츠강아지",
+      "from": "푸들",
+      "volume": 1490,
+      "volumePc": 100,
+      "volumeMobile": 1390,
+      "adComp": "높음",
+      "adDepth": 7,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "goposil.com",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "animal.gg.go.kr",
+          2
+        ],
+        [
+          "cafe.daangn.com",
+          3
+        ],
+        [
+          "www.youtube.com",
+          3
+        ],
+        [
+          "dogmaru.co.kr",
+          4
+        ]
+      ],
+      "bigCount": 3,
+      "targeted": 6,
+      "ourRank": null,
+      "domainCount": 6,
+      "grade": "경쟁높음",
+      "why": "대형 플랫폼 3곳 상위",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "스텐다드푸들",
+      "from": "푸들",
+      "volume": 1410,
+      "volumePc": 100,
+      "volumeMobile": 1310,
+      "adComp": "중간",
+      "adDepth": 7,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.ijoa.co.kr",
+          1
+        ],
+        [
+          "animal.gg.go.kr",
+          1
+        ],
+        [
+          "namu.wiki",
+          2
+        ],
+        [
+          "dogmaru.co.kr",
+          2
+        ],
+        [
+          "mypetlife.co.kr",
+          3
+        ],
+        [
+          "www.youtube.com",
+          3
+        ],
+        [
+          "ko.wikipedia.org",
+          4
+        ],
+        [
+          "cafe.daangn.com",
+          6
+        ]
+      ],
+      "bigCount": 4,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 8,
+      "grade": "경쟁높음",
+      "why": "대형 플랫폼 4곳 상위",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "강아지식분증",
+      "from": "구충제",
+      "volume": 1340,
+      "volumePc": 150,
+      "volumeMobile": 1190,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "namu.wiki",
+          1
+        ],
+        [
+          "www.youtube.com",
+          2
+        ],
+        [
+          "ko.wikipedia.org",
+          3
+        ],
+        [
+          "www.hillspet.co.kr",
+          4
+        ],
+        [
+          "www.fitpetmall.com",
+          5
+        ]
+      ],
+      "bigCount": 3,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 5,
+      "grade": "경쟁높음",
+      "why": "대형 플랫폼 3곳 상위",
+      "incumbent": "백과"
+    }
+  ]
+}
