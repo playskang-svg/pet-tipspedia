@@ -1,6 +1,7 @@
 import { BREEDS_DATA } from '../data/breedsData';
 import { PLAY_GUIDES_DATA } from '../data/playGuidesData';
-import { Breed, PlayGuideItem } from '../types';
+import { BLOG_POSTS } from '../data/blogData';
+import { Breed, PlayGuideItem, BlogPost } from '../types';
 
 export const SITE_URL = 'https://pet.tipspedia.kr';
 export const SITE_NAME = '펫피디아 (PetPedia)';
@@ -11,6 +12,8 @@ export type Route =
   | { kind: 'breed'; breed: Breed }
   | { kind: 'playIndex' }
   | { kind: 'play'; guide: PlayGuideItem }
+  | { kind: 'blogIndex' }
+  | { kind: 'blogPost'; post: BlogPost }
   | { kind: 'quiz' }
   | { kind: 'faq' }
   | { kind: 'about' }
@@ -26,6 +29,7 @@ export const guideSlug = (guide: PlayGuideItem) => guide.id.replace(/^guide-/, '
 
 export const breedPath = (breed: Breed) => `/${breed.species}/${breedSlug(breed)}`;
 export const guidePath = (guide: PlayGuideItem) => `/play/${guideSlug(guide)}`;
+export const blogPath = (post: BlogPost) => `/blog/${post.id}`;
 
 export function parseRoute(pathname: string): Route {
   const segments = pathname.replace(/\/+$/, '').split('/').filter(Boolean);
@@ -37,6 +41,7 @@ export function parseRoute(pathname: string): Route {
   if (segments.length === 1) {
     if (first === 'dog' || first === 'cat') return { kind: 'species', species: first };
     if (first === 'play') return { kind: 'playIndex' };
+    if (first === 'blog') return { kind: 'blogIndex' };
     if (first === 'quiz') return { kind: 'quiz' };
     if (first === 'faq') return { kind: 'faq' };
     if (first === 'about') return { kind: 'about' };
@@ -54,6 +59,10 @@ export function parseRoute(pathname: string): Route {
       const guide = PLAY_GUIDES_DATA.find((g) => guideSlug(g) === second);
       return guide ? { kind: 'play', guide } : { kind: 'notFound' };
     }
+    if (first === 'blog') {
+      const post = BLOG_POSTS.find((p) => p.id === second);
+      return post ? { kind: 'blogPost', post } : { kind: 'notFound' };
+    }
   }
 
   return { kind: 'notFound' };
@@ -66,8 +75,10 @@ export function allPaths(): { path: string; priority: string; changefreq: string
     { path: '/dog', priority: '0.9', changefreq: 'weekly' },
     { path: '/cat', priority: '0.9', changefreq: 'weekly' },
     { path: '/play', priority: '0.9', changefreq: 'weekly' },
+    { path: '/blog', priority: '0.9', changefreq: 'daily' },
     ...BREEDS_DATA.map((b) => ({ path: breedPath(b), priority: '0.8', changefreq: 'monthly' })),
     ...PLAY_GUIDES_DATA.map((g) => ({ path: guidePath(g), priority: '0.8', changefreq: 'monthly' })),
+    ...BLOG_POSTS.map((p) => ({ path: blogPath(p), priority: '0.7', changefreq: 'monthly' })),
     { path: '/quiz', priority: '0.6', changefreq: 'monthly' },
     { path: '/faq', priority: '0.6', changefreq: 'monthly' },
     { path: '/about', priority: '0.4', changefreq: 'yearly' },

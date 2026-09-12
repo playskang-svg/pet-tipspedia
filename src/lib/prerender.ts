@@ -1,8 +1,9 @@
 import { BREEDS_DATA } from '../data/breedsData';
 import { PLAY_GUIDES_DATA } from '../data/playGuidesData';
 import { ALL_BREED_HEALTH_PROFILES } from '../data/breedHealth';
-import { Breed, PlayGuideItem } from '../types';
-import { Route, SITE_URL, breedPath, guidePath } from './routes';
+import { BLOG_POSTS } from '../data/blogData';
+import { Breed, PlayGuideItem, BlogPost } from '../types';
+import { Route, SITE_URL, breedPath, guidePath, blogPath } from './routes';
 import { breadcrumbFor } from './seo';
 import { FAQS } from '../data/faqData';
 import { CAT_INTRO, DOG_INTRO, PLAY_INTRO, QUIZ_INTRO, SectionIntro } from '../data/sectionIntros';
@@ -214,6 +215,86 @@ function guideHtml(guide: PlayGuideItem): string {
   `;
 }
 
+function blogPostCardHtml(post: BlogPost): string {
+  return `<li><a href="${blogPath(post)}"><strong>${esc(post.title)}</strong></a> — ${esc(post.excerpt)} <span>(${esc(
+    post.category,
+  )} · ${esc(post.publishedAt)})</span></li>`;
+}
+
+function blogIndexHtml(): string {
+  return `
+    ${breadcrumbHtml({ kind: 'blogIndex' })}
+    <h1>펫피디아 블로그</h1>
+    <p>사료 성분표 읽는 법부터 치석 관리, 알러지 간식, 노년기 케어까지. 검색으로 자주 묻는 반려동물 궁금증을 근거 있게 정리했습니다.</p>
+    <ul>
+      ${BLOG_POSTS.slice()
+        .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1))
+        .map(blogPostCardHtml)
+        .join('')}
+    </ul>
+    <p><a href="/dog">강아지 견종 백과</a> · <a href="/cat">고양이 묘종 백과</a> · <a href="/play">놀이 가이드</a></p>
+  `;
+}
+
+function blogPostHtml(post: BlogPost): string {
+  const relatedBreeds = (post.relatedBreedIds ?? [])
+    .map((id) => BREEDS_DATA.find((b) => b.id === id))
+    .filter((b): b is Breed => Boolean(b));
+  const relatedPosts = (post.relatedPostIds ?? [])
+    .map((id) => BLOG_POSTS.find((p) => p.id === id))
+    .filter((p): p is BlogPost => Boolean(p));
+
+  const sectionsHtml = post.sections
+    .map(
+      (s) => `
+      <section>
+        <h2>${esc(s.heading)}</h2>
+        ${(s.paragraphs ?? []).map((t) => `<p>${esc(t)}</p>`).join('')}
+        ${ul(s.list ?? [])}
+      </section>`,
+    )
+    .join('');
+
+  const relatedHtml =
+    relatedBreeds.length || relatedPosts.length
+      ? `<section>
+          <h2>함께 보면 좋은 글</h2>
+          <ul>
+            ${relatedBreeds.map((b) => `<li><a href="${breedPath(b)}">${esc(b.nameKo)} 품종 정보 보기</a></li>`).join('')}
+            ${relatedPosts.map((p) => `<li><a href="${blogPath(p)}">${esc(p.title)}</a></li>`).join('')}
+          </ul>
+        </section>`
+      : '';
+
+  const sourcesHtml = post.sources.length
+    ? `<section>
+        <h2>참고 자료</h2>
+        <ul>${post.sources
+          .map((s) => `<li><a href="${esc(s.href)}" rel="nofollow noopener" target="_blank">${esc(s.label)}</a></li>`)
+          .join('')}</ul>
+      </section>`
+    : '';
+
+  return `
+    ${breadcrumbHtml({ kind: 'blogPost', post })}
+    <article>
+      <p><span>${esc(post.category)}</span> · <time datetime="${esc(post.publishedAt)}">${esc(
+        post.publishedAt,
+      )}</time> · ${esc(String(post.readingMinutes))}분 읽기</p>
+      <h1>${esc(post.title)}</h1>
+      <p><strong>${esc(post.excerpt)}</strong></p>
+      ${sectionsHtml}
+      ${relatedHtml}
+      ${sourcesHtml}
+      <p><small>본 글은 정보 제공 목적이며 수의학적 진단·치료를 대체하지 않습니다. 증상이 있다면 반드시 수의사의 진료를 받으세요.</small></p>
+    </article>
+    <section>
+      <h2>다른 블로그 글</h2>
+      <ul>${BLOG_POSTS.filter((p) => p.id !== post.id).map(blogPostCardHtml).join('')}</ul>
+    </section>
+  `;
+}
+
 function introHtml(intro: SectionIntro): string {
   const checklist = intro.checklist?.length
     ? `<ul>${intro.checklist
@@ -289,6 +370,11 @@ function homeHtml(): string {
       <ul>${PLAY_GUIDES_DATA.map((g) => `<li><a href="${guidePath(g)}">${esc(g.title)}</a></li>`).join('')}</ul>
       <p><a href="/play">놀이 가이드 전체 보기</a></p>
     </section>
+    <section>
+      <h2>블로그 — 사료·건강·위생 가이드</h2>
+      <ul>${BLOG_POSTS.map(blogPostCardHtml).join('')}</ul>
+      <p><a href="/blog">블로그 전체 보기</a></p>
+    </section>
     <p><a href="/quiz">30초 맞춤 놀이 진단</a> · <a href="/faq">자주 묻는 질문</a> · <a href="/about">사이트 소개</a></p>
   `;
 }
@@ -358,6 +444,7 @@ function notFoundHtml(): string {
       <li><a href="/dog">강아지 견종 백과</a></li>
       <li><a href="/cat">고양이 묘종 백과</a></li>
       <li><a href="/play">놀이 가이드</a></li>
+      <li><a href="/blog">블로그</a></li>
     </ul>
   `;
 }
@@ -371,6 +458,7 @@ function globalFooterHtml(): string {
         <a href="/dog">강아지 견종 백과</a>
         <a href="/cat">고양이 묘종 백과</a>
         <a href="/play">놀이 가이드</a>
+        <a href="/blog">블로그</a>
         <a href="/quiz">맞춤 놀이 진단</a>
         <a href="/faq">자주 묻는 질문</a>
         <a href="/about">사이트 소개</a>
@@ -398,6 +486,12 @@ export function renderRouteBody(route: Route): string {
       break;
     case 'playIndex':
       main = playIndexHtml();
+      break;
+    case 'blogIndex':
+      main = blogIndexHtml();
+      break;
+    case 'blogPost':
+      main = blogPostHtml(route.post);
       break;
     case 'quiz':
     case 'faq':

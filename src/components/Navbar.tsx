@@ -1,10 +1,13 @@
 import React from 'react';
-import { PawPrint, Search, Bookmark, Share2, Sparkles, Dog, Cat } from 'lucide-react';
+import { PawPrint, Search, Bookmark, Share2, Sparkles, Dog, Cat, Newspaper } from 'lucide-react';
 import { Species } from '../types';
+import { linkProps } from '../lib/navigation';
 
 interface NavbarProps {
   activeTab: 'all' | 'dog' | 'cat' | 'play' | 'quiz' | 'faq';
   setActiveTab: (tab: 'all' | 'dog' | 'cat' | 'play' | 'quiz' | 'faq') => void;
+  /** 블로그 목록/상세 페이지를 보고 있을 때 true — activeTab과 별도 상태다. */
+  isBlogActive?: boolean;
   searchQuery: string;
   setSearchQuery: (query: string) => void;
   bookmarkCount: number;
@@ -15,6 +18,7 @@ interface NavbarProps {
 export const Navbar: React.FC<NavbarProps> = ({
   activeTab,
   setActiveTab,
+  isBlogActive,
   searchQuery,
   setSearchQuery,
   bookmarkCount,
@@ -144,6 +148,18 @@ export const Navbar: React.FC<NavbarProps> = ({
             >
               놀이 가이드
             </button>
+            <a
+              id="nav-tab-blog"
+              {...linkProps('/blog')}
+              className={`px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-1.5 transition-colors ${
+                isBlogActive
+                  ? 'bg-amber-100 text-amber-900 font-semibold'
+                  : 'text-stone-600 hover:text-stone-900 hover:bg-stone-100'
+              }`}
+            >
+              <Newspaper className="w-4 h-4 text-amber-600" />
+              블로그
+            </a>
             <button
               id="nav-tab-quiz"
               onClick={() => setActiveTab('quiz')}
