@@ -14,9 +14,12 @@ import { BookmarksDrawer } from './components/BookmarksDrawer';
 import { MobileBottomNav } from './components/MobileBottomNav';
 import { StaticPageView } from './components/StaticPageView';
 import { SectionIntroBlock } from './components/SectionIntroBlock';
+import { BlogIndexView } from './components/BlogIndexView';
+import { BlogPostView } from './components/BlogPostView';
 import { CAT_INTRO, DOG_INTRO, PLAY_INTRO, QUIZ_INTRO } from './data/sectionIntros';
 import { ABOUT_PAGE, CONTACT_PAGE, PRIVACY_PAGE } from './data/staticPages';
-import { parseRoute, breedPath, guidePath, Route } from './lib/routes';
+import { BLOG_POSTS } from './data/blogData';
+import { parseRoute, breedPath, guidePath, blogPath, Route } from './lib/routes';
 import { navigate, usePathname, linkProps } from './lib/navigation';
 import {
   PawPrint,
@@ -33,6 +36,7 @@ import {
   CheckCircle2,
   Gamepad2,
   Pill,
+  Newspaper,
 } from 'lucide-react';
 
 type TabKey = 'all' | 'dog' | 'cat' | 'play' | 'quiz' | 'faq';
@@ -76,6 +80,8 @@ export default function App() {
   const pathname = usePathname();
   const route = React.useMemo(() => parseRoute(pathname), [pathname]);
   const activeTab = tabForRoute(route);
+  // 블로그는 품종 백과 탭 스위처와 무관한 별도 섹션이라 activeTab과 분리해 둔다.
+  const isBlogActive = route.kind === 'blogIndex' || route.kind === 'blogPost';
   // 품종 상세를 닫았을 때 돌아갈 목록. 전체/강아지/고양이 중 마지막으로 보던 곳이다.
   const lastListTabRef = React.useRef<TabKey>('all');
   React.useEffect(() => {
@@ -188,6 +194,7 @@ export default function App() {
       <Navbar
         activeTab={activeTab}
         setActiveTab={setActiveTab}
+        isBlogActive={isBlogActive}
         searchQuery={searchQuery}
         setSearchQuery={setSearchQuery}
         bookmarkCount={bookmarkedIds.length}
@@ -199,6 +206,10 @@ export default function App() {
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12">
         {INFO_PAGES[route.kind] ? (
           <StaticPageView page={INFO_PAGES[route.kind]!} />
+        ) : route.kind === 'blogPost' ? (
+          <BlogPostView post={route.post} />
+        ) : route.kind === 'blogIndex' ? (
+          <BlogIndexView />
         ) : route.kind === 'notFound' ? (
           <div className="bg-white border border-stone-200 rounded-3xl p-10 text-center max-w-xl mx-auto">
             <PawPrint className="w-12 h-12 text-stone-300 mx-auto mb-3" />
@@ -609,6 +620,38 @@ export default function App() {
                 놀이 가이드 읽기
               </button>
             </div>
+
+            {/* Blog Preview — 전체 탭에서만 노출 */}
+            {activeTab === 'all' && (
+              <div className="bg-white rounded-2xl border border-stone-200/90 p-5 sm:p-6 shadow-2xs">
+                <div className="flex items-center justify-between gap-3 mb-4">
+                  <div className="flex items-center gap-2">
+                    <span className="w-8 h-8 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                      <Newspaper className="w-4 h-4" />
+                    </span>
+                    <h3 className="text-sm sm:text-base font-black text-stone-900">블로그 — 사료·건강·위생 가이드</h3>
+                  </div>
+                  <a
+                    {...linkProps('/blog')}
+                    className="text-xs font-bold text-amber-700 hover:text-amber-800 whitespace-nowrap"
+                  >
+                    전체보기 →
+                  </a>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  {BLOG_POSTS.slice(0, 3).map((post) => (
+                    <a
+                      key={post.id}
+                      {...linkProps(blogPath(post))}
+                      className="block p-3.5 rounded-xl bg-stone-50 hover:bg-amber-50 border border-stone-200/70 hover:border-amber-300 transition-colors"
+                    >
+                      <span className="text-[10px] font-bold text-amber-700">{post.category}</span>
+                      <p className="text-xs font-bold text-stone-900 leading-snug mt-1 line-clamp-2">{post.title}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         )}
           </>
@@ -635,6 +678,7 @@ export default function App() {
               <a {...linkProps('/dog')} className="hover:text-stone-900">강아지 백과</a>
               <a {...linkProps('/cat')} className="hover:text-stone-900">고양이 백과</a>
               <a {...linkProps('/play')} className="hover:text-stone-900">놀이 가이드</a>
+              <a {...linkProps('/blog')} className="hover:text-stone-900">블로그</a>
               <a {...linkProps('/quiz')} className="hover:text-stone-900">맞춤 진단</a>
               <a {...linkProps('/faq')} className="hover:text-stone-900">FAQ</a>
               <a {...linkProps('/about')} className="hover:text-stone-900">사이트 소개</a>
@@ -698,7 +742,7 @@ export default function App() {
       />
 
       {/* Mobile Sticky Bottom Nav Bar */}
-      <MobileBottomNav activeTab={activeTab} setActiveTab={setActiveTab} />
+      <MobileBottomNav activeTab={activeTab} setActiveTab={setActiveTab} isBlogActive={isBlogActive} />
     </div>
   );
 }

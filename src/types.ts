@@ -112,3 +112,31 @@ export interface BreedHealthProfile {
   recommendedSupplements: SupplementItem[];
   toys: ToyItem[];
 }
+
+export interface BlogPostSection {
+  heading: string;
+  paragraphs?: string[];
+  list?: string[];
+}
+
+export interface BlogPostSource {
+  label: string;
+  href: string;
+}
+
+export interface BlogPost {
+  id: string; // URL slug — /blog/{id}
+  title: string;
+  category: string;
+  /** 검색 노출을 노리는 대표 키워드. 카드·본문 상단에 태그로 노출된다. */
+  keyword: string;
+  publishedAt: string; // YYYY-MM-DD
+  excerpt: string;
+  readingMinutes: number;
+  /** 내부링크로 걸 관련 견종 id (breedsData 기준). */
+  relatedBreedIds?: string[];
+  /** 내부링크로 걸 관련 다른 블로그 글 id. */
+  relatedPostIds?: string[];
+  sections: BlogPostSection[];
+  sources: BlogPostSource[];
+}

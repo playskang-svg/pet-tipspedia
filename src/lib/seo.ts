@@ -1,6 +1,7 @@
-import { Route, SITE_NAME, SITE_URL, breedPath, guidePath } from './routes';
+import { Route, SITE_NAME, SITE_URL, breedPath, guidePath, blogPath } from './routes';
 import { Breed } from '../types';
 import { FAQS } from '../data/faqData';
+import { BLOG_POSTS } from '../data/blogData';
 
 export interface PageSeo {
   title: string;
@@ -63,6 +64,49 @@ export function seoFor(route: Route, pathname: string): PageSeo {
         },
       };
     }
+
+    case 'blogPost': {
+      const p = route.post;
+      return {
+        title: `${p.title} | 펫피디아 블로그`,
+        description: p.excerpt,
+        canonical,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'BlogPosting',
+          headline: p.title,
+          description: p.excerpt,
+          datePublished: p.publishedAt,
+          dateModified: p.publishedAt,
+          inLanguage: 'ko-KR',
+          mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+          publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+          author: { '@type': 'Organization', name: SITE_NAME },
+          keywords: p.keyword,
+        },
+      };
+    }
+
+    case 'blogIndex':
+      return {
+        title: '펫피디아 블로그 — 사료·건강·위생 실전 가이드',
+        description:
+          '사료 성분표 읽는 법부터 치석 관리, 알러지 간식, 노년기 케어까지. 검색으로 자주 묻는 반려동물 궁금증을 근거 있게 정리한 글 모음입니다.',
+        canonical,
+        jsonLd: {
+          '@context': 'https://schema.org',
+          '@type': 'Blog',
+          name: '펫피디아 블로그',
+          url: canonical,
+          inLanguage: 'ko-KR',
+          blogPost: BLOG_POSTS.map((p) => ({
+            '@type': 'BlogPosting',
+            headline: p.title,
+            url: `${SITE_URL}${blogPath(p)}`,
+            datePublished: p.publishedAt,
+          })),
+        },
+      };
 
     case 'species':
       return route.species === 'dog'
@@ -173,6 +217,10 @@ export function breadcrumbFor(route: Route): { name: string; path: string }[] {
       return [home, { name: route.species === 'dog' ? '강아지 견종 백과' : '고양이 묘종 백과', path: `/${route.species}` }];
     case 'playIndex':
       return [home, { name: '놀이 가이드', path: '/play' }];
+    case 'blogPost':
+      return [home, { name: '블로그', path: '/blog' }, { name: route.post.title, path: blogPath(route.post) }];
+    case 'blogIndex':
+      return [home, { name: '블로그', path: '/blog' }];
     case 'quiz':
       return [home, { name: '맞춤 놀이 진단', path: '/quiz' }];
     case 'faq':
