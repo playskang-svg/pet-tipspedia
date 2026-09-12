@@ -1,0 +1,64 @@
+# 영양제 실제 쿠팡 상품(사진·가격·구매링크) 조회 — 수동 실행.
+#
+# MASTER_SUPPLEMENTS(6종 공통 영양제)의 검색 키워드마다 쿠팡 파트너스 API로
+# 대표 상품 1건을 찾아 src/data/supplementProducts.ts를 갱신하고 커밋한다.
+# 변경이 있으면 agents-release를 강제 배포(force_deploy)로 바로 불러 사이트에 반영한다 —
+# 이 커밋은 GITHUB_TOKEN으로 만든 push라 on:push 트리거가 저절로 안 걸리기 때문이다.
+name: agents-shopping (펫피디아)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # agents-release를 강제 배포로 호출한다
+
+concurrency:
+  group: agents-petpedia
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    if: vars.AGENTS_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AGENTS_DIR: ${{ github.workspace }}/_agents
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 체크아웃 경로 제외
+        run: echo "_agents/" >> .git/info/exclude
+
+      - name: 에이전트 원본 가져오기
+        uses: actions/checkout@v4
+        with:
+          repository: playskang-svg/adbles-agents
+          path: _agents
+          ssh-key: ${{ secrets.AGENTS_DEPLOY_KEY }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 의존성 설치
+        run: corepack enable && pnpm install --frozen-lockfile
+
+      - name: 영양제 상품 조회 (쿠팡 파트너스 API)
+        env:
+          COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
+          COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
+        run: npx tsx scripts/fetch-supplement-products.mjs
+
+      - name: 변경 있으면 커밋 · 푸시 · 배포 호출
+        run: |
+          if git diff --quiet -- src/data/supplementProducts.ts; then
+            echo "변경 없음 — 배포 호출 안 함"
+            exit 0
+          fi
+          git -c user.name="petpedia-bot" -c user.email="actions@users.noreply.github.com" \
+            commit -am "chore(shopping): 영양제 쿠팡 상품 정보 갱신"
+          git push
+          echo "재고 0건이어도 이 변경은 배포되게 강제 배포 호출"
+          gh workflow run agents-release.yml -R "$GITHUB_REPOSITORY" --ref main -f force_deploy=true

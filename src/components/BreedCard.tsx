@@ -1,6 +1,8 @@
 import React from 'react';
 import { Breed } from '../types';
 import { breedPath } from '../lib/routes';
+import { resolveBreedHealthProfile } from '../data/breedHealth';
+import { SUPPLEMENT_PRODUCTS } from '../data/supplementProducts';
 import { Dog, Cat, Bookmark, ArrowRight, Zap, Feather, Heart, Gamepad2, Pill } from 'lucide-react';
 
 interface BreedCardProps {
@@ -25,6 +27,10 @@ export const BreedCard: React.FC<BreedCardProps> = ({
   React.useEffect(() => {
     setImgSrc(breed.imageUrl);
   }, [breed.imageUrl]);
+
+  // 모달까지 들어가지 않아도 목록에서 바로 살 수 있게 — 대표 영양제 1개만, 실제 상품이 있을 때만 노출한다.
+  const topSupplement = resolveBreedHealthProfile(breed).recommendedSupplements[0];
+  const supplementProduct = topSupplement ? SUPPLEMENT_PRODUCTS[topSupplement.searchKeyword] : undefined;
 
   const handleImageError = () => {
     // Fallback if unsplash photo fails to load
@@ -224,6 +230,36 @@ export const BreedCard: React.FC<BreedCardProps> = ({
               )}
             </div>
           </div>
+          {/* 추천 영양제 — 실제 쿠팡 상품이 있을 때만, 딱 한 줄로 */}
+          {supplementProduct && (
+            <a
+              id={`card-supplement-${breed.id}`}
+              href={supplementProduct.url}
+              target="_blank"
+              rel="nofollow sponsored noopener"
+              onClick={(e) => e.stopPropagation()}
+              className="flex items-center gap-2 p-2 mb-3 bg-red-50/60 hover:bg-red-50 border border-red-100 rounded-xl transition-colors group/prod"
+              title={`${breed.nameKo} 추천 영양제 구매하기`}
+            >
+              <div className="w-8 h-8 rounded-md overflow-hidden bg-white border border-red-100 shrink-0">
+                {supplementProduct.imageUrl && (
+                  <img
+                    src={supplementProduct.imageUrl}
+                    alt=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover"
+                  />
+                )}
+              </div>
+              <span className="text-[11px] text-stone-600 line-clamp-1 flex-1">
+                추천 영양제 <strong className="text-stone-800">{supplementProduct.priceFormatted}</strong>
+              </span>
+              <span className="text-[10px] font-bold text-red-600 shrink-0 group-hover/prod:translate-x-0.5 transition-transform">
+                구매 →
+              </span>
+            </a>
+          )}
         </div>
 
         {/* View Details Button */}
