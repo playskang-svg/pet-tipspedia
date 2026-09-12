@@ -87,6 +87,24 @@ export interface SupplementItem {
   searchKeyword: string;
 }
 
+/**
+ * 쿠팡 파트너스 API로 실제 조회한 상품 하나.
+ * searchKeyword를 키로 SUPPLEMENT_PRODUCTS(src/data/supplementProducts.ts)에서 찾는다 —
+ * 수기로 관리하는 SupplementItem 콘텐츠와 자동 갱신되는 상품 정보를 분리해 둔다.
+ */
+export interface SupplementProduct {
+  id: string;
+  name: string;
+  price: number | null;
+  priceFormatted: string;
+  imageUrl: string | null;
+  /** 쿠팡 파트너스 딥링크 — 이미 제휴 추적 파라미터가 포함돼 있다. */
+  url: string;
+  isRocket: boolean;
+  isFreeShipping: boolean;
+  fetchedAt: string;
+}
+
 export interface VulnerablePart {
   part: 'skin' | 'eyes' | 'gut' | 'joints' | 'organs';
   title: string;
