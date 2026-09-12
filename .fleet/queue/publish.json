@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-11T22:49:33.111Z",
-  "createdBy": "actions/34655420060",
+  "updatedAt": "2026-09-12T22:34:41.352Z",
+  "createdBy": "actions/34722981851",
   "titles": [
     {
       "keyword": "인플루엔자예방접종",
@@ -78,6 +78,18 @@
       "alternatives": [
         "강아지가수분해간식, 성분표 앞 다섯 줄로 가려내는 기준",
         "강아지가수분해간식, 나이·체중별 급여량 계산해보기"
+      ]
+    },
+    {
+      "keyword": "류마티스관절염원인",
+      "volume": 1370,
+      "grade": "상위가능",
+      "title": "류마티스관절염원인, 입양 전에 알아야 할 성격과 관리 비용",
+      "hook": "연간 관리비·성향",
+      "intent": "입양 후 후회하지 않으려는 독자",
+      "alternatives": [
+        "류마티스관절염원인, 오래 함께하려면 챙길 생활 관리 포인트",
+        "류마티스관절염원인, 잘 걸리는 질환과 미리 볼 검진 항목"
       ]
     }
   ],
@@ -419,6 +431,134 @@
           "priceFormatted": "13,700원",
           "imageUrl": "https://ads-partners.coupang.com/image1/zezutEHkj_40rgJ_zSWDizI7WJOjlHppUUXRSh0PZ8kTawQqME3xSTcPULmX8YjXKEyPGdYxmvrvKjxtxgvScXGyz_qSLS6Qfw-Ycb8aMNuvd4mmZQnlTuQNNqvYduwVr4VrLUyFL5bdw5chdaY9P98LC5yea4Mk5gLiHMREEx_l2ygsA9rY0NLKNLiRoUwPyQX7-eGBhJaDPNHnSnguFQHC4HAirTHATaHzz7udH6kdDUnOccjmvVMgrbhAu0EsGDkwZavQmBk7cn-BChWdd6YfjfZFKXmGBtI2J2W9jJ20ofXuWE7UcS87AjFEODVehqsW1YTVpo_zlt6-kNwQBNUplfsp1g62Cv29nBQ9SFWN0H5HHN4eXZh2307qSpoYaACdLNFGEI9P4omnn7yfqSJPiAX_2S3V2wF6txVleKmdGkBNxa8d8SgTBuogdfpYu3-z1bRFVYgvkX2GRxN6fGBUh02ZRfS3-3Mc5cokK1H3tcJVxbNQIidv3zMciuLhYMVYMpZrdVBeobdi8dJR07-5QEmk8RgAUA==",
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7529907123&itemId=25744739894&vendorItemId=95128477541&traceid=V0-153-426ee4072e543d04&requestid=20260912074932821303242089&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-12T22:34:36.236Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 33000,
+          "priceFormatted": "33,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/CP8zj3RxTQEIvYpVCPf55adkAx_q4LaBv8Jgd5YrmB-GgErLsMZ-qGAD54uLfU69t71aEzMVg9x3ITSS0475dJI7KKnj6ZF7Xp_nM5vzDI2rAcI4KemD4ImqX4FyazoJxma_Kb7rrvuLxaXMJGXQ5SXKSWQVXW8yrfQ6hWgQ39_8N4rhEMjzk7wL7cga-dp1DSvCelaRe4UnIYc-11h9bPBIfNavqunQQUXNGQN2X2_9wWunqY3qNXj1djmUqz3vTG1qkvWuxqN07WJrp8H9Ck_faEjsPeKp_GVdC6tZ6nKYpp0KBV0ndJzo2gDzY3DDGa-wnl1_3MHuK2P0C7VnH0zlSimAeOG6tdOMNoAZGJwUkiAeEPPvmr5vCO_f_vObyu1DNBcejUtubuGqjlGViKZX8_RWatsyguHGEDFt4OLeZECCMoxAFjNI90Xxtx5m17zCfbZgTuPCnSthCnTSxjYrmE5E9QAyOPZehI7d6efdc-e86SLY9ulzLPV_7TiKEXzjuyXFjEhYbyt4LCmg_q5TUVCJVyUS9cQYFjx7O-vFGIPPIxKGBQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625337&vendorItemId=95726343658&traceid=V0-153-dab245bb8b21b936&requestid=20260913073435986015328647&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/PyKO1aVxkDAhfI79P5vKNoQ5iRyrbV34xjlJM5h9M0PnNs-Ef55KM87NnJDn085RhSAmvFv1Mi-wTWr2IIvzhValebqY124EgVratTmLDYDLCP0oH158AmIlayhXoKefYF5y-wgf4cvuWpSYW0qCIE3C00xza0-hTisvSZMo_UGZc8N1SpG_tOpCZgaOcZvZYhFJrdp3_l2wfH5U6B_wTI-O0PhzaOdeWUmilh0aewuQx_ec4y2gxcz7RwsfKC2FqSud8djtyhSi-15-T60tzwcq_AF2pfZ58E70d6kcjua9zYF1QqvYasZmzKcjrAUi6b7TCdK6fxwVfpNmCIWRS0m_Ybs2WFN7kR_svt3IHiKRxRwKLcr8-bjCqoSMWaRV5Ng--t9VL7yso08heAhr6cRNz6-0DBdEwFgrEPGhSH1N0LzPVNgLllbfe58v5gynK8J6CIViai71QY3ePFJHX5m312yrTV64b7iUNFbpOvN-JMYhB7U4GCHy-TzmH7lw3n34NHE_Ihhj9WsuaJ6SqQwBa0z9dIRCwdVUMWu7LjJpcUMRip46",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260913073435986015328647&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-12T22:34:36.709Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "토이푸들수명",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8500495487",
+          "name": "앉은 토이 푸들 강아지 블럭 대형 M, 그레이, 1개",
+          "price": 288100,
+          "priceFormatted": "288,100원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/Lz6rLJMcObdlBf_tL3LSpVB_pmLp0X0qg6oO0ctlr7WqO97b8ynLLkyHEnb0LRZ7c-MLxPnW9yjKtDkWFYkV6S_IYaYkS_vYK1tA_PZmSq3rzIwrMYER_JGxMltxNurBcfQzELVKhWtDu6YAzRL8Vy1OE55VhARsyose3n04FYdNKJjKTJzolnHzOJZ97qMOw0GRMDeAxQHd4nIfz0bPc_GYhlZ9KBD0xcUR5ry9Qj5CZZV8HP6UIw5q-0XY14KMrwU8mKlu-EEb8tHIRYUzzO4jv9vSutPht8emg-DeAvq6KAZ5xn7ZBf_NLyKKdUl3pTP6eksdxThcRIJTSGmAxQtKxddE5U1Ac3jBsbqh11zcCfB_V-SEJEpoyasstEhTzJbj13UZ0lB0CmKTr_ws9t9W41dPM1Teymbk7yxDkhL5DLDLRfIkJTv_oO7M4-6wiVVYR9mrk4egstAv2qRxXXlxddlJoZ2Dim2YChK82UyDSJIh8z1pHhFW8lvokh679QpIHQfy3YsUsWcWe1Oz",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8500495487&itemId=24606781528&vendorItemId=91618173266&traceid=V0-153-d37963704ec04e6d&clickBeacon=224c9fa0-aefa-11f1-9898-92c8c064923a%7E3&requestid=20260913073436501170360336&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "9216346792",
+          "name": "[푸들나무] 뽀송애니멀 바스락 터그놀이",
+          "price": 6200,
+          "priceFormatted": "6,200원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/bgUKzuHmoaKi9yWDblgJ0Rw0fPIC5DjqZAEL39j8eCHF2y7ZFpInY3PvMcRsMi1E4GTbf73Rv4E8c3rbOP5scQQqMIk4EYEYev-EGWJ0eaXGGlmd8ces6c1Pfx-mBsfBwwWgT2T1Fuws90tv-stdb_IuljUlfO29W51FkDnCJk90UFDN9n-PPoHvoToeU9NaBVraTR4UueQLhyQGO60N7oSs915qIzr85OWab6Ai8oxKfvWn98_6Cfpf6hoMBML-bAuUcS2pLoAHE4oAQJCaMbKm-jDWCpW-IkzHlbDWnNw_VN_ihu_vVLHiKtzzjkJl-R1FFR-WW5Sbr1xOkCHLIgpXfbGnHYqVPXBQL7gbbb7HUqQ8nUJ31zOegCO7cVDP2_m8P_ngKQqAfDp3QjIQ9slJIcCi411q_ziGhd3G6BQExWf6Fst_iC7H0surBCV1XNVR9JJV4PRrLAVfeqhi5zvAVAHDTKzjVFK8P9V2o2mTkkXMjUL1qPMv5CZHGKnIvQtW6crdDzRTOquLIyHLqARUfOmxzzm0JQimeeDUq5QQ84gQQrfCaYRTQA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9216346792&itemId=27203839625&vendorItemId=94171173925&traceid=V0-153-a4f6ab76860487ff&requestid=20260913073436501170360336&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-12T22:34:37.572Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "류마티스관절염원인",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9574775975",
+          "name": "펫아미고 타일식 흡착 비발수 애견매트 45cm 1매 강아지 미끄럼방지매트",
+          "price": 2200,
+          "priceFormatted": "2,200원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/B7MnFLF6f0hKa11HB298tPk08qxkU7oKa3ytKhWtk9RfyNMV9M83hFrCdYJGvw8Arl3uXodpnMuWhBfuBcZvsR5eHsXbfAVgMLdULLT5nr0XJ_VaLIXM7bJ2HIRJyKIY69BMP1_ayc6U4YM4bNNkZtPfR2Riclb4iP0hdcIQ2tedSlvAblB6vRuYv_tmNFBur0ySGhSnbCWRoXbQXP-cu6VdEvk7xLyR3IEpgQQ1v5-T6vi50VQJV3b0Ndk6X0YDTged_TsLysmR2iOfU6jYOXsBdn-qsVuSzrlqijrYewB0zzpLwsESGRUZjXyYXQodvIO0UI9VF4efqkVm-0F6ib2pXQfAlviPWpPjaBjs6UG-c8KRC_quegRYSCE1qOIQC2vsimuHU2lZA22QMfadkLmPJP7RPokKynDz1zUjKI5c89BpAWnamT9-kzRDRjAQWQmAYsh2bMj36RfvcmMejsqquKp8kZnUK8LHs5lyxMYTe1a6cPrxfyy559uCf-nokMpAjk-RcV-bhqZoNbRiLOKE1aEMo2Fd45n3q7-mIj8TbqceazF6fUdLz-bqz6Bs6v8V1Maryl2ljfRarGrbPdmuGnAlmsQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9574775975&itemId=19357192692&vendorItemId=4607450759&traceid=V0-153-a422e0e5d5356fbc&requestid=20260913073437349044777511&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": false
+        },
+        {
+          "id": "8393322081",
+          "name": "펫브라더 강아지 수제간식 국내산 애견간식 상어연골 70g",
+          "price": 6700,
+          "priceFormatted": "6,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/MzjTQi9FbRcX19U-M8eCEGXRBMkwTGHtDGg3KMqy1doxPgw5RIa0yqt8j5JoLD9mdKTPoTXcLSOqtlpx1xrF63Zh5xZglk17rte-Ga6XWFQv02645PDC5PBuUYOv5KlXDJQZzo6hFqCbR9uizIwXSPH2mVr2Zk5xU3_IbawvTCkTaicNBdoAgapG3kb9ua2xZdHGGxeVBeaJ9affo2CIsn0dSUGttmnTp2SIGOWjmMlAXqPezuerYLHmzQg1tDq3xQLnjQ05ELLtsB09c5zaZXgBaI9z-5gfn_hemB4_c27r1DDOdmFYsjQ33AvFlCJA97VLleTo0GOuUgcliR8X9OmkyNzcplgDpdIeIsLLGqXMeiE7f3KaCtDYdLe3WqcbuB0CBaMjoKhvOLV9n-bJMyR0ChIX8i9bvaRAE6d1GixPY1MXAteSzbSQ8Zy9JLq-a_FighPxy-tKHAvRCXIBxoFvb9HNoxRQ_x8hdZepLQSmh-jUTCvW2wTlqWZUkZ-3r-tqOr26G-PM3bMm_EQrrBEjZSVaYxfzvjcvMgQxZ2NqUJN-vM8=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8393322081&itemId=24263482445&vendorItemId=91280170426&traceid=V0-153-f9fafb865d74ab43&requestid=20260913073437349044777511&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-12T22:34:41.321Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개사료20KG",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "7851618720",
+          "name": "팜스코 1년 이상 도그닥터히트 건식사료",
+          "price": 23400,
+          "priceFormatted": "23,400원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/OerAjuMo3wA4Zu2YOVAkSP9ui6GUXiMFp1AyLOtxYp1YQ2bZ7k2-vqLw1LxR1_Id-W3F6IAPvl_q-pr0D3IDaJBBQVwJRLnv6A5kJ_bdHcAqtkfxui2Fzv3tOnn9kiFF2tcCj7RJrL5r3DRYyOphinOlyutkoJDnDJZ8t0Y_2rfsjYkevGrXofOsKy5k5TVdIkRrc00AKzIvi4WpJ00loteeZ68Cj5Auqaa5Bo60tyaWflIemVdNQHt8UYYhH0q0u6LzcyfjPiBRJjJ4oC6EatHnIAK32JSXQrQc56YRjwFVTbvG5bivQgAlhttE0qatlnXRlSrqEtx1sF4D4zHqfrouLDv9j6145ziqV8wz2MTKHNf_fx38ij7Wb0lvjDz2galsitAUf6DKtYGXgMscUvS_zWMxMYi-7ZFxTUZ4jYf3MAEgbmZ7sePvJQe7oXAwIoQDV41_E0_MK8WB7q44X0IAkG0E-Qyz7KtZcztMy_Glb1EPjVi-bvhyH1YPifT0TAOaZYcESTlfBRkfjenPNuabM72W_vJAbcPgpwmhQ-eb_b1p6uebxXSL",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7851618720&itemId=2338549321&vendorItemId=88459109499&traceid=V0-153-679a1fc57a2af943&requestid=20260913073441039020737972&token=31850C%7CMIXED&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7342277783",
+          "name": "도그랑 전연령 강아지 진도 골드 건식사료",
+          "price": 28570,
+          "priceFormatted": "28,570원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/kTALr317JHpLrnoGkY5-AnpHSUvtqd7t7tOoeJx777WNnkgijcWDiIVnZIQpP2qKRu_hLUAivgJHhEPohSOiyIIMB2Qp7WDji7c3NN9k-yxcNnwmfe_UOQGV69veKm7fP02FcnS4PaV_KkKRj1AgsgTQcRzRBd_MuZAmggHh2kyodJ8Zhwi0h0qXuufMHK04s6yBzhueOBNy71akUuWv2oihhTQBmG5ZqslUj1Wh5KUBoAdswGLzOItpDos7dYoEGLVES9KWKfvUc0gxUfUB-OCKWa59Ww-62DlJKOdTAYiXoXaohXxbj4ZtpaFxcpyb1yEJ6mdM_z2LDAhOBP3MbJWU3K8AY6wNJds5KNZCbf-QTmep5A8CXE6SkIlZveR1tX_-x0wNxnmUzJarnp3Ey3OyMHtk3SsGf2OSyEJ9THn_JMzGau6TsaOEQ-2sNCfYATh1HHEtMWqWgiwNqh4y--JeHUi4JVVOdvYo2m5fcf5kC-WRxs8HmB3vWV1mWRPCTvMcICyTV-BmzjR5UYrM6anbkRqC3cFhaw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7342277783&itemId=14147571815&vendorItemId=86892927217&traceid=V0-153-6dcbf808c33122b2&requestid=20260913073441039020737972&token=31850C%7CMIXED&pt=0&slot=2",
           "isRocket": true,
           "isFreeShipping": false
         }
