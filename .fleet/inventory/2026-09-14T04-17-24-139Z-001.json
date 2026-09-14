@@ -1,0 +1,14 @@
+{
+  "site": "petpedia",
+  "label": "펫피디아",
+  "domain": "pet.tipspedia.kr",
+  "title": "인플루엔자예방접종, 입양 전에 알아야 할 성격과 관리 비용",
+  "slug": null,
+  "keyword": "인플루엔자예방접종",
+  "createdAt": "2026-09-14T04:17:24.143Z",
+  "createdOn": "ec8a2071d9d01bdf53945747ae9eb446a2abc4f0",
+  "files": [
+    "src/data/blogData.ts"
+  ],
+  "patch": "2026-09-14T04-17-24-139Z-001.patch"
+}
