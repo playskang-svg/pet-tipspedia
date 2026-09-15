@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-14T23:28:43.826Z",
-  "createdBy": "actions/34908801654",
+  "updatedAt": "2026-09-15T23:12:31.232Z",
+  "createdBy": "actions/35034356075",
   "titles": [
     {
       "keyword": "토이푸들수명",
@@ -90,6 +90,18 @@
       "alternatives": [
         "강아지양치껌, 입양 전에 알아야 할 성격과 관리 비용",
         "강아지양치껌, 오래 함께하려면 챙길 생활 관리 포인트"
+      ]
+    },
+    {
+      "keyword": "개별포장간식",
+      "volume": 1340,
+      "grade": "상위가능",
+      "title": "개별포장간식, 성분표 앞 다섯 줄로 가려내는 기준",
+      "hook": "원재료 표기 순서 읽는 법",
+      "intent": "사료를 고르는 보호자",
+      "alternatives": [
+        "개별포장간식, 바꿀 때 탈 안 나게 섞는 비율과 기간",
+        "개별포장간식, 나이·체중별 급여량 계산해보기"
       ]
     }
   ],
@@ -751,6 +763,102 @@
           "priceFormatted": "9,710원",
           "imageUrl": "https://ads-partners.coupang.com/image1/e48ceqjzeiLEdahWe6Ni0etoXPDwUnLRu29NUzcOCsRKJ82_VMkiXHZRZxBCWJ9Dlos6rw2vYEIGpiviCkNtlyzzZ3jUmXU8wyR0N6jfIc1wx2PGdvBWPkP_WlB3gVLLIO-B_PjdhYO9jNasBQaN3Ctjb9xvUjDNwMC2YgyehVxazsWU2UCN4ePbaYxCUpypU_LLhmKd_WxdKZ5Psfy8aVEUJQhnUA6at6Ykr1WC2A3njsmoK8hU5lsvCQxEscMcJahzyxCKygUX1yEph6WwnIamx93eVoKaATtpRjnuF-fQy1WZeLpwg4cXIgxTnkMLGo7QkvskoUPuiqQ-wp-ibBrVSs9FfLTs7Hu2WkvznxDLbl_h48Ibu1RFDBIvTKVji_e2ai7aQvBBM14PFK_OKaZv2ZeHzfTbXjN2sfM3ljXJfvDgj0BBq82h_xQ6HjZcp1pxFUu66Ej3X46iB8yWnK51_3VEtXqIaCsm3g39_ZJTc5OtoQmaN2EEu27caS1Wk9y2-HLQmm4dHK5d1V6zQvPSC1Fkvjw=",
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=1866947&itemId=19037337260&vendorItemId=86161214077&traceid=V0-153-6901ac1e34693abf&requestid=20260915082843556311808644&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-15T23:12:29.547Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/7iQpbJfqAP-OXHVL7tIswlnbxll-Pm5trWHBt9sUK2QbdzjkyLrXgknf7rjQF08VUlOZjffDbaeSvHcwV113nvHQ0HPiETtR52AbAYObAAYRiMVEvsasUzY0243Y9iEASkcjly0Yn9Wol8aDbfipxpLxqOhyjH4aM1oOj0OrmxPkuGVopKPTi-Pu6dqOdKlmVTMnGPML2me6PmrTD1FfBNVQ2L8MZ5v36KfQzscZV09WR0uTk0mUlUijZITvuqgyYJgbGPHmyAS0oDNAr-zeR0qROvrnuo4yUEouHWFS-S1Rj-kS1gEMoT5jAbHn1p2GQG7lf3k_yxuVqa99SJjwdFN32YBNBjOQ2ehwuu0I8zsORDE_i7QDtS51Kq_WY0LQO7jN7OM-Si9eIN6WjMf1aXYHol1UFbTw0AGCfrLPSysBLQZrJFN3EBIWthslmF_khxFzrsL_aJjd1Wo9QbxslONE6_55FkiWdm6cfJqdQYt1nO9bfJ-m0cqxFhScogRiDaD8ovK3PD_Xuh0Vaa7XZyyyCfz8MPtxFfnIttaEpVaeK-M7mfpa",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260916081229333092780179&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 45000,
+          "priceFormatted": "45,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/lnrKOnY6Wg9TSD3YljxAwQe23u3mTwiRv0Wr98IMQuh274iTymPbUSEd-QX42d568EktINnwDOcZy0pBlUGzgWynGOUk1WPqgtzZFlBJ2Hj9_5gHOeAaK52Vh5ikbFP7tLPjVQOAmHJRhAPdRKucBlZAXq42N65nAG2fkC4ZVTKtFuT_f0jPSUuBkN-NxgCOSCNBuNpy_engqxJfJcdDE3UIN2Ca-wIvUktcXN6wV2AuXOdi5r802hZYjTq-tQ9Ki5f6KkDxaAQrQZMBLEh40Y67YP1migcZo9R7AJKL5bB4DRavFMxDNo58l4_aCfqq2lhjfx31Fgqx_tePE7aXtz2-YMRQ0wqwyVHXFHm-9hFL9p3xmXXRPHatMrRs6DX4VQjWFi9tvIH9M0nK0l6t_tK4PiipnyfC2BcmipUCVcJyu7LSbbqaP_hW3aeRa6d6FXfEZJtvYv_ewcHw7U7X8l1g6ted4LagerSRaDsA0L0XRplh_3N3rlPiB55u27Oq3NGPiMm6HAWHnd-LpWY8bkPJzkkLSBBCQn-CUtcrLPWw45nCw8wk",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625365&vendorItemId=95726343669&traceid=V0-153-dab245bb8b21b936&requestid=20260916081229333092780179&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-15T23:12:30.408Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "토이푸들수명",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9300697741",
+          "name": "한삼인 푸들 강아지 전연령 가수분해 피부관절 사료 1.8kg, 2개, 1.8kg, 푸들",
+          "price": 29900,
+          "priceFormatted": "29,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/t2RbXRWTFEteWdpdt8XtI1pgeOsmdrH4GmIMro2ekPtY_Z29OUosA2t2-KBmPsH0PUIk5ab9n24VXD6TqoLWG0V4r67AEIkLsxzswG4morA6FwqJ7uq-QqOgGEnXIh8WPf0CeWXXvzXyy28qmEP1Z4e1klQTY9grW1ExvR2MdWV0Q3KsIw38-Gl9y8GhhClOZbhOiHSkCJCunEtq4vACTlSzvAHGVAoXmMCVXP8F9jTdl3mvC3TYRzSb7tSYDgZT18tHPhq1-6yjn5qaIWkMhV9ZvbCmNrC4pK2UBaIBK16y-UpwYOqnJX61u2HDNyP-FaYUjfYCz8dKcql_YCFNQKFbiOJNwxAmtOlFINBCUZwp7TNT6Vhw-r-ndNdjpAv1bXXO8OYXFo4QqcnvpxJEXoRQ19TIl6mtkltBRRfnpD_hVLaEq5LnMvhxtsVZwk8pvEdoK9KQJXXwZCoTHoUsylMDAyLbDtRSYSkHdgY47UvRNVzNK2_3KtNy4Fr80qDcXHhZ0MGPl951T41hAHlh5BJyYlxn5Sy-l13BOcQ=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9300697741&itemId=27923241284&vendorItemId=95476730230&traceid=V0-153-5929203a0b53feb5&clickBeacon=ecc36f40-b15a-11f1-870d-28d0179d9a2d%7E3&requestid=20260916081230194148363140&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "1280241178",
+          "name": "펫스크 강아지 입마개 겸 미세먼지 마스크 민트 L",
+          "price": 6500,
+          "priceFormatted": "6,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/hBK256CCMr-4JZEChP0RmNi1lL9bBlVbwTOjJ5ylA_flbTvuHL_wjuIq9U5vKfP5mQz6rVETdn6rMYUO2AYmi77dYtOBLjEkMG2emTVo96CwuMpoSV5BsvN8NVD81KOBMCHHtmxio5nXE8e_oZU2YcL7i-hZ-8F7qhv8jftHwBx0751VJobTgWsuDfJaLO4Dwlb1UWAdr_vW-c3hnjxja6sHnGzd_MLh5D9JA_-Myd0V-G5IlOqfazSiVqjbdb0dD55uneMsoRVk-ALQx3t6OGqxQcFNWxkXSTPbE1NTPautFhryJ4jLj2EWY2kZKuQFEuTTyOwChe-qYn-4i6_SLaYwR_ceUn8mCN9MfFIyPyZgD6hf3fc_-cp2pZHfPV87_jbyCnvDGvogbsQnbgwL2XZVRdachyRGB3bcw7Rry3dnzcK90wuTdWt1n-eF0TmclbNU_EcLdVMi9axY3y7sqtZwZymQ3_jV5tQOq61NM7oJxKop2dnkIrL0IxFumrxMTv61qSxi-Nm23CoUgk-0kVcZgu-C94QPyfSyFBtZPtem7msBcRjwrM0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=1280241178&itemId=2288160324&vendorItemId=70285227416&traceid=V0-153-3fd275b692fa6e91&requestid=20260916081230194148363140&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-15T23:12:31.199Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개별포장간식",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8312125422",
+          "name": "사무실 과자 세트 촉촉한초코칩1 크라운산도딸기1 버터와플1 뽀또치즈1 오예스미니1 화이트하임1 초코하임1 빈츠1 마가렛트1 쿠크다스케이크1 쿠크다스화이트1 몽실1, 12개, 과자",
+          "price": 28800,
+          "priceFormatted": "28,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/PSyq6BY4GdSlaTTfPVbnJxdBLMW6-LM2ywNzZzPlzh1bon2RRQ9AoaUYN441qkmWN9AhnGTm4p1agwF-S2v20dhuV8rGpy8G32GIhCs-oGKw6xjzeKnb1mwe7qnfcle6-I7wX25SUHTCQlCfS1uRfwwa6WoVgVfr8UsLkR5OMp7O_86PnDoZcDkgU0FpAv9ImYl2MK4PuWJerexs6UXACCARqsVcDNEbPPUQWqmiSJuz_wphI4oBvTb5wASZdoAmxK-W5XqTIOrCQ3v77hCmqOfwfQ2rqehgayT7V5Qng9Uz7PeWfFDrgAtx82ooNGleoWoOaaBo4mTzDyfK4HDwoAACHBl_ElgYTi0Kh1WLVqknKavfa789_Fte_PMlFVv8JEar9ENZLzq4PJeqXYqjIWmPTt6mAipgeeJqH_1MI-g6e857KlWKS573RSxUmCErch15oLYGbNNWXR1MG3RU_DR3EwA4VyMwnJnoHp3Z2Zp11G8q3TnxOwjWIavh9wuy_H8kywvSOWY75fNsH3ZOQ1M6JrDAfZXI0zWwYGQHMA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8312125422&itemId=23985802651&vendorItemId=91006867418&traceid=V0-153-2ea4b06ea743f473&clickBeacon=ed408e80-b15a-11f1-bc00-af230358d33c%7E3&requestid=20260916081230996000563785&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7679943903",
+          "name": "델포유 오븐에 구운 십센치 파운드 케이크 50g",
+          "price": 16890,
+          "priceFormatted": "16,890원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/z3jkeD38p0tRqzcTz56smBu-EZlohUO-spc--abA1_1hQwRBF8HDXPdXtRugDwBgWER_G9duzZnAkXPNl4n8gafn77_o6ZdZTj-SMLgjjVPg9MAfQa_M0vd8wpuLmAlxYC8B1ZFgq6oJZ_izzC92hqkNk8ZVmbcW9_uGKLdl6Qg1ayHdBBfYPOKKO8zKY-x9gLoomVGPes6Kml0kWeMrG-9Hom2Ve0a9KidClMb7-ZznloKyp_VcB-crcczU1O15euEQmFBcQpokLpfcZvxCFM91FN9jWFvM3CwCpvttooDBKlXY2lIT7HM7KeCYMVYPQR_09TwhojLZC0zdxIKTp3moS5w7frhWumTZFeDDpKwVZFLJzfU6fX7_70cV8WH9FK53SvYNxtiN1SHynURRHqY57w87o107GHZ7siu2D_iVzZ2d5b_PPGPKSjAXEIG536_5L5IcfW8eb2chMziY-m6RgtTM_khwLPozn0JSNkf739V1G09DYnVOyVLWlzeCqlqjUmnhf1UeC74340z7ELAkjPaulpczE7Ysb0qDBToI6Qz_EvqhJkkzWQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7679943903&itemId=24752724094&vendorItemId=91761207113&traceid=V0-153-aaf8e38a11c1aab1&requestid=20260916081230996000563785&token=31850C%7CMIXED&pt=0&slot=2",
           "isRocket": true,
           "isFreeShipping": false
         }
