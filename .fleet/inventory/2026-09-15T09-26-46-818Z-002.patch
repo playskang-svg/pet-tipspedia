@@ -1,9 +1,9 @@
 diff --git a/src/data/blogData.ts b/src/data/blogData.ts
-index e62e6d9..df8bb52 100644
+index e62e6d9..7eb510c 100644
 --- a/src/data/blogData.ts
 +++ b/src/data/blogData.ts
-@@ -433,4 +433,111 @@ export const BLOG_POSTS: BlogPost[] = [
-       { label: '국가동물보호정보시스템', href: 'https://www.animal.go.kr' },
+@@ -315,6 +315,113 @@ export const BLOG_POSTS: BlogPost[] = [
+       { label: '대한수의사회', href: 'https://www.kvma.or.kr' },
      ],
    },
 +  {
@@ -113,4 +113,6 @@ index e62e6d9..df8bb52 100644
 +      { label: '국가법령정보센터 — 동물보호법', href: 'https://www.law.go.kr' },
 +    ],
 +  },
- ];
+   {
+     id: 'dog-influenza-vaccine-guide',
+     title: '인플루엔자예방접종, 입양 전에 알아야 할 성격과 관리 비용',
