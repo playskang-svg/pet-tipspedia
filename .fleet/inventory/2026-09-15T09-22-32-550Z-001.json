@@ -1,0 +1,14 @@
+{
+  "site": "petpedia",
+  "label": "펫피디아",
+  "domain": "pet.tipspedia.kr",
+  "title": "개사료 고르기, 건식·습식 차이와 체중별 하루 급여량 기준",
+  "slug": "dog-food-choosing-guide",
+  "keyword": "개사료",
+  "createdAt": "2026-09-15T09:22:32.555Z",
+  "createdOn": "f98d7d2320700d5992f90dc39f9f9159c8f512fa",
+  "files": [
+    "src/data/blogData.ts"
+  ],
+  "patch": "2026-09-15T09-22-32-550Z-001.patch"
+}
