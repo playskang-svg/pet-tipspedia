@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-15T23:12:31.232Z",
-  "createdBy": "actions/35034356075",
+  "updatedAt": "2026-09-16T23:17:20.745Z",
+  "createdBy": "actions/35161365947",
   "titles": [
     {
       "keyword": "토이푸들수명",
@@ -861,6 +861,38 @@
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7679943903&itemId=24752724094&vendorItemId=91761207113&traceid=V0-153-aaf8e38a11c1aab1&requestid=20260916081230996000563785&token=31850C%7CMIXED&pt=0&slot=2",
           "isRocket": true,
           "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-16T23:17:20.713Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/FFxB1KNcEWb8VAy8FAL7e_QqVlnins8rXpyYyrzkfE6IirdpHDw16oqmF7-I-R9AMbYpWwzZ1q5qqV-0-3g1RVhebyIa2byB51dSUIkEGRhGabPQwY-WMjJbwfRRRTMlSB4zTnrW0VXBeFUvVuko2FMYBeQHxDX2Ha0SZevpnQzzh2XPh0hOvc-PMRdMfzvaOXIqsQPR1riXWF_xZtcvMqsecJm0PMdCqvsgss-8OIUL5uPeKle4YMIQcHe4a4MLOnjZ1ocH4l0bjV6T0vz9dP24JmXysLi2amVHeOnbNaJuSq7cVh0UM7_hlxv5vgsRsEDKsK79COcFTDck367Hqw8tG2QSyGeOV8Pa_qEZIY9N6onpRfdoQFMWc-NBkOBqWvDp79gejY5XvVsshDFawwUg2P1UxyfUQPYBxQ_ajfXobzIsyCFhvk6IoBSPFQQejKV28NckDiVMov_s3Lo9NDRxbgpfZZIVRb33RT_0DujUTeSnpFTn4mY1-86HYygEfq-yqam5sRMNusLOOcrUMmcwNhSxk2FE_Ue9J3O_LbFB--XBVEo8",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260917081719034311472133&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 45000,
+          "priceFormatted": "45,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/yjdBIW0AmhRXQz77yt62eLgpxxMzpPfMI5mXI6JqV8-B1b0zf_GvQSD0TivT1HF3f450C9KQWXDWgGFJ_eRra2fLL6irvm72i8Dt2nyNQxjpWECKj135wx-sJHVzYEY98WT5Zc-BZf5AChvdNsIOc_bI2IiCj30a93YDdrMplbywwf1pc-VumEL09kvAh-x_tj3UpSu_sR_c0gHN1QtpZL8O-bP9lcBjpVrbvRuU0fnd8BFPmORHQDGs4FEd28cOVbVCSgtsRPXPhkEIyAMKO0R4wL3IkvmMXtnKoAgFhU5vQNZt-23eto1dpjGAtWcRC7jXvgBwfo1Ij8UC6YGoHjh_uWmA1rzaun-RZ6tZEZJTOxhl4X857Ic7z0G2bpqqB-RXCb2aB2Bc2I2YnTev3R5OIZUAMxCIdGuw3KWcQGlcy9s5TI-OcxqIuhRNxHvQS_oA9G-XQp8zrfs3ZJaj3lJVynuKaP87Y9uMDJaupL7-1NgsQm7OS7eXqByG6VaxU81UOZ7t5Hk0t68-7qFtkTU12ZnHNzgwLrqjpUeaQHl39xhB359l",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625365&vendorItemId=95726343669&traceid=V0-153-dab245bb8b21b936&requestid=20260917081719034311472133&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
         }
       ]
     }
