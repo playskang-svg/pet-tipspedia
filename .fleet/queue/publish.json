@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-16T23:17:20.745Z",
-  "createdBy": "actions/35161365947",
+  "updatedAt": "2026-09-17T23:07:05.683Z",
+  "createdBy": "actions/35285063161",
   "titles": [
     {
       "keyword": "토이푸들수명",
@@ -102,6 +102,30 @@
       "alternatives": [
         "개별포장간식, 바꿀 때 탈 안 나게 섞는 비율과 기간",
         "개별포장간식, 나이·체중별 급여량 계산해보기"
+      ]
+    },
+    {
+      "keyword": "장에좋은유산균",
+      "volume": 1420,
+      "grade": "상위가능",
+      "title": "장에좋은유산균, 잘 걸리는 질환과 미리 볼 검진 항목",
+      "hook": "품종 호발 질환",
+      "intent": "입양했거나 입양을 고민하는 보호자",
+      "alternatives": [
+        "장에좋은유산균, 입양 전에 알아야 할 성격과 관리 비용",
+        "장에좋은유산균, 오래 함께하려면 챙길 생활 관리 포인트"
+      ]
+    },
+    {
+      "keyword": "특수건강검진병원",
+      "volume": 1330,
+      "grade": "1위가능",
+      "title": "특수건강검진병원, 잘 걸리는 질환과 미리 볼 검진 항목",
+      "hook": "품종 호발 질환",
+      "intent": "입양했거나 입양을 고민하는 보호자",
+      "alternatives": [
+        "특수건강검진병원, 입양 전에 알아야 할 성격과 관리 비용",
+        "특수건강검진병원, 오래 함께하려면 챙길 생활 관리 포인트"
       ]
     }
   ],
@@ -891,6 +915,134 @@
           "priceFormatted": "45,000원",
           "imageUrl": "https://ads-partners.coupang.com/image1/yjdBIW0AmhRXQz77yt62eLgpxxMzpPfMI5mXI6JqV8-B1b0zf_GvQSD0TivT1HF3f450C9KQWXDWgGFJ_eRra2fLL6irvm72i8Dt2nyNQxjpWECKj135wx-sJHVzYEY98WT5Zc-BZf5AChvdNsIOc_bI2IiCj30a93YDdrMplbywwf1pc-VumEL09kvAh-x_tj3UpSu_sR_c0gHN1QtpZL8O-bP9lcBjpVrbvRuU0fnd8BFPmORHQDGs4FEd28cOVbVCSgtsRPXPhkEIyAMKO0R4wL3IkvmMXtnKoAgFhU5vQNZt-23eto1dpjGAtWcRC7jXvgBwfo1Ij8UC6YGoHjh_uWmA1rzaun-RZ6tZEZJTOxhl4X857Ic7z0G2bpqqB-RXCb2aB2Bc2I2YnTev3R5OIZUAMxCIdGuw3KWcQGlcy9s5TI-OcxqIuhRNxHvQS_oA9G-XQp8zrfs3ZJaj3lJVynuKaP87Y9uMDJaupL7-1NgsQm7OS7eXqByG6VaxU81UOZ7t5Hk0t68-7qFtkTU12ZnHNzgwLrqjpUeaQHl39xhB359l",
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625365&vendorItemId=95726343669&traceid=V0-153-dab245bb8b21b936&requestid=20260917081719034311472133&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-17T23:07:03.898Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/MuwlyG8XSG88P4IrMm2j1XeZT6R-rfkRU5udzYs10CCOqX56KjKL4rrw-uk5QPxZLtZt9ivIb6o4h7KVkj_608q8kNtMRP2uVod9sV4zUYUH5LV4vc0KHOGgNXRiDjzK-MBrpARlEvxI_vqXVwoQkYA1c6gSGlpJSrX_ncUKf2ioj6BfvcYG7BVOSkhZjXJTnBd8VeCF4sgbXXn-SQ51-5e4MPx02dbfmrxNCJy9Oue9RN4LbTkbhRa2U6qA0XXqISfx8dQuuTWCNJc5Nottnffl_00e9OIR6HFG1jppE6VrvQsWeTRN0Tf8__KtkZKgUI88d2QIoQapOO2TY0KLmFd0uaGECObJBncrKJDQvoiCqGGHRaf11sUui7F5dVYZUM6v_kkBEb2SgSrA9Dp7wRILVO926b0uFZeGBN97N0eFaw7_hr1UIDjZ7SNh3t1zF6JL_BxuB2D2Uo1M89SV05A2QgL-6qBtdt3A6M1J0tSQqzDJqgao1VWVyN-J0zoKrOb9p65V8L0bdm6aR0Csx3IHiDzaYnP68igJJki-Br4ltRFBYi14",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260918080703700241841062&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 45000,
+          "priceFormatted": "45,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/dUawL1eLJKKf3tlidYzjsq9IIUcG3UYnE-XzwZdE8N_2le3PZYQhIPn7VhTMb1HBSKsK2poiG4foZa5IbsdvUUr5FXTgeIVXrZSLsacWVlgNNE6eLUpuY05FbU-hIiNV0Z9banOYvS58zYf0PDFNkS8dQy83bU6aiYv1ymGUbLb8guiN51ckw64M7yVJgdJpC2rtLNjxYNpvtUmRN6TTteUUayBrRtmCxpCkIMbSGMYig7agfKKIu_4sRXRDeBySLCcJBBtC1x2RFPSxjA3JBQodTIPIPjBNwpSy2lunAD807Dd91eLyi5BvUxk4eoS6skIuBOWc5Qx2KK_fjgQVpH1MxDEu_WDO4iTMTHTNInjUbDa0jbdSwTE65T8V91NA35VVVpDng-cHbiA_qIIrCxUIVEALjoxwp1DrHZOAhT_J-4NQdgIUTX-q0U1TSeECc2IJvGvg_39PYo84JzgI0bXppbVNIYEuxDTZiBZGUHEdMwkMz_HvXGTb0Uu-5kkrl7ZfKnJOde1A9FT8wVlOfTmSUCkgI69d_y3t_7d1rW1RynR03HvnhA==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625365&vendorItemId=95726343669&traceid=V0-153-dab245bb8b21b936&requestid=20260918080703700241841062&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-17T23:07:04.667Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개사료20KG",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8301689344",
+          "name": "팜스코 필드스타 제니스 프리미엄사료 사냥개 수렵개, 1개, 20kg, 닭",
+          "price": 44000,
+          "priceFormatted": "44,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/2OqOQrstjftR4QMn2O9NnE12im39wGwwvNYLXC6rMe8XlgLoK-ba75BtXMP6OPZQctiTUY6agpfBl0Lf8te8pSa1rrWrucm-zl0hZ4m0CTUcimNdGaUKDixv44F1EjFGRrxHuME1_KCL1QXfNpL05mZ11TTXMIaRmrCfdc2cyIDe4PYStN9FF615-HKcpvNToC2e_EVn0cbPoJv-hCKcWcmLD80Nd3hmytt18xaMpYImdCO5GLBQY0DcZC9liYm1GYV_oLp1QQ3WvYhYTmWaD6WXNcuip4jwn_lt0CAq-peRGsI-Ncu05iPm3GGT0S3YNbg-AZv0hcrBR7k4z5pYoeuhKoIgfoouCSlZXRerV7-lGJ3y6S4VOnKYhxRBWtX8pIa2wASkBaFUhSuERe3MfjOZxTu-fuCb2di5vGYIM2BFRGN2mzC5n9LJ2X3Y1xJ1qSdLc281PaddZ9s3MwksRbyaDtvFdLXXyG_XmmRBZc_EJ23WDvI58-c_-k9B-p4iY3DUB1TjOC3xg00BBR6nNoL2TU4VAsRbNb6aoH0yLg==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8301689344&itemId=28247015389&vendorItemId=95200467429&traceid=V0-153-7170edbad58bdd76&clickBeacon=7f72ec20-b2ec-11f1-b79e-71c3d7096268%7E3&requestid=20260918080704440298180608&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "7342277783",
+          "name": "도그랑 전연령 강아지 진도 골드 건식사료",
+          "price": 28700,
+          "priceFormatted": "28,700원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/1iHPcLhERlwb8vUv1gdU4r1eTrnQwH8kt0wrJzDet3s4kmCWQs1PxqQWSU-2RJc0yz27NYbRkfAsOpmPKrc3ciSQSsSKo47JZT7BJqtm-_TXNfxxUHW4hRozHCrpM6y3_-9RG8WN8F-KXUdT8DI4r_YcxqH5o2HtfHN5aPuSjCloEsytatMtd_mAIqCO7EEA1xU_vTyQX7NLaDUAS8NhH3S2nxOmmJu5NJKshLAQGD2nTbihCCiXyt6LWAQ8_Rrwm8qg66lX_WgzgsCmlWIH0mUKDLtXiPR8U3WG4xSb5X6MXEWJZl0Ey_wyXFnONuvxaTb-G2lW0elDPzSa66l9kKwgkjiowsSwRP8zDR3iD4lSXpCjqkXrwy8cZ2R3jtDuOMsGkT0GFkOTXXv9JFYfko76g9ijNHFmi3FfcsZXm78xJpAN9BRzA-iY8LYu73XpwmmNedVIyfqdxMwl9-zmBYqxfYBSDFV_cWgR39TENqEZ6eeZffCr8GccJiGaJl3I3t82mRgPcal8rBIb1QMm8o8uSQaDppXt5Rk1",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7342277783&itemId=14147571815&vendorItemId=86892927217&traceid=V0-153-6dcbf808c33122b2&requestid=20260918080704440298180608&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-17T23:07:05.087Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "장에좋은유산균",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "7458810098",
+          "name": "락토핏 정품 골드 80포",
+          "price": 18500,
+          "priceFormatted": "18,500원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/S30UvTMnUwFOrLDTS-Dh2psjNzhkVLMFOCCz1G3tOcS76BhKkxa8z5JKZQg6VD2dwRTKPpDgu5aRJgSGb7hbHIETHOnrsYO-HGCkaa7_Ps0FwI4acanbwCbFWUe71Bj28-QnqPw1bDSKHRE51xN_bIMv5BFjbRa2WCr5D1uhIH5pRphjt-mNrT-Z-DAMyJk1Y_4luAFapow7vCY6yBTIrKr1BZaiKz3jQ_HcFoelcyp-Vyz_djT_r2hXzN9Zo0Xu9ZYTYs5BKOZLX1QqWFGz8zzmX6TjjwPBrS9oklTnYwDsiRTlw02hJeXPwkvYkCak43UDfh3VsA1_uDcZAEaWfZXh_n9zFUEYj8QkJMpuSggu2JxQiDGZlQuXJKC7BkK657lrPV1qsOdsBPKloHE7A28593B-jXeBRXiBk_QNf5ysXJOQhlMFTo8dCXA1jE1cZenb3jnSe9i0eByL5iu9le9nvk_28mWkbLj5ZlTzz4838uDuqmdPaKhmDXNr-YiygBxB5fpq-Eq95SPnPrivPMM6Qn7M",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7458810098&itemId=623694660&vendorItemId=4637889550&traceid=V0-153-822f4d1c000a5436&requestid=20260918080704884304092166&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "6063894601",
+          "name": "덴프스 정품 덴마크 유산균이야기",
+          "price": 31300,
+          "priceFormatted": "31,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/nVIfYWgEHr8jTG4Pnb0uQqFWOmUmlyhhQ4h-V_dqnfMLYhC77n2aZDb__yRF3WO_ZzM97kfYbwknNflYP6q0QmT9L5_cV3mK_LcEhFrYpdegclI6IOypf1zTv18pJ5t8Wzf65VdGMCU0TK-8Df2WNl25d1O5Nqsfn793LjR60Tmpyna3FxvwxwNVEjz7yebdpZNPdvdO__bbzAjQyJ6VzR1nXl_QztDsikezMY3yWF1dD0stS5PVhW8j-oWJu8Qbo0c8zlQ8hOLuAO6mmiO6KDzh6aghNyCx1sLPRmcKnOhpLnV92b6vd8IbuUj5_3Cq7CZzdMYbMUa1jkwa1dmNXEwPe1Zo-yJ9hV2pt3nvJEtw6dXRmJjTBM73a_M4Gx7gXXvyyTLj1psL2TMCm4S8-B4QGz5qPyl7Yf3FcNVtEKPESYiOmHq6WZc-pEsafL2CZYjGLTr0M6RlCI1ob4zaBTcK12WRvogc_Y_h4hMw1GHWkTgzCgyMg9c7SB2UxkGyM3J0gBg5hlF7gf20C_B-2mJTYu24TRI=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=6063894601&itemId=18741626520&vendorItemId=85873889893&traceid=V0-153-84d5ced77c9f14e3&requestid=20260918080704884304092166&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": true,
+          "isFreeShipping": false
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-17T23:07:05.646Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "특수건강검진병원",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9492160018",
+          "name": "전신활력 복합설계 영양제 중원제약 신췌환, 10개, 100g",
+          "price": 94620,
+          "priceFormatted": "94,620원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/6jdss2Tg3s2XHI0k6kXma7cdRw-j_HdrSD7r899QUW7cO46UUGguA8QllleQ9sWtMP9XI8MYY8IDUjhIVvkrSB3sPg69zK014x-9cArddXcfvbFnz0qu6Avd3yF6wC4aTWM8wtz9vRiRGtWZwksaJDO8t7X_r63Pi85cR4eMrit3nxvHbgPWgdiKtrzTcWL1bCSzpeBHSkdEOqotYrCS14gZsz5_x9M63EW30SFd0-_XwUxxjjYGm7Ltg9itdznJ73GlI1kEX2RtfiNqYUAjo4oO7LYk3_Yy2dxW1tVT-uApY0Vc0JT1GZxQGvRSIDxDVi0nZ7jwLBiOn_bi_R5az7EyINPnEdoxuih5e1xkCSSU-655n5S60emX8M9GGXPVLFuOEls_rWU8CdOyZJxhNV1EmwhfGSSerC2-kHYsCpG3zledWaNLvIP2qSJ7-lw2IDg0hRo1dMvxgKsJf8r4a4l1AFPW8losMZ_8tMz6801EP9VbtXEN1m23WOsOkDVN5KC61zUbYYuKzFx38AELXRFOEB50I5F9vbOlY3hjyw==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9492160018&itemId=28271274377&vendorItemId=95224681746&traceid=V0-153-2fc59136785869be&clickBeacon=7ff318a0-b2ec-11f1-9a3d-8544c341935b%7E3&requestid=20260918080705316064576969&token=31850C%7CMIXED&pt=1&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "8930251364",
+          "name": "병원 빨래 바구니 이동식 찜질방 원형 모텔 세탁물카트",
+          "price": 140800,
+          "priceFormatted": "140,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/p4LP42OVWlLCUuempyk1f3w34VD08TgxDjSu_GXYsP2OzfMBovPB-lraNvf5ALeD_mE6l-7WZoP8NK7xJJeXMJCLWatHXBIl74fZeAyuutsBpN-ow-jO0hUd8sj4kevkkvx1nDelEvQEZY_QYZtPf0xsvvgbYgK2ltwXaCEbPRtllw0rsU7G_nSPo70bKDQRkDfmpd1o6yYUdWc7V-Ko6uk2_FUqk9sUrcjRfOaB079Hqa1Wy8hlkBQ2wa2pV6VPbN4LLy8MntnDnRZkNgVGRCTjrQq0-jGjyCnes8WSZPD7puTQCoXKKuYS5Ye46eRIKfFtkxlOIfOgW6Zb-uRi8m8t3qLQ6JT1Ul2eug8ZEB4Ux2RRBDc3sdnK2x_XeSycbQSRqZdo8ZcSlTC7Q5HKkBmz8kbx8rUj0Bf05rp0vCHsW9-hAoMzFwbBcYojnvG2YL1DsvqJEDD4hexJCe3JwNsZTKxV_KTEpClG7cFbJe9zTKh6L-RDrpLTTqsNkz08VVlwN-uYv7ZdnITTr6m9raKaUxNRdu18W8gOZJB4tg_o0KH7wUq9cg7kNQ==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8930251364&itemId=26551996452&vendorItemId=93765692037&traceid=V0-153-b7a10588414f7b54&requestid=20260918080705316064576969&token=31850C%7CMIXED&pt=0&slot=2",
           "isRocket": false,
           "isFreeShipping": true
         }
