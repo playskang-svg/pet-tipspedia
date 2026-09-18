@@ -5,8 +5,8 @@
   "repo": "playskang-svg/pet-tipspedia",
   "type": "publish",
   "createdAt": "2026-09-10T22:48:40.670Z",
-  "updatedAt": "2026-09-17T23:07:05.683Z",
-  "createdBy": "actions/35285063161",
+  "updatedAt": "2026-09-18T22:50:51.157Z",
+  "createdBy": "actions/35403075490",
   "titles": [
     {
       "keyword": "토이푸들수명",
@@ -1043,6 +1043,102 @@
           "priceFormatted": "140,800원",
           "imageUrl": "https://ads-partners.coupang.com/image1/p4LP42OVWlLCUuempyk1f3w34VD08TgxDjSu_GXYsP2OzfMBovPB-lraNvf5ALeD_mE6l-7WZoP8NK7xJJeXMJCLWatHXBIl74fZeAyuutsBpN-ow-jO0hUd8sj4kevkkvx1nDelEvQEZY_QYZtPf0xsvvgbYgK2ltwXaCEbPRtllw0rsU7G_nSPo70bKDQRkDfmpd1o6yYUdWc7V-Ko6uk2_FUqk9sUrcjRfOaB079Hqa1Wy8hlkBQ2wa2pV6VPbN4LLy8MntnDnRZkNgVGRCTjrQq0-jGjyCnes8WSZPD7puTQCoXKKuYS5Ye46eRIKfFtkxlOIfOgW6Zb-uRi8m8t3qLQ6JT1Ul2eug8ZEB4Ux2RRBDc3sdnK2x_XeSycbQSRqZdo8ZcSlTC7Q5HKkBmz8kbx8rUj0Bf05rp0vCHsW9-hAoMzFwbBcYojnvG2YL1DsvqJEDD4hexJCe3JwNsZTKxV_KTEpClG7cFbJe9zTKh6L-RDrpLTTqsNkz08VVlwN-uYv7ZdnITTr6m9raKaUxNRdu18W8gOZJB4tg_o0KH7wUq9cg7kNQ==",
           "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8930251364&itemId=26551996452&vendorItemId=93765692037&traceid=V0-153-b7a10588414f7b54&requestid=20260918080705316064576969&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-18T22:50:49.969Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "폐렴예방접종가격",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 42000,
+          "priceFormatted": "42,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/ORRYzTWiqSDuqMmXOUrxPcMAmiGzADfSJ2BJD1JDqFFHyONbSAoTswOL1g-LnqzZAYX28Uo1nFQuCvaiUiu-Ek0wX3sn9CipWXQfUVPivhsxC3To0z0GyetYLsVKmREGvM6x2P0bsVO-udLEbU2TVQVAQtej4sHxIykHHWW7PhiMFNCSy0BLs-WH45Nmx5AuaTFL7adNUq64l19R6OO5axTvA1Tlge0khACnzww9dAs9qydewSjiU2pwrt9BiF-jCzhRK-Czw959QJQQlKNhVVT4PMv0WBow8gHUZckKvrx1AX8mfavpcMH_691cukbyRj7ea0Y7FJoGKhFWf6y4DKxPePcvmJIo9JeSIJnNODdnO3Vak27lR6qJktcBPUThFUiGxbhvgbA_t7zl-Oz1mZTuo-9Nn2MYoC2DKMpw91G7WGaR9-5xVZIZej7r4TlAFOKa1uBttp0kU-8L6L9HY04JRcADtuuYejtY8Mnb6sVM11u_NhGhj7texhdhO-CuOwo4jS98csTEebll_iapWAxCk4LDfWveXhxDSV_XTNFS2L6Llc0=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625355&vendorItemId=95726343660&traceid=V0-153-dab245bb8b21b936&requestid=20260919075049700067744431&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9636686660",
+          "name": "CO-204 폐렴구균 어르신 예방접종 병원 수정무료 X배너 엑스배너 입간판 디자인 출력 제작 인쇄 PET 페트 메쉬 방수 야외 옥외",
+          "price": 45000,
+          "priceFormatted": "45,000원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/0Yvyt16OeHc5-Bsi0ResUOfdZ3JkjAs2N1DzNEWtS_QiJ23I3wvgGcfAkYp_XpPq2ENSqvOAYxy8SJq-2miDim2RLepB5rxPXnvP8EVghKRvn29iLHoRqFtbb6FB9o1a_jjN_eRpI40QC6TmMGsesYa6kcfycfVYtK0jtqqiuN-AmU4f3Y_jFFJIRhUSMREFgkocp4VCNVBgxOvxBfesqlBuYCHj-e7sTrdGIOz_0xXRyon4Z21-Ic4lM_w9PyzcLL05p15f8hQHoVKgmmEerac3DJyIHDwcd3l9FNlCwibPFy0D070m-c-_0oAwhDbCN0GUl-Wp5kDPEuuyifWaHrlO6-9-65GZ9DOfjRnBwnYTI3Kk59vQEclB6Hui5fRrbazLIzdgDY5RU1v0iAUJu4_8mgG8HNu3h1uQkRz2k50spF-F7UrBblA0zW1Vn_eZEU6UDwnc4naMYGhp5uv0_A_i_SV1YspKIBVlGsBt-8SaOI58vUEmrdi7zJHvQ2mUkDbOQTpqm6XRoBYoJVoN3jm98SMEuB319PAdgVfko1Fbk9QRIcaH",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9636686660&itemId=28790625365&vendorItemId=95726343669&traceid=V0-153-dab245bb8b21b936&requestid=20260919075049700067744431&token=31850C%7CGM&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-18T22:50:50.591Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "개사료20KG",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "7342277783",
+          "name": "도그랑 전연령 강아지 진도 골드 건식사료",
+          "price": 27300,
+          "priceFormatted": "27,300원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/9PJlffrnDLTgpPzb9EyNwOO6BJbNHdHm-Ay-JWaqAYVXDtIB7DopsbKSfcrfq-tew0GGPsxKcSavPcs2JzYWk0KcTT_xeG6Vqz9G8wu_ecU3oSoeAUcQLENLpkMQEP_BI9BFaAtKMnt_t3KNo9jaXQQCg1f4pFHL0XiR1TCdX-6oEZbrpvvNvNf_3ZUtifWeTxmVQqvRjfNsTUHqMgFIwRaztN3v1Y38NswobB7Oku8jHHcxa-ZealVjQKxNvC6tan_AD8uBd9Av75HLJ9OHGynqKhstWnDsbcThce4iF_S7u93H53YU1qn77-2t5ZPKbZ9hyYhhWn4Dx0_kqZWARWHWCHEwo4_Ycz-TXGp1f0AtIIc5ieW-LoTiJWiCK0Ob2i1ZYFCuS1irnsIB6zaz8BR7xm6haZon15dvkM-2fAgZZDtw2f77jBTPESzUTGWwhIZeMkxOLKWO2h4EtEq4X8-eCVM0H076cJ5PtRs270seePTBhh1XbLCF0IanZHnIonnBeVHhMX7ynwHccb6mYW9zrByWyeoePGWc",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7342277783&itemId=14147571815&vendorItemId=86892927217&traceid=V0-153-6dcbf808c33122b2&requestid=20260919075050320067744566&token=31850C%7CMIXED&pt=0&slot=1",
+          "isRocket": true,
+          "isFreeShipping": false
+        },
+        {
+          "id": "7851618720",
+          "name": "팜스코 1년 이상 도그닥터히트 건식사료",
+          "price": 27460,
+          "priceFormatted": "27,460원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/B6KCgnqcHWHDRH3JByJubTMS7neVlUpu4OM0eZh5_em3r_u9WASjO8N3rXoebyvBEA3ITcvnL8XiBUEoGaxko7wgz64TQOcvi1U6748Je5BT5X-MVbT7UYgmBDWdGqRvSfYoXxACgOG_g4eP15Jog7nD43OztzO9tkdRXgBsZP2zNZFpPWPjAMCctshYlcdNIl53WdZLtt2H3H6l9HImiwaBDy7AgbgIow9jDVungFj-LZRJdgJ5KxQNHX8dDVnD8s4RA-c083rUnYmD55HBkzQhxHKFa9tfr_OFxWxK0v19cBu5gy2-akR-YUeL3bHcQpvrXI2WmauEbmybEyzsjHTDpMYb_3BavoizA1B5APjNEpRrF5Ks9mQaXi0jMer2rg9blYlyl0FfF8Pinmw9B49JlEVQ9wRL9omUwJn2KCWCSCVOmHVsbgqKGp1xySPGPbu5JWej-dMdAnxrAPdojG7YoajJzcdMt7wwRlu9-mE43h1VNVMEKcOMrwGQPKcFVSgkoB3G00-4yR76GLHeUQh8vRuUC2PrWDh67F6MyCJqtHdxrVPSn6eplg==",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=7851618720&itemId=2338549321&vendorItemId=88459109499&traceid=V0-153-679a1fc57a2af943&requestid=20260919075050320067744566&token=31850C%7CMIXED&pt=0&slot=2",
+          "isRocket": false,
+          "isFreeShipping": true
+        }
+      ]
+    },
+    {
+      "collected_at": "2026-09-18T22:50:51.116Z",
+      "site": "petpedia",
+      "domain": "pet.tipspedia.kr",
+      "keyword": "특수건강검진병원",
+      "slug": null,
+      "internal": [],
+      "external": [],
+      "affiliate": [],
+      "coupang": [
+        {
+          "id": "8930251364",
+          "name": "병원 빨래 바구니 이동식 찜질방 원형 모텔 세탁물카트",
+          "price": 140800,
+          "priceFormatted": "140,800원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/8cr0mbviJReFWZn58fePvxKeSJSFIs1heYSoLnnQhhH8fU2sfHCyxm9XCtU1PHfwsARaKQTROdWGdBa-SElEef5oOrGO34vqnlXOmAyjCAt_2E8oDKa6z450kr62f_mt9C3ryTW_igsV2q884AZ7uCRIIi4HAh9Vfa4IzXb_oNOBDwFkyeYeaGtVGLYrig3fqMf9IgmYomNEGwH7FcZ6TbKS0VsfpK_U-qaKx7bSsCqWJ7RmDERAe8vvcoyfCVDsckN2NhcCPWdnI0606lZncArvlUKi3YGDsM0syEuEyKgVi8kZ5XA_WJTZh69rzv2GZzmaKBopb0NWfxPNDF9OdvnrCWgZzsNwhQr7ieEPG9iCETGK7ERKtTjqjG-hJkJZWVwhOfqIuOm4zbMjoimNftjDrzxqlPzEjKarltpD4Wxjkn9TeKwp3Ouxf-5kyzMlT0nmuZv1QDOVnzy3d3Z-FijWCXF74-RSSVDHIUOvZK4AE6B6r5pNY4wmUk9gL9smOZoHkDBdFV3EoqxLcHHKSrK2nTO8f1koGPiQPvPL6mYIkQqZ8Yc=",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=8930251364&itemId=26551996452&vendorItemId=93765692037&traceid=V0-153-b7a10588414f7b54&requestid=20260919075050865298185904&token=31850C%7CGM&pt=0&slot=1",
+          "isRocket": false,
+          "isFreeShipping": true
+        },
+        {
+          "id": "9042723107",
+          "name": "스테인리스 병원 카트 피부과 운반 치과 서랍 이동식 간호 수납 웨건 미용 드레싱카",
+          "price": 195900,
+          "priceFormatted": "195,900원",
+          "imageUrl": "https://ads-partners.coupang.com/image1/ww2H8nzFhrYXKvFww1GAinY1_p0Hc1qbGiGhusT3lDguJs5MDOfRZa2-ydOUpWFdDhZhkmh8TA9l9H11DaTBPOPN-dV7LfQKOahM-Ghd3wlMnF3T8RA8TEvN7sNwZAPVdAvJ38ToAVmuahi2H8K70SD7u9jG895ZIZioOr-pYEobeWGZsjZDbP4si27ndIrSxRL44vb7EwZkKm_nhuRLQxW8M3MxTEzDPEUs5q0IMIRRSTosWUGu6VbLEXnTPBCAEge13FMnZ5cIpOpBlMXD-2v_MqOBEVu16enOUJJtDgMAoS1jldpKbws_U1_CWnK7Gou_ru57B26ZhlDbzj5ZOE_JdwrIYMBlsT0_XsS78Eido-Ew6VkAnJwO1i5mYQH10ZDFzaU80OlUDljRP6LbiWyZ1sY5ecYxVXYN0BTwVqWzjHOUdYXELnBflSC9cZq9y_H_7sL0xvGDC9wqTP3F_mHiOc79OdguYlbcaEwWbpyPNO-V2ZyBpvO7sBTQa0GDeCcSrmHlt5wuSB-V8XjfOyWn9GyHBU0IAzq-DGcKp_YMwbmVlXc_",
+          "url": "https://link.coupang.com/re/AFFSDP?lptag=AF5563346&subid=linkmgr&pageKey=9042723107&itemId=26514645969&vendorItemId=94936355285&traceid=V0-153-dcc8b8acacfc384b&requestid=20260919075050865298185904&token=31850C%7CGM&pt=0&slot=2",
           "isRocket": false,
           "isFreeShipping": true
         }
