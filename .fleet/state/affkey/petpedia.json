@@ -3,7 +3,7 @@
   "label": "펫피디아",
   "domain": "pet.tipspedia.kr",
   "repo": "playskang-svg/pet-tipspedia",
-  "updatedAt": "2026-09-17T23:07:05.811Z",
+  "updatedAt": "2026-09-18T22:50:51.319Z",
   "updatedBy": "actions",
   "networks": [
     "쿠팡파트너스(반려동물 용품)"
@@ -67,6 +67,13 @@
     },
     {
       "at": "2026-09-17T23:07:05.811Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    },
+    {
+      "at": "2026-09-18T22:50:51.319Z",
       "by": "actions",
       "open": 0,
       "new": 0,
