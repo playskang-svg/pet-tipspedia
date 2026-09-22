@@ -1,0 +1,108 @@
+{
+  "site": "petpedia",
+  "domain": "pet.tipspedia.kr",
+  "checkedAt": "2026-09-22T23:15:41.843Z",
+  "engine": "naver",
+  "results": [
+    {
+      "keyword": "강아지",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "고양이",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "반려견",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "반려묘",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "사료",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "습식사료",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "건사료",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "화식",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "강아지사료추천",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "고양이사료추천",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "사료성분",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "사료알레르기",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "기호성",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "간식",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "덴탈껌",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "영양제",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "관절영양제",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "눈영양제",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "유산균",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "슬개골탈구",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "관절염",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "피부병",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "아토피",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "귀청소",
+      "error": "HTTP 403"
+    },
+    {
+      "keyword": "치석",
+      "error": "HTTP 403"
+    }
+  ]
+}
