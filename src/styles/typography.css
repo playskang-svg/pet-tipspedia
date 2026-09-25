@@ -1,0 +1,168 @@
+@plugin "@tailwindcss/typography";
+
+@layer base {
+  /* ===== Override default Tailwind Typography styles ===== */
+  .app-prose {
+    @apply prose;
+
+    h1,
+    h2,
+    h3,
+    h4,
+    th {
+      @apply text-foreground mb-3;
+    }
+
+    /* 원본 테마의 h3 기울임은 한글에선 가짜 기울임(oblique)으로 흐려 보여 쓰지 않는다 */
+
+    p,
+    strong,
+    ol,
+    ul,
+    figcaption,
+    table,
+    code {
+      @apply text-foreground;
+    }
+
+    a {
+      @apply text-foreground hover:text-accent wrap-break-word decoration-dashed underline-offset-4 focus-visible:no-underline;
+    }
+
+    ul {
+      @apply overflow-x-clip;
+    }
+
+    li {
+      @apply marker:text-accent;
+    }
+
+    hr {
+      @apply border-border;
+    }
+
+    img {
+      @apply border-border mx-auto border;
+    }
+
+    img[role="button"] {
+      @apply cursor-zoom-in;
+
+      &:focus-visible {
+        @apply outline-2 outline-offset-2 outline-dashed;
+      }
+    }
+
+    figcaption {
+      @apply opacity-75;
+    }
+
+    /* 사양표: 둥근 틀 + 머리글 배경 + 줄무늬, 숫자는 자릿수 정렬 */
+    .table-wrap {
+      @apply border-border my-6 overflow-x-auto rounded-xl border;
+
+      &:focus-visible {
+        @apply outline-accent outline-2 outline-offset-2 outline-dashed;
+      }
+    }
+
+    table {
+      @apply my-0 w-full text-[0.875em] tabular-nums sm:text-[0.9375em];
+
+      th,
+      td {
+        @apply border-border border-b px-2.5 py-2 align-top sm:px-3 sm:py-2.5;
+        /* 좁은 화면에서 한글 단어가 글자 단위로 끊기지 않게(메모/리) 어절 단위로 줄바꿈 */
+        word-break: keep-all;
+      }
+
+      thead th {
+        @apply bg-muted/60 text-foreground font-bold;
+      }
+
+      tbody tr:nth-child(even) {
+        @apply bg-muted/20;
+      }
+
+      tbody tr:last-child td {
+        @apply border-b-0;
+      }
+
+      /* 첫 열은 항목 이름 — 굵게, 너무 좁아지지 않게 */
+      tbody td:first-child {
+        @apply text-foreground min-w-[5em] font-semibold;
+      }
+
+      th[align="center"],
+      td[align="center"] {
+        text-align: center;
+      }
+
+      th[align="right"],
+      td[align="right"] {
+        text-align: right;
+      }
+
+      th[align="left"],
+      td[align="left"] {
+        text-align: left;
+      }
+    }
+
+    code {
+      @apply bg-muted/75 text-foreground rounded p-1 wrap-break-word before:content-none after:content-none;
+    }
+
+    .astro-code code {
+      @apply flex-[1_0_100%] bg-inherit p-0;
+    }
+
+    blockquote {
+      @apply border-s-accent/80 wrap-break-word opacity-80;
+    }
+
+    details:not(.callout) {
+      @apply text-foreground inline-block cursor-pointer select-none [&_p]:hidden [&_ul]:my-0!;
+    }
+
+    /* remark-toc가 앵커로 쓰는 "## 목차" 헤딩 자체는 숨긴다 — 바로 뒤에 오는
+       <details><summary>목차</summary>가 화면에 보이는 유일한 라벨이다. */
+    #목차 {
+      @apply hidden;
+    }
+
+    summary {
+      @apply focus-visible:outline-accent focus-visible:no-underline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-dashed;
+    }
+
+    pre {
+      @apply focus-visible:outline-accent focus-visible:border-transparent focus-visible:outline-2 focus-visible:outline-dashed;
+    }
+  }
+
+  /* ===== Code Blocks & Syntax Highlighting ===== */
+  .astro-code {
+    @apply outline-border flex border bg-(--shiki-light-bg) text-(--shiki-light) [&_span]:text-(--shiki-light);
+  }
+
+  html[data-theme="dark"] .astro-code {
+    @apply bg-(--shiki-dark-bg) text-(--shiki-dark) [&_span]:text-(--shiki-dark);
+  }
+
+  /* Styles for Shiki transformers */
+  /* https://shiki.style/packages/transformers */
+  .astro-code {
+    .line.diff.add {
+      @apply relative inline-block w-full bg-green-400/20 before:absolute before:-left-3 before:text-green-500 before:content-['+'];
+    }
+    .line.diff.remove {
+      @apply relative inline-block w-full bg-red-500/20 before:absolute before:-left-3 before:text-red-500 before:content-['-'];
+    }
+    .line.highlighted {
+      @apply inline-block w-full bg-slate-400/20;
+    }
+    .highlighted-word {
+      @apply border-border rounded-sm border px-0.5 py-px;
+    }
+  }
+}

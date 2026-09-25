@@ -1,7 +1,12 @@
-node_modules/
 dist/
-.wrangler/
+node_modules/
+.astro/
+public/pagefind/
+.firebase/
+firebase-debug.log*
 .env*
 .dev.vars*
+.wrangler/
 .claude/
 .agents/
+.DS_Store

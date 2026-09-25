@@ -1,0 +1,12 @@
+/dog /desks/dog/ 301
+/dog/page/* /desks/dog/:splat 301
+/cat /desks/cat/ 301
+/cat/page/* /desks/cat/:splat 301
+/play /desks/play/ 301
+/play/page/* /desks/play/:splat 301
+/blog /desks/blog/ 301
+/blog/page/* /desks/blog/:splat 301
+/quiz /desks/play/ 301
+/faq /about/ 301
+/archive /archives/ 301
+/sitemap.xml /sitemap-index.xml 301

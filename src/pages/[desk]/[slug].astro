@@ -1,0 +1,250 @@
+---
+import { type CollectionEntry, render } from "astro:content";
+import { Image } from "astro:assets";
+import PostLayout from "@/layouts/PostLayout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Datetime from "@/components/Datetime.astro";
+import Tag from "@/components/Tag.astro";
+import ShareLinks from "@/components/post/ShareLinks.astro";
+import BackButton from "@/components/post/BackButton.astro";
+import BackToTopButton from "@/components/post/BackToTopButton.astro";
+import AdjacentPostNav from "@/components/post/AdjacentPostNav.astro";
+import { slugifyStr } from "@/utils/slugify";
+import { toTransitionName } from "@/utils/toTransitionName";
+import { getSite } from "@/utils/getSite";
+import config, { desks } from "@/config";
+
+export async function getStaticPaths() {
+  const { byDesk } = await getSite();
+  const paths: {
+    params: { desk: string; slug: string };
+    props: {
+      post: CollectionEntry<"posts">;
+      prevPost: CollectionEntry<"posts"> | null;
+      nextPost: CollectionEntry<"posts"> | null;
+    };
+  }[] = [];
+
+  for (const list of Object.values(byDesk)) {
+    list.forEach((post, i) => {
+      paths.push({
+        params: { desk: post.data.desk, slug: post.data.slug },
+        props: { post, prevPost: list[i + 1] ?? null, nextPost: list[i - 1] ?? null },
+      });
+    });
+  }
+  return paths;
+}
+
+const { post, prevPost, nextPost } = Astro.props;
+const d = post.data;
+const desk = desks.find(x => x.key === d.desk)!;
+
+const { Content, headings } = await render(post);
+const tocHeadings = headings.filter(h => h.depth === 2 || h.depth === 3);
+
+const ogImage = d.image ? `${d.image}?auto=format&fit=crop&w=1200&h=630&q=75` : undefined;
+const modDatetime = d.updated ?? d.checked ?? null;
+---
+
+<PostLayout
+  title={`${d.title} | ${config.site.title}`}
+  description={d.summary}
+  ogImage={ogImage}
+  pubDatetime={d.date}
+  {modDatetime}
+>
+  <Header />
+
+  <BackButton />
+
+  <main
+    id="main-content"
+    class:list={["app-layout", { "mt-8": !config.features.showBackButton }]}
+    data-pagefind-body
+  >
+    <p class="text-muted-foreground text-sm">
+      <a href={`/desks/${desk.key}/`} class="hover:text-accent">{desk.label}</a>
+      <span aria-hidden="true"> · </span>
+      <span>{d.category}</span>
+    </p>
+
+    <h1
+      style={{ viewTransitionName: toTransitionName(post.id) }}
+      class="text-accent inline-block text-2xl font-bold sm:text-3xl"
+    >
+      {d.title}
+    </h1>
+
+    <p class="mt-2 text-lg text-muted-foreground">{d.summary}</p>
+
+    <div class="my-2 flex items-center gap-2">
+      <Datetime pubDatetime={d.date} {modDatetime} size="lg" />
+    </div>
+
+    {
+      d.image && (
+        <figure class="my-6">
+          <Image
+            src={d.image}
+            inferSize
+            alt={d.imageAlt ?? ""}
+            widths={[608, 1216, 2432]}
+            sizes="(max-width: 760px) 100vw, 768px"
+            format="webp"
+            quality={72}
+            loading="eager"
+            decoding="async"
+            fetchpriority="high"
+            class="border-border w-full border"
+          />
+          {d.imageCredit && (
+            <figcaption class="text-muted-foreground mt-1 text-end text-xs">
+              사진 ·{" "}
+              {d.imageCreditUrl ? (
+                <a href={d.imageCreditUrl} rel="noopener" target="_blank" class="hover:text-accent underline">
+                  {d.imageCredit}
+                </a>
+              ) : (
+                d.imageCredit
+              )}{" "}
+              · Unsplash
+            </figcaption>
+          )}
+        </figure>
+      )
+    }
+
+    {
+      d.keySpecs && d.keySpecs.length > 0 && (
+        <section
+          aria-labelledby="key-specs-title"
+          class="border-border mt-6 overflow-hidden rounded-xl border"
+        >
+          <h2
+            id="key-specs-title"
+            class="border-border bg-muted/40 border-b px-4 py-2.5 text-sm font-bold"
+          >
+            핵심 기준 한눈에
+          </h2>
+          <dl class="bg-border grid grid-cols-1 gap-px sm:grid-cols-2">
+            {d.keySpecs.map(spec => (
+              <div class="bg-background px-4 py-3">
+                <dt class="text-muted-foreground text-xs font-medium">
+                  {spec.label}
+                </dt>
+                <dd class="mt-1 text-[0.9375rem] leading-6 font-semibold [word-break:keep-all] tabular-nums">
+                  {spec.value}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )
+    }
+
+    {
+      d.hasAffiliate && (
+        <p class="border-border mt-5 rounded-lg border px-4 py-3 text-sm leading-6">
+          이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 구매하시는 가격은 달라지지 않습니다.
+        </p>
+      )
+    }
+
+    {
+      tocHeadings.length >= 2 && (
+        <nav
+          aria-label="목차"
+          class="border-border bg-muted/20 mt-6 rounded-xl border p-4 sm:p-5"
+        >
+          <p class="text-foreground mb-2.5 text-sm font-bold">목차</p>
+          <ol class="space-y-1.5 text-sm leading-6">
+            {tocHeadings.map(h => (
+              <li class:list={[{ "ps-4 text-xs": h.depth === 3 }]}>
+                <a
+                  href={`#${h.slug}`}
+                  class="text-muted-foreground hover:text-accent underline decoration-dashed underline-offset-4"
+                >
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )
+    }
+
+    <article
+      id="article"
+      class:list={["mt-8 w-full", "app-prose max-w-app"]}
+    >
+      <Content />
+    </article>
+
+    <hr class="my-8 border-dashed" />
+
+    <BackToTopButton />
+
+    <ul class="mt-4 mb-8 flex flex-wrap gap-4 sm:my-8">
+      {d.tags.map(tag => <Tag tag={slugifyStr(tag)} tagName={tag} size="sm" />)}
+    </ul>
+
+    <ShareLinks />
+
+    <hr class="my-8 border-dashed" />
+
+    <AdjacentPostNav {prevPost} {nextPost} />
+
+    <p class="text-muted-foreground mt-8 text-sm">
+      이 글의 품종·건강·케어 기준은 {(d.checked ?? d.date).toISOString().slice(0, 10)}에 문서 안 출처로 확인했습니다. 개별 반려동물의 진단·처방은 반드시 수의사와 상담하세요. 보완·정정이 필요한 내용을 발견하셨다면{" "}
+      <a href={`mailto:${config.socials.find(s => s.name === "mail")?.url.replace("mailto:", "")}?subject=${encodeURIComponent(`[정정] ${d.title}`)}`} class="hover:text-accent underline">
+        정정 요청
+      </a>
+      을 보내 주세요.
+    </p>
+  </main>
+  <Footer />
+</PostLayout>
+
+<script>
+  function createProgressBar() {
+    const progressContainer = document.createElement("div");
+    progressContainer.className = "progress-container fixed top-0 z-10 h-1 w-full bg-background";
+    const progressBar = document.createElement("div");
+    progressBar.className = "progress-bar h-1 w-0 bg-accent";
+    progressBar.id = "myBar";
+    progressContainer.appendChild(progressBar);
+    document.body.appendChild(progressContainer);
+  }
+  createProgressBar();
+
+  function updateScrollProgress() {
+    document.addEventListener("scroll", () => {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      const myBar = document.getElementById("myBar");
+      if (myBar) myBar.style.width = scrolled + "%";
+    });
+  }
+  updateScrollProgress();
+
+  function addHeadingLinks() {
+    const headings = Array.from(document.querySelectorAll("#article h2, #article h3"));
+    for (const heading of headings) {
+      heading.classList.add("group");
+      const headingText = heading.textContent?.trim() ?? "";
+      const link = document.createElement("a");
+      link.className = "heading-link ms-2 no-underline opacity-75 md:opacity-0 md:group-hover:opacity-100 md:focus:opacity-100";
+      link.href = "#" + heading.id;
+      link.setAttribute("aria-label", `${headingText} 섹션 링크`);
+      const span = document.createElement("span");
+      span.ariaHidden = "true";
+      span.innerText = "#";
+      link.appendChild(span);
+      heading.appendChild(link);
+    }
+  }
+  (window.requestIdleCallback || ((cb) => setTimeout(cb, 200)))(addHeadingLinks);
+</script>
