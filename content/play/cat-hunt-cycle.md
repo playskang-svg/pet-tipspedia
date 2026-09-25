@@ -18,6 +18,11 @@ keySpecs:
     value: "1회 10~15분 (하루 2~3회)"
   - label: "필수 준비 교구"
     value: "천연 꿩 깃털 낚싯대, 사슴 가죽끈 티저"
+image: "/images/posts/cat-hunt-cycle.webp"
+imageThumb: "/images/thumbs/cat-hunt-cycle.webp"
+imageAlt: "사냥감 장난감을 집중해서 응시하며 사냥놀이를 준비하는 고양이"
+imageCredit: "Manja Vitolic"
+imageCreditUrl: "https://unsplash.com/@madhatterzone"
 ---
 
 ## 왜 이 놀이가 단순한 유희가 아니라 행동 치료인가

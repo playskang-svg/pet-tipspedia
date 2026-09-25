@@ -9,6 +9,11 @@ summary: "뿌리는 치석 스프레이는 구취 완화와 새 치석 침착을
 keyword: "강아지 치석 스프레이"
 tags: "강아지 치석 스프레이, 위생·미용, 반려동물건강, 펫피디아가이드"
 lead: true
+image: "/images/posts/dog-dental-spray-guide.webp"
+imageThumb: "/images/thumbs/dog-dental-spray-guide.webp"
+imageAlt: "건강한 치아를 보이며 미소 짓는 반려견"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 치석은 왜 유독 소형견에게 잘 생기는가

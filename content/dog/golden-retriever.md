@@ -23,6 +23,11 @@ keySpecs:
     value: "충분한 활동 공간·산책 필수"
   - label: "초보 집사 적합도"
     value: "초보 입양자에게 수월"
+image: "/images/posts/golden-retriever.webp"
+imageThumb: "/images/thumbs/golden-retriever.webp"
+imageAlt: "골든 리트리버 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 골든 리트리버 한눈에 보기 — 기원과 핵심 성향

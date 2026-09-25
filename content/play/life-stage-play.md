@@ -18,6 +18,11 @@ keySpecs:
     value: "연령별 권장시간 준수"
   - label: "필수 준비 교구"
     value: "소프트 라텍스 츄 토이, 논슬립 충격 흡수 매트"
+image: "/images/posts/life-stage-play.webp"
+imageThumb: "/images/thumbs/life-stage-play.webp"
+imageAlt: "잔디밭 위에서 밝은 표정으로 달리는 어린 강아지"
+imageCredit: "Joe Caione"
+imageCreditUrl: "https://unsplash.com/@joecaione"
 ---
 
 ## 왜 이 놀이가 단순한 유희가 아니라 행동 치료인가

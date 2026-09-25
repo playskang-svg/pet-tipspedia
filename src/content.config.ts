@@ -39,10 +39,11 @@ const posts = defineCollection({
           })
         )
         .default([]),
-      image: z.url().optional(),
+      image: z.string().optional(),
+      imageThumb: z.string().optional(),
       imageAlt: z.string().optional(),
       imageCredit: z.string().optional(),
-      imageCreditUrl: z.url().optional(),
+      imageCreditUrl: z.string().optional(),
     })
     .refine((d) => !d.image || !!d.imageAlt, {
       message: "image가 있으면 imageAlt(대체텍스트)도 반드시 채워야 합니다",

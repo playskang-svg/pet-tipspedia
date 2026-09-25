@@ -23,6 +23,11 @@ keySpecs:
     value: "실내·공동주택 적합"
   - label: "초보 집사 적합도"
     value: "일관된 훈련·케어 경험 권장"
+image: "/images/posts/dachshund.webp"
+imageThumb: "/images/thumbs/dachshund.webp"
+imageAlt: "닥스훈트 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 닥스훈트 한눈에 보기 — 기원과 핵심 성향

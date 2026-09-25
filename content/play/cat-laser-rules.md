@@ -18,6 +18,11 @@ keySpecs:
     value: "5~10분"
   - label: "필수 준비 교구"
     value: "저출력 안전 레이저, 잡기 좋은 양모 펠트 볼"
+image: "/images/posts/cat-laser-rules.webp"
+imageThumb: "/images/thumbs/cat-laser-rules.webp"
+imageAlt: "실내에서 호기심 어린 눈빛으로 장난감을 바라보는 고양이"
+imageCredit: "Kari Shea"
+imageCreditUrl: "https://unsplash.com/@karishea"
 ---
 
 ## 왜 이 놀이가 단순한 유희가 아니라 행동 치료인가

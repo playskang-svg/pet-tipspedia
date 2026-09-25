@@ -9,6 +9,11 @@ summary: "개사료를 고르는 순서는 브랜드가 아니라 하루 필요 
 keyword: "개사료"
 tags: "개사료, 사료·영양, 반려동물건강, 펫피디아가이드"
 lead: false
+image: "/images/posts/dog-food-choosing-guide.webp"
+imageThumb: "/images/thumbs/dog-food-choosing-guide.webp"
+imageAlt: "사료 그릇 앞에서 식사를 기다리는 건강한 반려견"
+imageCredit: "Camylla Battani"
+imageCreditUrl: "https://unsplash.com/@camyllabattani"
 ---
 
 ## 순서를 뒤집으면 매번 다시 고르게 됩니다

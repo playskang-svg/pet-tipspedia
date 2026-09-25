@@ -23,6 +23,11 @@ keySpecs:
     value: "실내·공동주택 적합"
   - label: "초보 집사 적합도"
     value: "초보 입양자에게 수월"
+image: "/images/posts/russian-blue.webp"
+imageThumb: "/images/thumbs/russian-blue.webp"
+imageAlt: "러시안 블루 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 러시안 블루 한눈에 보기 — 기원과 핵심 성향

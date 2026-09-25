@@ -9,6 +9,11 @@ summary: "사료 뒷면의 원재료명은 많이 든 순서대로 적혀 있습
 keyword: "강아지 사료 성분표"
 tags: "강아지 사료 성분표, 사료·영양, 반려동물건강, 펫피디아가이드"
 lead: true
+image: "/images/posts/dog-food-label-guide.webp"
+imageThumb: "/images/thumbs/dog-food-label-guide.webp"
+imageAlt: "그릇에 담긴 반려견 건식 사료와 영양 식단"
+imageCredit: "James Lacy"
+imageCreditUrl: "https://unsplash.com/@jameslacy"
 ---
 
 ## 왜 앞면 문구가 아니라 뒷면 표부터 봐야 하는가

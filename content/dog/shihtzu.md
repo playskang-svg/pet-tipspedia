@@ -23,6 +23,11 @@ keySpecs:
     value: "실내·공동주택 적합"
   - label: "초보 집사 적합도"
     value: "초보 입양자에게 수월"
+image: "/images/posts/shihtzu.webp"
+imageThumb: "/images/thumbs/shihtzu.webp"
+imageAlt: "시츄 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 시츄 한눈에 보기 — 기원과 핵심 성향

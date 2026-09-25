@@ -23,6 +23,11 @@ keySpecs:
     value: "충분한 활동 공간·산책 필수"
   - label: "초보 집사 적합도"
     value: "일관된 훈련·케어 경험 권장"
+image: "/images/posts/border-collie.webp"
+imageThumb: "/images/thumbs/border-collie.webp"
+imageAlt: "보더 콜리 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 보더 콜리 한눈에 보기 — 기원과 핵심 성향

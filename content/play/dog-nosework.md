@@ -18,6 +18,11 @@ keySpecs:
     value: "15~20분"
   - label: "필수 준비 교구"
     value: "분리 세탁 스너플매트, KONG 클래식"
+image: "/images/posts/dog-nosework.webp"
+imageThumb: "/images/thumbs/dog-nosework.webp"
+imageAlt: "코를 사용해 바닥의 냄새를 탐색하며 노즈워크를 즐기는 강아지"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 왜 이 놀이가 단순한 유희가 아니라 행동 치료인가

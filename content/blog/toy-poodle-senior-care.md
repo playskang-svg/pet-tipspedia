@@ -9,6 +9,11 @@ summary: "토이 푸들은 평균 14~18년으로 장수하는 견종이지만, �
 keyword: "토이 푸들 수명"
 tags: "토이 푸들 수명, 품종 상식, 반려동물건강, 펫피디아가이드"
 lead: false
+image: "/images/posts/toy-poodle-senior-care.webp"
+imageThumb: "/images/thumbs/toy-poodle-senior-care.webp"
+imageAlt: "포근한 담요 위에서 보호자를 바라보는 토이 푸들"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 토이 푸들은 언제부터 노년기로 보는가

@@ -9,6 +9,11 @@ summary: "문을 닫아두는 시간은 성견 기준 한 번에 3~4시간 이�
 keyword: "강아지캔넬"
 tags: "강아지캔넬, 행동·훈련, 반려동물건강, 펫피디아가이드"
 lead: false
+image: "/images/posts/dog-kennel-crate-training.webp"
+imageThumb: "/images/thumbs/dog-kennel-crate-training.webp"
+imageAlt: "안락한 실내 공간에서 안정감을 느끼며 쉬는 강아지"
+imageCredit: "Matthew Henry"
+imageCreditUrl: "https://unsplash.com/@matthewhenry"
 ---
 
 ## 먼저 답부터 — 시간보다 자발성이 기준입니다

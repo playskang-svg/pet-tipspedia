@@ -9,6 +9,11 @@ summary: "개 인플루엔자 백신은 기초 2회 뒤 연 1회가 일반적입
 keyword: "인플루엔자예방접종"
 tags: "인플루엔자예방접종, 건강 관리, 반려동물건강, 펫피디아가이드"
 lead: false
+image: "/images/posts/dog-influenza-vaccine-guide.webp"
+imageThumb: "/images/thumbs/dog-influenza-vaccine-guide.webp"
+imageAlt: "동물병원에서 건강 검진과 예방접종 상담을 받는 반려견"
+imageCredit: "Karsten Winegeart"
+imageCreditUrl: "https://unsplash.com/@karsten116"
 ---
 
 ## 먼저 결론 — 언제, 몇 번 맞는가

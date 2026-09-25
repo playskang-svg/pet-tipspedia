@@ -23,6 +23,11 @@ keySpecs:
     value: "실내·공동주택 적합"
   - label: "초보 집사 적합도"
     value: "초보 입양자에게 수월"
+image: "/images/posts/turkish-angora.webp"
+imageThumb: "/images/thumbs/turkish-angora.webp"
+imageAlt: "터키시 앙고라 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 터키시 앙고라 한눈에 보기 — 기원과 핵심 성향

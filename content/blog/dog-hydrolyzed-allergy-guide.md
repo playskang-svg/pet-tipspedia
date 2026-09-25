@@ -9,6 +9,11 @@ summary: "가려움과 귀 염증이 반복되면 사료보다 재료 자체가 
 keyword: "강아지 가수분해 간식"
 tags: "강아지 가수분해 간식, 건강 관리, 반려동물건강, 펫피디아가이드"
 lead: false
+image: "/images/posts/dog-hydrolyzed-allergy-guide.webp"
+imageThumb: "/images/thumbs/dog-hydrolyzed-allergy-guide.webp"
+imageAlt: "실내 쿠션에서 편안하게 쉬고 있는 반려견"
+imageCredit: "Karsten Winegeart"
+imageCreditUrl: "https://unsplash.com/@karsten116"
 ---
 
 ## 사료 알러지는 왜 생기는가

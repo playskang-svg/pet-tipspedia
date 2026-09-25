@@ -23,6 +23,11 @@ keySpecs:
     value: "실내·공동주택 적합"
   - label: "초보 집사 적합도"
     value: "초보 입양자에게 수월"
+image: "/images/posts/british-shorthair.webp"
+imageThumb: "/images/thumbs/british-shorthair.webp"
+imageAlt: "브리티시 숏헤어 대표 모습과 특징"
+imageCredit: "Unsplash"
+imageCreditUrl: "https://unsplash.com"
 ---
 
 ## 브리티시 숏헤어 한눈에 보기 — 기원과 핵심 성향
