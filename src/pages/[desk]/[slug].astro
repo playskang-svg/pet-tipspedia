@@ -89,11 +89,11 @@ const modDatetime = d.updated ?? d.checked ?? null;
             src={d.image}
             alt={d.imageAlt ?? ""}
             width="800"
-            height="450"
+            height="600"
             loading="eager"
             decoding="async"
             fetchpriority="high"
-            class="border-border aspect-video w-full rounded-xl border object-cover"
+            class="border-border aspect-4/3 w-full rounded-xl border object-cover object-center"
           />
           {d.imageCredit && (
             <figcaption class="text-muted-foreground mt-1.5 text-end text-xs">
