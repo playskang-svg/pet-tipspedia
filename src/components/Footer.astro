@@ -17,6 +17,16 @@ const currentYear = new Date().getFullYear();
   class:list={["app-layout", { "mt-auto": !noMarginTop }, className]}
   {...attrs}
 >
+  <nav aria-label="함께 보면 좋은 정보" class="border-border border-t py-4 text-sm">
+    <p class="mb-2 font-semibold">함께 보면 좋은 정보</p>
+    <ul class="flex flex-wrap gap-x-4 gap-y-2">
+        <li><a href="https://nutrifit.kr/" class="hover:text-accent underline-offset-4 hover:underline">뉴트리핏 · 건강·영양 정보</a></li>
+        <li><a href="https://www.atttrip.com/" class="hover:text-accent underline-offset-4 hover:underline">아토트립 · 반려견 동반 여행</a></li>
+        <li><a href="https://noluga.com/" class="hover:text-accent underline-offset-4 hover:underline">놀러가 · 국내 여행지</a></li>
+        <li><a href="https://present.tipspedia.kr/" class="hover:text-accent underline-offset-4 hover:underline">선물저널 · 상황별 선물 추천</a></li>
+        <li><a href="https://tipspedia.kr/" class="hover:text-accent underline-offset-4 hover:underline">팁스피디아 · 생활 꿀팁</a></li>
+    </ul>
+  </nav>
   <div
     class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
   >
