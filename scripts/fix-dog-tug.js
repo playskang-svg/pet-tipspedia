@@ -11,3 +11,4 @@ if (!content.includes('image:')) {
 } else {
   console.log('Already has image:');
 }
+
