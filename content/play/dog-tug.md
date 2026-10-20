@@ -9,6 +9,9 @@ summary: "터그놀이는 사냥 본능을 건강하게 발산하고 보호자�
 keyword: "강아지 터그놀이(Tug of War) 정석"
 tags: "강아지 전용, 반려동물놀이법, 행동풍부화, 스트레스해소, 극세사 플리스 터그 로프, 신축성 번지 터그"
 lead: true
+image: "/images/posts/dog-tug.webp"
+imageThumb: "/images/thumbs/dog-tug.webp"
+imageAlt: "강아지 터그놀이 정석"
 keySpecs:
   - label: "대상 반려동물"
     value: "강아지 전용"
