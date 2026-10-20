@@ -18,11 +18,6 @@ keySpecs:
     value: "1회 10~15분 (하루 2회)"
   - label: "필수 준비 교구"
     value: "극세사 플리스 터그 로프, 신축성 번지 터그"
-image: "/images/posts/dog-tug.webp"
-imageThumb: "/images/thumbs/dog-tug.webp"
-imageAlt: "터그 로프 장난감을 물고 활기차게 놀이하는 반려견"
-imageCredit: "Pauline Loroy"
-imageCreditUrl: "https://unsplash.com/@paulineloroy"
 ---
 
 ## 왜 이 놀이가 단순한 유희가 아니라 행동 치료인가
