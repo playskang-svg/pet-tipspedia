@@ -1,40 +1,78 @@
 ---
-import type { HTMLAttributes } from "astro/types";
-import Socials from "./Socials.astro";
-import { useTranslations } from "@/i18n";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import config from "@/config";
 
-type Props = {
-  noMarginTop?: boolean;
-} & HTMLAttributes<"footer">;
-
-const { noMarginTop = false, class: className, ...attrs } = Astro.props;
-
-const t = useTranslations(Astro.currentLocale);
+const { site } = config;
 const currentYear = new Date().getFullYear();
+const locale = Astro.currentLocale ?? config.site.lang;
+
+const FAMILY_SITES = [
+  { name: "뉴트리핏", desc: "영양·건강 정보", url: "https://nutrifit.kr/" },
+  { name: "아토트립", desc: "반려견 동반 여행", url: "https://www.atttrip.com/" },
+  { name: "여행할인백과", desc: "해외여행 특가·쿠폰", url: "https://travel.tipspedia.kr/" },
+  { name: "트래블쿠폰", desc: "여행 준비정보", url: "https://travelcoupon.tipspedia.kr/" },
+  { name: "놀러가", desc: "국내 명소 가이드", url: "https://noluga.com/" },
+  { name: "선물저널", desc: "상황별 선물 큐레이션", url: "https://present.tipspedia.kr/" },
+  { name: "팁스피디아", desc: "생활 할인 백과", url: "https://tipspedia.kr/" },
+];
 ---
 
-<footer
-  class:list={["app-layout", { "mt-auto": !noMarginTop }, className]}
-  {...attrs}
->
-  <nav aria-label="함께 보면 좋은 정보" class="border-border border-t py-4 text-sm">
-    <p class="mb-2 font-semibold">함께 보면 좋은 정보</p>
-    <ul class="flex flex-wrap gap-x-4 gap-y-2">
-        <li><a href="https://nutrifit.kr/" class="hover:text-accent underline-offset-4 hover:underline">뉴트리핏 · 건강·영양 정보</a></li>
-        <li><a href="https://www.atttrip.com/" class="hover:text-accent underline-offset-4 hover:underline">아토트립 · 반려견 동반 여행</a></li>
-        <li><a href="https://noluga.com/" class="hover:text-accent underline-offset-4 hover:underline">놀러가 · 국내 여행지</a></li>
-        <li><a href="https://present.tipspedia.kr/" class="hover:text-accent underline-offset-4 hover:underline">선물저널 · 상황별 선물 추천</a></li>
-        <li><a href="https://tipspedia.kr/" class="hover:text-accent underline-offset-4 hover:underline">팁스피디아 · 생활 꿀팁</a></li>
-    </ul>
-  </nav>
-  <div
-    class="border-border flex flex-col items-center justify-between border-t py-6 sm:flex-row-reverse sm:py-4"
-  >
-    <Socials />
-    <div class="my-2 flex flex-col items-center whitespace-nowrap sm:flex-row">
-      <span>{t.footer.copyright} &#169; {currentYear}</span>
-      <span class="hidden sm:inline">&nbsp;|&nbsp;</span>
-      <span>{t.footer.allRightsReserved}</span>
+<footer class="directory-footer">
+  <div class="container-luxury directory-footer-content">
+    <!-- Top Row: Brand & Fast Links -->
+    <div class="directory-footer-top">
+      <a href={getRelativeLocaleUrl(locale, "")} class="brand-logo" aria-label="펫피디아 홈">
+        <svg
+          class="logo-paw-icon"
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d="M12 10.5c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm-6.5-1c1.38 0 2.5-1.12 2.5-2.5S6.88 4.5 5.5 4.5 3 5.62 3 7s1.12 2.5 2.5 2.5zm13 0c1.38 0 2.5-1.12 2.5-2.5S17.88 4.5 16.5 4.5 14 5.62 14 7s1.12 2.5 2.5 2.5zm-3.1 4.5c-.83 0-1.5.67-1.5 1.5 0 .28.08.53.21.75l-.91.91c-.2-.2-.48-.36-.8-.36-.62 0-1.12.5-1.12 1.12 0 .62.5 1.12 1.12 1.12.32 0 .6-.16.8-.36l.91.91c-.13.22-.21.47-.21.75 0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5c0-.28-.08-.53-.21-.75l.91-.91c.2.2.48.36.8.36.62 0 1.12-.5 1.12-1.12 0-.62-.5-1.12-1.12-1.12-.32 0-.6.16-.8.36l-.91-.91c.13-.22.21-.47.21-.75 0-.83-.67-1.5-1.5-1.5zm-6.8 0c-2.43 0-4.4 1.97-4.4 4.4 0 2.22 1.83 4.1 4.2 4.1h7.6c2.37 0 4.2-1.88 4.2-4.1 0-2.43-1.97-4.4-4.4-4.4-1.28 0-2.42.55-3.2 1.42-.78-.87-1.92-1.42-3.2-1.42z" />
+        </svg>
+        <span class="logo-title">
+          펫<span class="highlight">피디아</span>
+        </span>
+      </a>
+
+      <div class="directory-footer-links">
+        <a href="/desks/dog" class="directory-footer-link">강아지 백과</a>
+        <a href="/desks/cat" class="directory-footer-link">고양이 백과</a>
+        <a href="/desks/play" class="directory-footer-link">맞춤 놀이법</a>
+        <a href="/desks/blog" class="directory-footer-link">건강·사료 팁</a>
+        <a href="/about" class="directory-footer-link">운영 원칙</a>
+        <a href="/privacy" class="directory-footer-link">개인정보처리방침</a>
+      </div>
+    </div>
+
+    <!-- Family Sites Strip -->
+    <div class="pt-4 border-t border-white/5">
+      <span class="text-xs font-bold text-amber-400 tracking-wider uppercase block mb-3">
+        FAMILY SITES · 팁스피디아 패밀리
+      </span>
+      <div class="flex flex-wrap gap-x-5 gap-y-2 text-xs">
+        {FAMILY_SITES.map(s => (
+          <a
+            href={s.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-slate-400 hover:text-amber-300 transition-colors inline-flex items-center gap-1.5"
+          >
+            <span class="font-medium text-slate-300">{s.name}</span>
+            <span class="text-slate-500">({s.desc})</span>
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <!-- Bottom Row: Disclaimer & Copyright -->
+    <div class="directory-footer-bottom">
+      <p>
+        펫피디아의 모든 견종·묘종 백과 및 건강·사료 가이드는 대한수의사회, AKC, TICA, ISFM 등 공인 기관의 공개 자료와 수의학 연구를 바탕으로 작성됩니다. 본 사이트의 정보는 수의사의 전문 진료를 대신할 수 없으며, 질환 의심 시 반드시 동물병원을 방문하시기 바랍니다.
+      </p>
+      <span>© {currentYear} 펫피디아 (pet.tipspedia.kr). All Rights Reserved.</span>
     </div>
   </div>
 </footer>

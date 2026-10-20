@@ -1,125 +1,354 @@
 ---
 import { getRelativeLocaleUrl } from "astro:i18n";
-import IconRss from "@/assets/icons/IconRss.svg";
-import IconArrowRight from "@/assets/icons/IconArrowRight.svg";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
-import Socials from "@/components/Socials.astro";
-import Card from "@/components/Card.astro";
-import LinkButton from "@/components/LinkButton.astro";
 import { getSite } from "@/utils/getSite";
-import { useTranslations } from "@/i18n";
 import config, { desks } from "@/config";
 import { site as rootSite } from "../../site.config.mjs";
 
-const { socials, posts: postsConfig } = config;
-
 const locale = Astro.currentLocale ?? config.site.lang;
-const t = useTranslations(locale);
-
 const { all: sortedPosts, byDesk } = await getSite();
+
+// 대표 추천 포스트 (리드 포스트 및 인기 포스트 선별)
 const featuredPosts = sortedPosts.filter(({ data }) => data.lead);
-const recentPosts = sortedPosts.filter(({ data }) => !data.lead);
-const homePath = getRelativeLocaleUrl(locale, "");
+const displayPosts = (featuredPosts.length >= 8 ? featuredPosts : sortedPosts).slice(0, 10);
+
+const dogCount = (byDesk["dog"] ?? []).length;
+const catCount = (byDesk["cat"] ?? []).length;
+const playCount = (byDesk["play"] ?? []).length;
+const blogCount = (byDesk["blog"] ?? []).length;
+const totalCount = sortedPosts.length;
+
+// 포맷 함수
+const formatUpdatedAt = (dateStr?: string | Date) => {
+  if (!dateStr) return "2026년 9월 25일";
+  const d = new Date(dateStr);
+  return `${d.getFullYear()}년 ${d.getMonth() + 1}월 ${d.getDate()}일`;
+};
+
+// 4대 핵심 정보 카테고리 정의
+const INFORMATION_CATEGORIES = [
+  {
+    title: "강아지 견종 백과",
+    description: "인기 12대 견종의 기원과 성격 지표, 털 빠짐 수준, 취약 유전 질환과 맞춤 홈케어를 정리합니다.",
+    keywords: "성격 · 털 빠짐 · 유전병 · 체중",
+    href: "/desks/dog",
+    iconClass: "icon-amber",
+    countText: `${dogCount}개 품종 수록`,
+  },
+  {
+    title: "고양이 묘종 백과",
+    description: "인기 12대 묘종의 성향, 모질 관리법, 유전성 심장·신장 질환 조기 신호와 수직 공간 기준을 안내합니다.",
+    keywords: "실내 환경 · 묘종별 성향 · 모질",
+    href: "/desks/cat",
+    iconClass: "icon-orange",
+    countText: `${catCount}개 품종 수록`,
+  },
+  {
+    title: "맞춤 놀이 가이드",
+    description: "산책만으로 못 채우는 본능 에너지를 푸는 터그놀이, 노즈워크, 사냥놀이 4단계 루틴을 안내합니다.",
+    keywords: "터그놀이 · 노즈워크 · 사냥놀이",
+    href: "/desks/play",
+    iconClass: "icon-teal",
+    countText: `${playCount}편 가이드`,
+  },
+  {
+    title: "사료 · 건강 · 훈련",
+    description: "사료 보관 곰팡이독소 예방, 환절기 건강 관리, 초보 집사 필수 행동 교정과 훈련법을 정리합니다.",
+    keywords: "사료 보관 · 질환 예방 · 행동학",
+    href: "/desks/blog",
+    iconClass: "icon-blue",
+    countText: `${blogCount}편 팁`,
+  },
+];
+
+// 자주 묻는 질문 FAQ 5선
+const PET_FAQS = [
+  {
+    q: "우리 가족의 생활 패턴과 주거 환경에 딱 맞는 품종은 어떻게 고르나요?",
+    a: "외모나 유행보다 '하루 산책 가능 시간', '주거 형태(아파트/단독)', '털 빠짐 감당 여부', 그리고 '품종 고유의 활동량'을 먼저 따져야 합니다. 펫피디아의 각 품종 백과에는 실내 적합도, 6대 성향 지표(활동량·독립심·사회성 등), 초보 집사 권장도가 수치와 함께 상세히 분석되어 있습니다.",
+  },
+  {
+    q: "털 빠짐이 적고 실내 아파트에서 키우기 수월한 강아지와 고양이는 어떤 종인가요?",
+    a: "강아지의 경우 털 빠짐 지표가 가장 낮은 품종은 말티즈, 토이 푸들, 비숑 프리제, 시츄가 대표적입니다. 고양이는 털이 아예 안 빠지는 종은 없으나, 싱글코트 단모종인 러시안 블루나 샴 등이 이중모 장모종(페르시안, 노르웨이숲 등)에 비해 빗질과 털 날림 관리가 상대적으로 수월합니다.",
+  },
+  {
+    q: "강아지 터그놀이와 고양이 사냥놀이는 하루에 얼마나, 어떻게 해야 하나요?",
+    a: "강아지 터그놀이는 좌우로 부드럽게 흔들며 '놓아' 신호와 칭찬 보상을 병행하는 5~10분 세션을 하루 2~3회 권장합니다. 고양이는 '탐색 ➔ 은신 ➔ 덮치기 ➔ 물어뜯기'의 4단계 사냥 시퀀스를 완결하고 마지막에 간식 보상으로 잡았다는 성취감을 주는 10~15분 놀이가 이상적입니다.",
+  },
+  {
+    q: "건사료를 대용량으로 구매해 보관할 때 곰팡이독소를 막는 올바른 방법은 무엇인가요?",
+    a: "건사료 포대를 열어 플라스틱 밀폐용기에 쏟아붓는 방식은 용기 내 미세 흠집에 기름기가 산패되고 아플라톡신 등 곰팡이독소가 번식하기 쉽습니다. 사료 포장재 그대로 밀봉 집게로 닫아 서늘하고 건조한 암실에 보관하거나, 개봉 후 4~6주 이내에 다 먹을 수 있는 소용량(2~3kg) 단위로 구매하는 것이 가장 안전합니다.",
+  },
+  {
+    q: "펫피디아의 모든 품종 백과와 케어 가이드는 어떤 출처를 기반으로 작성되나요?",
+    a: "펫피디아는 대한수의사회, 농림축산식품부 국가동물보호정보시스템, 미국견견협회(AKC), 국제고양이협회(TICA), 세계고양이의학협회(ISFM) 등 국내외 공인 수의학·품종 표준 기구의 공개 가이드라인을 교차 검증하여 콘텐츠를 제작합니다.",
+  },
+];
 ---
 
-<Layout>
+<Layout
+  title="펫피디아 — 강아지·고양이 품종 백과 & 맞춤 놀이·건강 가이드"
+  description="인기 견종·묘종 24종의 성격, 털 빠짐, 유전 질환부터 스트레스를 해소하는 사냥놀이·노즈워크·사료 보관 기준까지 공식 수의학·행동학 출처로 정리한 럭셔리 반려동물 백과."
+>
   <Header />
-  <main
-    id="main-content"
-    data-layout="index"
-    data-home-path={homePath}
-    class="app-layout my-1"
-  >
-    <section id="hero" class="border-border border-b pt-8 pb-6">
-      <h1 class="my-4 inline-block text-4xl font-bold sm:my-8 sm:text-5xl">
-        {rootSite.name}
-      </h1>
-      <a
-        target="_blank"
-        href="/rss.xml"
-        class="inline-block"
-        aria-label="RSS Feed"
-        title="RSS Feed"
-      >
-        <IconRss width={20} height={20} class="stroke-accent scale-125 stroke-3" />
-        <span class="sr-only">RSS Feed</span>
-      </a>
 
-      <p>{rootSite.description}</p>
-
-      {
-        socials.length > 0 && (
-          <div class="mt-4 flex max-sm:flex-col sm:items-center">
-            <div class="me-2 mb-1 whitespace-nowrap sm:mb-0">{t.home.socialLinks}:</div>
-            <Socials />
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="directory-hero">
+      <div class="container-luxury directory-hero-grid">
+        <div class="directory-hero-copy">
+          <div class="directory-eyebrow">
+            <span class="dot"></span>
+            <span>공식 수의학 · 행동학 기반 반려동물 백과</span>
           </div>
-        )
-      }
+          <h1>
+            강아지와 고양이의 모든 것,<br />
+            <span class="text-gradient">품종 백과와 맞춤 케어</span>
+          </h1>
+          <p>
+            인기 반려견 12종과 반려묘 12종의 성향·털 빠짐·유전 질환부터, 본능 에너지를 건강하게 해소하는 놀이 루틴과 사료·건강 관리 기준까지 한곳에서 확인하세요.
+          </p>
+        </div>
+
+        <!-- 4-Box Statistics Ribbon -->
+        <div class="directory-summary">
+          <div class="directory-summary-box">
+            <strong>{totalCount}+</strong>
+            <span>발행된 백과 & 팁</span>
+          </div>
+          <div class="directory-summary-box">
+            <strong>{dogCount}종</strong>
+            <span>강아지 견종 백과</span>
+          </div>
+          <div class="directory-summary-box">
+            <strong>{catCount}종</strong>
+            <span>고양이 묘종 백과</span>
+          </div>
+          <div class="directory-summary-box">
+            <strong>{playCount + blogCount}편</strong>
+            <span>놀이 루틴 · 건강 팁</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="desks" class="border-border border-b py-12">
-      <h2 class="text-2xl font-semibold tracking-wide">{t.nav.desks}</h2>
-      <ul class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-        {
-          desks.map(d => (
-            <li class="border-border rounded border p-3">
-              <a href={`/desks/${d.key}`} class="text-accent font-medium hover:underline">
-                {d.label}
-              </a>
-              <p class="text-muted-foreground mt-1 text-sm">{d.lede}</p>
-              <p class="text-muted-foreground mt-1 text-xs">{(byDesk[d.key] ?? []).length}편</p>
-            </li>
-          ))
-        }
-      </ul>
+    <!-- 2. 4 Core Information Categories Grid -->
+    <section class="information-category-section">
+      <div class="container-luxury">
+        <div class="information-category-heading">
+          <span class="section-kicker">Core Encyclopedia Desks</span>
+          <h2 class="section-title">주제별 맞춤 백과 둘러보기</h2>
+          <p class="section-desc">
+            가장 궁금한 반려동물 테마를 선택해 6대 성향 지표와 수의학 가이드를 바로 확인하세요.
+          </p>
+        </div>
+
+        <div class="information-category-grid">
+          {INFORMATION_CATEGORIES.map(category => (
+            <a href={category.href} class="information-category-card">
+              <div class={`information-category-icon ${category.iconClass}`}>
+                {category.href === "/desks/dog" && (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 5.172C10 3.782 8.423 2.679 6.5 3c-2.823.47-4.113 6.006-4 7 .08.703 1.725 1.722 3.5 1 1.695-.69 4-3.5 4-5.828z" />
+                    <path d="M14 5.172C14 3.782 15.577 2.679 17.5 3c2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.5 1-1.695-.69-4-3.5-4-5.828z" />
+                    <path d="M7 14c1.66 0 3-1.34 3-3 0-1.3-2.5-6-2.5-6S5 9.7 5 11c0 1.66 1.34 3 2 3z" />
+                    <path d="M17 14c1.66 0 3-1.34 3-3 0-1.3-2.5-6-2.5-6S15 9.7 15 11c0 1.66 1.34 3 2 3z" />
+                    <path d="M5 11v4a7 7 0 0 0 14 0v-4" />
+                  </svg>
+                )}
+                {category.href === "/desks/cat" && (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7A10 10 0 0 1 20 16c0 4.42-3.58 8-8 8s-8-3.58-8-8c0-2.14.7-4.12 1.9-5.74 0 0-1.82-6.42-.42-7 1.39-.58 4.64.26 6.42 2.26.65-.17 1.33-.26 2-.26z" />
+                  </svg>
+                )}
+                {category.href === "/desks/play" && (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m4.93 4.93 4.24 4.24" />
+                    <path d="m14.83 9.17 4.24-4.24" />
+                    <path d="m14.83 14.83 4.24 4.24" />
+                    <path d="m9.17 14.83-4.24 4.24" />
+                    <circle cx="12" cy="12" r="4" />
+                  </svg>
+                )}
+                {category.href === "/desks/blog" && (
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                )}
+              </div>
+              <span class="information-category-keywords">{category.keywords}</span>
+              <strong>{category.title}</strong>
+              <p>{category.description}</p>
+              <span class="information-category-link">
+                {category.countText} 보러가기 →
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
     </section>
 
-    {
-      featuredPosts.length > 0 && (
-        <section
-          id="featured"
-          class:list={["pt-12 pb-6", { "border-border border-b": recentPosts.length > 0 }]}
-        >
-          <h2 class="text-2xl font-semibold tracking-wide">{t.home.featured}</h2>
-          <ul>
-            {featuredPosts.map(data => (
-              <Card variant="h3" {...data} />
-            ))}
-          </ul>
-        </section>
-      )
-    }
+    <!-- 3. Directory Magazine Cards List -->
+    <section class="directory-section">
+      <div class="container-luxury">
+        <div class="directory-section-heading">
+          <span class="section-kicker">Recommended & Recent Encyclopedia</span>
+          <h2 class="section-title">추천 백과 & 최신 돌봄 가이드</h2>
+          <p class="section-desc">
+            가장 많은 반려인이 찾는 핵심 품종 표준과 맞춤 실내 케어 가이드를 엄선했습니다.
+          </p>
+        </div>
 
-    {
-      recentPosts.length > 0 && (
-        <section id="recent-posts" class="pt-12 pb-6">
-          <h2 class="text-2xl font-semibold tracking-wide">{t.home.recentPosts}</h2>
-          <ul>
-            {recentPosts.slice(0, postsConfig.perIndex).map(data => (
-              <Card variant="h3" {...data} />
-            ))}
-          </ul>
-        </section>
-      )
-    }
+        <div class="directory-list">
+          {displayPosts.map((post, index) => {
+            const { data } = post;
+            const deskConfig = desks.find(d => d.key === data.desk);
+            const deskBadgeClass =
+              data.desk === "dog"
+                ? "badge-dog"
+                : data.desk === "cat"
+                  ? "badge-cat"
+                  : data.desk === "play"
+                    ? "badge-play"
+                    : "badge-blog";
 
-    <div class="my-8 text-center">
-      <LinkButton href={getRelativeLocaleUrl(locale, "posts")}>
-        {t.home.allPosts}
-        <IconArrowRight class="inline-block" />
-      </LinkButton>
-    </div>
+            const postUrl = `/${data.desk}/${post.id.replace(/\.[^/.]+$/, "")}`;
+            const specs = (data.keySpecs ?? []).slice(0, 3);
+
+            return (
+              <article class="directory-card">
+                <!-- Thumbnail Image Area -->
+                <a class="directory-card-image" href={postUrl} tabIndex={-1} aria-hidden="true">
+                  <img
+                    src={data.imageThumb ?? data.image ?? "/og-image.jpg"}
+                    alt={data.imageAlt ?? data.title}
+                    width={640}
+                    height={426}
+                    loading={index < 2 ? "eager" : "lazy"}
+                    decoding="async"
+                  />
+                  <span class="directory-card-rank" aria-hidden="true">
+                    BEST {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span class={`directory-level-badge ${deskBadgeClass}`} aria-hidden="true">
+                    {deskConfig?.label ?? data.desk}
+                  </span>
+                </a>
+
+                <!-- Card Content Area -->
+                <div class="directory-card-content">
+                  <div class="directory-card-meta">
+                    <span>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="18" height="18" x="3" y="4" rx="2" ry="2"/>
+                        <line x1="16" x2="16" y1="2" y2="6"/>
+                        <line x1="8" x2="8" y1="2" y2="6"/>
+                        <line x1="3" x2="21" y1="10" y2="10"/>
+                      </svg>
+                      {formatUpdatedAt(data.checked ?? data.date)} 검수
+                    </span>
+                    <span>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 8 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/>
+                      </svg>
+                      {deskConfig?.label ?? "펫피디아 백과"}
+                    </span>
+                  </div>
+
+                  <span class="directory-card-eyebrow">
+                    {data.category ?? data.keyword ?? "반려동물 백과"}
+                  </span>
+
+                  <h3>
+                    <a href={postUrl} class="directory-card-title-link">
+                      {data.title}
+                    </a>
+                  </h3>
+
+                  <p>{data.summary}</p>
+
+                  <!-- Key Specs Chips -->
+                  {specs.length > 0 && (
+                    <div class="directory-spec-chips">
+                      {specs.map(spec => (
+                        <div class="spec-chip">
+                          <span>{spec.label}:</span>
+                          <strong>{spec.value}</strong>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  <!-- Card Footer -->
+                  <div class="directory-card-footer">
+                    <div class="directory-card-counts">
+                      <span>검증 기준: <strong>대한수의사회 · AKC · TICA</strong></span>
+                    </div>
+                    <a class="directory-detail-link" href={postUrl}>
+                      백과 상세 보기
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </a>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+
+        <!-- All Posts Link Button -->
+        <div class="mt-12 text-center">
+          <a
+            href="/posts"
+            class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-slate-800/90 hover:bg-slate-700/90 text-amber-400 font-bold border border-amber-400/30 hover:border-amber-400 transition-all text-sm shadow-lg hover:shadow-amber-500/10"
+          >
+            <span>펫피디아 전체 백과 목록 보기 ({totalCount}편)</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Frequently Asked Questions (FAQ Accordion) -->
+    <section class="faq-section" id="faq">
+      <div class="container-luxury">
+        <div class="faq-heading">
+          <span class="section-kicker">Veterinary & Behavior Q&A</span>
+          <h2 class="section-title">반려동물 케어 자주 묻는 질문</h2>
+          <p class="section-desc">
+            입양 전 확인 사항부터 일상 놀이와 건강 관리에 대해 가장 많이 묻는 질문을 모았습니다.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          {PET_FAQS.map((faq, idx) => (
+            <details class="faq-item" open={idx === 0}>
+              <summary>
+                <span>
+                  <svg class="faq-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/>
+                    <path d="M12 17h.01"/>
+                  </svg>
+                  <span>{faq.q}</span>
+                </span>
+                <span class="faq-toggle" aria-hidden="true">+</span>
+              </summary>
+              <p>{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
   </main>
+
   <Footer />
 </Layout>
-
-<script>
-  document.addEventListener("astro:page-load", () => {
-    const indexLayout = (document.querySelector("#main-content") as HTMLElement)?.dataset;
-    if (indexLayout?.layout) {
-      sessionStorage.setItem("backUrl", indexLayout.homePath ?? "/");
-    }
-  });
-</script>
