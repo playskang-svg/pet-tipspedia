@@ -64,6 +64,15 @@ const INFORMATION_CATEGORIES = [
 ];
 
 // 자주 묻는 질문 FAQ 5선
+// 반려생활 계산기 (tools.tipspedia.kr) — 정적 링크로 둬야 검색엔진이 따라간다
+const PET_TOOLS = [
+  { emoji: "🐾", title: "강아지·고양이 나이 계산기", desc: "체구와 생일로 사람 나이를 환산하고, 지금 생애 단계에서 챙길 검진을 알려줍니다.", keywords: "사람 나이 · 노령견 · 노령묘", href: "https://tools.tipspedia.kr/pet/pet-age/" },
+  { emoji: "🍚", title: "사료 급여량 계산기", desc: "체중·중성화·활동량으로 하루 칼로리와 사료 g, 한 끼 양, 종이컵 환산까지 계산합니다.", keywords: "하루 사료량 · 다이어트 · 간식 한도", href: "https://tools.tipspedia.kr/pet/food-amount/" },
+  { emoji: "🥕", title: "먹어도 되는 음식 검색", desc: "포도·양파·초콜릿부터 사과·고구마까지 90가지 사람 음식의 급여 가능 여부와 이유를 찾습니다.", keywords: "금지 음식 · 간식 · 응급 대처", href: "https://tools.tipspedia.kr/pet/safe-food/" },
+  { emoji: "💉", title: "예방접종·구충 일정표", desc: "생일만 넣으면 종합백신 차수, 광견병, 심장사상충 매월 날짜가 달력으로 나옵니다.", keywords: "종합백신 · 심장사상충 · 구충", href: "https://tools.tipspedia.kr/pet/vaccine-schedule/" },
+  { emoji: "🌤️", title: "산책 날씨 판단기", desc: "기온·습도·체구·단두종 기준으로 지금 나가도 되는지, 몇 분이 적당한지 판단합니다.", keywords: "폭염 산책 · 한파 · 염화칼슘", href: "https://tools.tipspedia.kr/pet/walk-weather/" },
+];
+
 const PET_FAQS = [
   {
     q: "우리 가족의 생활 패턴과 주거 환경에 딱 맞는 품종은 어떻게 고르나요?",
@@ -192,6 +201,38 @@ const PET_FAQS = [
     </section>
 
     <!-- 3. Directory Magazine Cards List -->
+    <!-- 바로 쓰는 반려생활 계산기 -->
+    <section class="information-category-section" id="tools">
+      <div class="container-luxury">
+        <div class="information-category-heading">
+          <span class="section-kicker">Pet Calculators</span>
+          <h2 class="section-title">바로 쓰는 반려생활 계산기</h2>
+          <p class="section-desc">
+            우리 아이 체중과 생일만 넣으면 답이 나오는 도구입니다. 회원가입 없이 바로 쓸 수 있어요.
+          </p>
+        </div>
+
+        <div class="information-category-grid">
+          {PET_TOOLS.map(tool => (
+            <a href={tool.href} class="information-category-card">
+              <div class="information-category-icon" aria-hidden="true" style="font-size:24px">{tool.emoji}</div>
+              <span class="information-category-keywords">{tool.keywords}</span>
+              <strong>{tool.title}</strong>
+              <p>{tool.desc}</p>
+              <span class="information-category-link">계산해 보기 →</span>
+            </a>
+          ))}
+          <a href="https://tools.tipspedia.kr/" class="information-category-card">
+            <div class="information-category-icon" aria-hidden="true" style="font-size:24px">🧰</div>
+            <span class="information-category-keywords">생활 · 퇴직 · 사업자 · 건강 · 여행</span>
+            <strong>전체 계산기 30개</strong>
+            <p>연휴 D-day, 실업급여, 부가세, 영양제 시간표, 환전 비교까지 분야별 도구를 모아 두었습니다.</p>
+            <span class="information-category-link">전체 도구 보기 →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="directory-section">
       <div class="container-luxury">
         <div class="directory-section-heading">
