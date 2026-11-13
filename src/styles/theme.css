@@ -17,13 +17,13 @@
 /* Light theme values */
 :root,
 [data-theme="light"] {
-  --background: #fdfdfd;
-  --foreground: #282728;
-  --accent: #006cac;
+  --background: #ffffff;
+  --foreground: #1e293b;
+  --accent: #b45309;
   --accent-foreground: #ffffff;
   --muted: #e6e6e6;
   --muted-foreground: #6b7280;
-  --border: #ece9e9;
+  --border: #e5e7eb;
 }
 
 /* Dark theme values */

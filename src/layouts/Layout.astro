@@ -54,8 +54,8 @@ const rssHref = getRelativeLocaleUrl(
 <html
   dir={site.dir ?? "ltr"}
   lang={Astro.currentLocale ?? site.lang}
-  class="overflow-y-scroll scroll-smooth dark"
-  data-theme="dark"
+  class="overflow-y-scroll scroll-smooth"
+  data-theme="light"
 >
   <head>
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-TJNKKVR7KE"></script>
@@ -73,7 +73,7 @@ const rssHref = getRelativeLocaleUrl(
     <link rel="icon" type="image/svg+xml" href={getAssetPath("favicon.svg")} />
     <link rel="canonical" href={canonicalURL} />
     <meta name="generator" content={Astro.generator} />
-    <meta name="theme-color" content="#060912" />
+    <meta name="theme-color" content="#ffffff" />
     {noindex
       ? <meta name="robots" content="noindex, follow" />
       : <meta name="robots" content="index, follow, max-image-preview:large" />}
@@ -146,13 +146,8 @@ const rssHref = getRelativeLocaleUrl(
     <ClientRouter />
   </head>
   <body
-    class="bg-[#060912] font-app text-foreground selection:bg-amber-500/30 selection:text-amber-200 flex min-h-svh flex-col relative"
+    class="bg-white font-app text-foreground selection:bg-amber-200 selection:text-amber-950 flex min-h-svh flex-col relative"
   >
-    <div class="ambient-layer" aria-hidden="true">
-      <div class="ambient-glow glow-top-left"></div>
-      <div class="ambient-glow glow-center-right"></div>
-      <div class="ambient-glow glow-bottom-left"></div>
-    </div>
     <slot />
   </body>
 </html>
