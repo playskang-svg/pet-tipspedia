@@ -105,6 +105,11 @@ AKC는 사람용 샴푸의 pH가 강아지 피부와 맞지 않는다고 안내�
 
 함께 보면 좋은 글: [강아지 전기장판 저온화상 예방법](/blog/dog-electric-blanket-low-temperature-burn/), [제설제 강아지 발바닥 가이드](/blog/dog-deicer-calcium-chloride-paw-guide/), [강아지 겨울옷 사이즈 재는 법](/blog/dog-winter-clothes-size-guide/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - Hill's Pet Nutrition, "How Often Should You Bathe Your Dog?" (수의 전문가 검토, 2024.10.21): https://www.hillspet.com/dog-care/routine-care/how-often-should-you-bathe-dog

@@ -108,6 +108,10 @@ imageCreditUrl: "https://labs.google/flow/about"
 - [강아지 사료 성분표, 첫 다섯 줄로 가려내는 기준](/blog/dog-food-label-guide/)
 - [강아지 가수분해 간식, 언제부터 필요할까](/blog/dog-hydrolyzed-allergy-guide/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - [국가법령정보센터 · 사료 등의 기준 및 규격 별표 15의2 반려동물사료의 기타 표시사항(2025.09.04 신설)](https://www.law.go.kr/LSW/flDownload.do?bylClsCd=200201&flSeq=156118241) — 2026-11-13 확인

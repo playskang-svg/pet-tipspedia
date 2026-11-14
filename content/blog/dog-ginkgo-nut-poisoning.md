@@ -101,6 +101,11 @@ imageCreditUrl: https://unsplash.com
 
 가을 산책길 은행 열매는 강아지에게 **단 1알이면 경련, 호흡곤란, 최악의 경우 사망**까지 유발할 수 있는 독성 식품입니다. 은행나무 구역은 우회하고, 먹었다면 증상 유무와 관계없이 **즉시 동물병원**으로 가세요.
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - [미국켄넬클럽(AKC) — Can Dogs Eat Acorns and Other Tree Nuts?](https://www.akc.org/expert-advice/nutrition/can-dogs-eat-acorns-and-other-tree-nuts/)

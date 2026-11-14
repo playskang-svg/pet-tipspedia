@@ -108,6 +108,10 @@ hasAffiliate: false
 - [강아지 전기장판 저온화상, 수포 없이 와도 2도 화상 — 증상 5가지와 예방법](/blog/dog-electric-blanket-low-temperature-burn/)
 - [강아지 겨울옷 사이즈 재는 법, 목·가슴·등길이 3치수와 기온별 입히는 기준](/blog/dog-winter-clothes-size-guide/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+
 ## 확인한 출처
 
 - MSD/Merck Veterinary Manual, Chocolate Toxicosis in Animals (2026-10-19 열람): 종류별 메틸잔틴 함량, 20·40~50·60mg/kg 기준, 증상 시간, 반감기, 처치

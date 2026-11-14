@@ -110,6 +110,10 @@ VCA 자료가 꼽은 기관 허탈 호발 견종에는 국내에서 많이 키�
 - [강아지 겨울옷 사이즈 재는 법](/blog/dog-winter-clothes-size-guide/) — 가슴둘레·목둘레 재는 위치
 - [포메라니안 특징·유전병·케어 가이드](/dog/pomeranian/) — 기관 허탈이 자주 언급되는 소형견
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - [국가법령정보센터 · 동물보호법 시행규칙 제11조(안전조치)](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=180233) — 2026-11-13 확인

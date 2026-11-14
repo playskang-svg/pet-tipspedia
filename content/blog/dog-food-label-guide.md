@@ -75,6 +75,10 @@ imageCreditUrl: "https://unsplash.com/@jameslacy"
 - [프렌치 불독 (French Bulldog) 특징·유전병·케어 가이드](/dog/french-bulldog/) — 박쥐 귀와 익살스러운 표정, 근육질의 애교 덩어리
 - [강아지 가수분해 간식, 언제부터 필요할까](/blog/dog-hydrolyzed-allergy-guide/) — 가려움과 귀 염증이 반복되면 사료보다 재료 자체가 원인일 수 있습니다. 가수분해가 무엇을 바꾸는지, 일반 알러지 관리 사료와 어떻게 다른지, 그리고 자가진단으로 끝내면 안 되는 이유를 정리했습니다.
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - [국가동물보호정보시스템](https://www.animal.go.kr)

@@ -141,6 +141,11 @@ imageCreditUrl: "https://unsplash.com"
 - [토이 푸들 노년기, 자주 걸리는 질환과 챙길 것](/blog/toy-poodle-senior-care/) — 토이 푸들은 평균 14~18년으로 장수하는 견종이지만, 그만큼 노년기 관리 기간도 깁니다. 슬개골 탈구·백내장·기관지 허탈, 조기에 알아챌 신호와 집에서의 케어 루틴을 정리했습니다.
 
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - [대한수의사회](https://www.kvma.or.kr)

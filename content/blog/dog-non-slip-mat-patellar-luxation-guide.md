@@ -105,6 +105,11 @@ hasAffiliate: true
 
 함께 보면 좋은 글: [강아지 겨울옷 사이즈 재는 법](/blog/dog-winter-clothes-size-guide/), [강아지 전기장판 저온화상, 수포 없이 2도 화상 증상과 예방법](/blog/dog-electric-blanket-low-temperature-burn/), 네이버 블로그 [강아지 패딩 언제부터 입힐까? 사이즈 재는 법과 입히면 안 되는 경우](https://blog.naver.com/ato-231005/224446297411)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - 뉴스1, "슬개골탈구, 매트 깔아도 생긴다?…수의사가 바로잡은 대표 오해" (2026.7.28): https://www.news1.kr/industry/general-industry/6241904

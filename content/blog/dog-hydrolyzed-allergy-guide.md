@@ -81,6 +81,10 @@ imageCreditUrl: "https://unsplash.com/@karsten116"
 - [시츄 (Shih Tzu) 특징·유전병·케어 가이드](/dog/shihtzu/) — 느긋하고 온화한 사자 얼굴의 평화주의자
 - [강아지 사료 성분표, 첫 다섯 줄로 가려내는 기준](/blog/dog-food-label-guide/) — 사료 뒷면의 원재료명은 많이 든 순서대로 적혀 있습니다. 첫 다섯 줄만 제대로 읽어도 절반은 가려낼 수 있습니다. 대용량(20kg) 구매 전에 확인할 산패·보관 기준까지 정리했습니다.
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+
 ## 확인한 출처
 
 - [대한수의사회](https://www.kvma.or.kr)

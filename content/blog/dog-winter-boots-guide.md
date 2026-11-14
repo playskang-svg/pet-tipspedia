@@ -104,6 +104,11 @@ AKC 수의 담당자 글에서는 보도와 도로에 뿌리는 제설제가 발
 
 함께 보면 좋은 글: [제설제 강아지 발바닥 가이드](/blog/dog-deicer-calcium-chloride-paw-guide/), [강아지 겨울옷 사이즈 재는 법](/blog/dog-winter-clothes-size-guide/), [강아지 전기장판 저온화상 예방법](/blog/dog-electric-blanket-low-temperature-burn/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - American Kennel Club, "Choosing the Right Dog Boots or Shoes for Your Dog" (2022.12.13): https://www.akc.org/expert-advice/lifestyle/dog-boots/

@@ -99,6 +99,11 @@ imageCreditUrl: https://unsplash.com
 
 가을은 산책의 계절이지만, 진드기(SFTS 치사율 18.5%)·켄넬코프·독성 버섯·피부 건조·면역력 저하까지 5가지 위험이 도사리고 있습니다. 매월 구충제, 백신 점검, 산책 코스 확인 이 세 가지만 챙겨도 우리 아이의 가을은 안전해집니다.
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - [질병관리청 — SFTS 보도자료 (2025)](https://www.kdca.go.kr/kdca/2847/subview.do)

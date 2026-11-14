@@ -77,6 +77,11 @@ hasAffiliate: false
 - [강아지 겨울옷 사이즈 재는 법, 목·가슴·등길이 3치수와 기온별 입히는 기준](/blog/dog-winter-clothes-size-guide/)
 - [강아지 전기장판 저온화상, 수포 없이 와도 2도 화상 — 증상 5가지와 예방법](/blog/dog-electric-blanket-low-temperature-burn/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+- [강아지 아플 때 신호 10가지](/blog/dog-sick-signs-when-to-see-vet/) — 바로 병원 갈 증상과 지켜볼 증상
+
 ## 확인한 출처
 
 - 연합뉴스 [팩트체크] 제설제 염화칼슘이 강아지에게 화상 입힌다? (2022.1.20)

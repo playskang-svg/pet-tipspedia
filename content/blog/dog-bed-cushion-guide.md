@@ -119,6 +119,11 @@ imageCreditUrl: "https://gemini.google.com/"
 - [강아지 전기장판 저온화상](/blog/dog-electric-blanket-low-temperature-burn/) — 온열 제품 쓸 때 주의할 점
 - [강아지 미끄럼 방지 매트와 슬개골 탈구](/blog/dog-non-slip-mat-patellar-luxation-guide/) — 바닥 미끄럼 대책
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - [Petco · Dog Beds & Bedding: How to Choose the Right One(크기 측정·자는 스타일·오소페딕)](https://www.petco.com/pet-education/dog/general/dog-beds-bedding) — 2026-11-14 확인

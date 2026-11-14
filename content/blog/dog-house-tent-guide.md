@@ -116,6 +116,11 @@ imageCreditUrl: "https://gemini.google.com/"
 - [강아지 전기장판 저온화상](/blog/dog-electric-blanket-low-temperature-burn/) — 온열 제품 주의점
 - [강아지 겨울옷 사이즈 재는 법](/blog/dog-winter-clothes-size-guide/) — 기온별 옷 입히는 기준
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - [RSPCA · Winter & Cold Weather Care for Dogs(실내 10~25℃, 실외 사육 비권장)](https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets/dogs) — 2026-11-14 확인

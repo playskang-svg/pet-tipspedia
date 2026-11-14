@@ -119,6 +119,11 @@ lead: false
 
 - 함께 보기: [강아지 패딩 입히는 기준, 기온·체형별로 고르는 법 (네이버 블로그)](https://blog.naver.com/ato-231005/224446110270)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+- [강아지 계절별 관리법](/blog/dog-seasonal-care-guide/) — 봄·여름·가을·겨울 체크리스트
+
 ## 확인한 출처
 
 - [헬스경향 — 기온 뚝 떨어진 겨울철…산책 시 강아지 저체온증 주의(2023.1.3)](https://www.k-health.com/news/articleView.html?idxno=62962)

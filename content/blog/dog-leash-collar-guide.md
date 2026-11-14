@@ -101,6 +101,10 @@ imageCreditUrl: "https://labs.google/flow/about"
 - [강아지 하네스 고르는 법, H형·Y형 차이와 사이즈 재는 기준](/blog/dog-harness-guide/)
 - [단풍철 강아지와 여행할 때 챙길 것](/blog/dog-autumn-foliage-travel-guide/)
 
+## 함께 보면 좋은 허브 글
+
+- [강아지 용품 고르는 기준 총정리](/blog/dog-supplies-buying-guide/) — 치수 재는 법과 항목별 체크리스트
+
 ## 확인한 출처
 
 - [국가법령정보센터 · 동물보호법 시행규칙 제11조(안전조치)](https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=180233) — 2026-11-13 확인
