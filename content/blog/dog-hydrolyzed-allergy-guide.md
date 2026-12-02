@@ -1,13 +1,13 @@
 ---
-title: "강아지 가수분해 간식, 언제부터 필요할까"
+title: "강아지 가수분해 사료 뜻, 알러지가 의심될 때 언제부터 필요할까"
 slug: "dog-hydrolyzed-allergy-guide"
 desk: "blog"
 category: "건강 관리"
 date: 2026-09-12
 checked: 2026-09-25
-summary: "가려움과 귀 염증이 반복되면 사료보다 재료 자체가 원인일 수 있습니다. 가수분해가 무엇을 바꾸는지, 일반 알러지 관리 사료와 어떻게 다른지, 그리고 자가진단으로 끝내면 안 되는 이유를 정리했습니다."
-keyword: "강아지 가수분해 간식"
-tags: "강아지 가수분해 간식, 건강 관리, 반려동물건강, 펫피디아가이드"
+summary: "가수분해 사료는 단백질을 효소로 잘게 잘라 면역계가 알아보기 어렵게 만든 사료입니다. 가려움과 귀 염증이 반복되면 사료보다 재료 자체가 원인일 수 있습니다. 가수분해가 무엇을 바꾸는지, 일반 알러지 관리 사료와 어떻게 다른지, 그리고 자가진단으로 끝내면 안 되는 이유를 정리했습니다."
+keyword: "강아지 가수분해 사료"
+tags: "강아지 가수분해 사료, 가수분해 사료 뜻, 강아지 가수분해 간식, 건강 관리, 반려동물건강, 펫피디아가이드"
 lead: false
 image: "/images/posts/dog-hydrolyzed-allergy-guide.webp"
 imageThumb: "/images/thumbs/dog-hydrolyzed-allergy-guide.webp"
@@ -15,6 +15,8 @@ imageAlt: "실내 쿠션에서 편안하게 쉬고 있는 반려견"
 imageCredit: "Karsten Winegeart"
 imageCreditUrl: "https://unsplash.com/@karsten116"
 ---
+
+**가수분해 사료 뜻**: 단백질을 효소로 잘게 잘라 면역계가 알아보기 어려운 크기로 가공한 원료를 쓰는 사료·간식입니다. 알러지를 일으키는 재료를 빼는 것이 아니라 재료를 작게 가공한 것이라는 점이 신제한 단백질(single protein) 사료와 다릅니다.
 
 ## 사료 알러지는 왜 생기는가
 

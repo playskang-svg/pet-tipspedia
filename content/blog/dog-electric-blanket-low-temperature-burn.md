@@ -1,5 +1,5 @@
 ---
-title: "강아지 전기장판 저온화상, 수포 없이 와도 2도 화상 — 증상 5가지와 예방법"
+title: "강아지 전기장판 부작용 저온화상, 42도에 1시간이면 위험 — 증상 5가지와 예방법"
 slug: dog-electric-blanket-low-temperature-burn
 desk: blog
 category: 건강
