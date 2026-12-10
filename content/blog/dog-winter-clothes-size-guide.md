@@ -1,5 +1,5 @@
 ---
-title: "강아지 겨울옷 사이즈 재는 법, 목·가슴·등길이 3치수와 기온별 입히는 기준"
+title: "강아지 패딩·겨울옷 사이즈 재는 법, 목·가슴·등길이 3치수와 기온별 입히는 기준"
 slug: dog-winter-clothes-size-guide
 desk: blog
 category: 생활
@@ -16,6 +16,7 @@ tags:
   - 소형견 겨울
   - 펫피디아가이드
 lead: false
+hasAffiliate: true
 ---
 
 겨울이 오면 현관 앞에서 한 번쯤 이런 고민을 합니다. 추운 날 우리 아이에게 옷을 입혀야 할지, 입히면 오히려 답답해하지 않을지 말입니다. 입히지 않으면 소형견과 단모종은 산책 내내 몸을 떨 수 있고, 사이즈가 맞지 않는 옷을 입히면 걸음걸이가 어색해지거나 피부가 쓸릴 수 있습니다.
@@ -70,6 +71,14 @@ lead: false
 3. 목과 등 쪽 마감이 가볍고 부드러운지 봅니다.
 4. 하네스를 연결할 구멍이나 지퍼가 있는지 봅니다.
 5. 세탁 방법과 소재를 봅니다. 겨울에는 정전기가 생기기 쉬우니 안감이 부드러운 쪽이 편합니다.
+
+<div style="margin: 1.5rem 0; padding: 1rem 1.2rem; background: linear-gradient(135deg, #f0f7f0 0%, #f8faf8 100%); border-left: 4px solid #2e7d32; border-radius: 8px;">
+<p style="margin: 0 0 0.5rem; font-size: 0.85rem; color: #2e7d32; font-weight: 700;">🛒 리뷰가 많이 쌓인 가벼운 패딩 2가지</p>
+<p style="margin: 0 0 0.4rem;"><a href="https://link.coupang.com/a/jm6r3zaYfs" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color: #1a73e8; font-weight: 600; text-decoration: none;">벨라펍스 초경량 강아지 패딩</a> <span style="color: #888; font-size: 0.9em;">9,800원~ · 평점 4.5, 리뷰 1,900여 건</span></p>
+<p style="margin: 0 0 0.6rem;"><a href="https://link.coupang.com/a/jm6syRARqu" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color: #1a73e8; font-weight: 600; text-decoration: none;">도그아이 강아지 넥워머 패딩</a> <span style="color: #888; font-size: 0.9em;">16,700원~ · 목까지 덮는 형태</span></p>
+<a href="https://link.coupang.com/a/jm6r3zaYfs" target="_blank" rel="noopener noreferrer nofollow sponsored" style="display: inline-block; padding: 0.5rem 1.2rem; background: #2e7d32; color: white; text-decoration: none; border-radius: 6px; font-size: 0.85rem; font-weight: 600;">쿠팡에서 사이즈표 확인 →</a>
+<p style="margin: 0.6rem 0 0; font-size: 0.8em; color: #777;">2026년 12월 10일 쿠팡 파트너스 검색에서 확인한 가격·리뷰 수입니다. 직접 입혀 본 상품이 아니니, 위에서 잰 목·가슴·등길이를 상품 사이즈표와 꼭 맞춰 보세요.</p>
+</div>
 
 ## 이런 신호가 보이면 바로 벗기세요
 
