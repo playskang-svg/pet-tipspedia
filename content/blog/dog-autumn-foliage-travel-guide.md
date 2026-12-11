@@ -5,6 +5,7 @@ desk: blog
 category: 여행
 date: 2026-09-30
 checked: 2026-09-30
+updated: 2026-12-11
 summary: "가을 단풍놀이, 강아지와 함께 가고 싶다면? 국립공원은 대부분 반려견 출입 불가! 서울숲·남이섬·월드컵공원 등 반려견 동반 가능한 단풍 명소 7곳과 절정 시기, 안전 체크리스트까지 총정리했습니다."
 keyword: 반려견 단풍 여행지
 tags: [단풍 여행, 반려견 동반, 가을 산책, 강아지 여행, 2026 단풍, 서울숲, 남이섬, 펫프렌들리]
@@ -16,7 +17,9 @@ imageCredit: Unsplash
 imageCreditUrl: https://unsplash.com
 ---
 
-가을이 오면 전국이 울긋불긋 물드는 단풍을 보러 나서고 싶어집니다. 그런데 반려견과 함께라면 행선지를 고를 때 한 가지 더 확인해야 할 것이 있습니다. **국립공원은 거의 대부분 반려견 출입이 금지**되어 있다는 사실입니다.
+<p style="font-size:0.85em;color:#666">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+가을이 오면 전국이 울긋불긋 물드는 단풍을 보러 나서고 싶어집니다. 그런데 반려견과 함께라면 행선지를 고를 때 한 가지 더 확인해야 할 것이 있습니다. **국립공원은 거의 대부분 반려견 출입이 금지**되어 있다는 사실입니다. 겨울 산책 준비물은 아래 체크리스트 다음에 정리했습니다.
 
 설악산, 내장산, 북한산 같은 대표 단풍 명소는 반려견과 함께 갈 수 없습니다. 하지만 걱정 마세요. 강아지와 함께 가을 단풍을 만끽할 수 있는 멋진 장소가 많습니다. 반려견 동반 가능한 단풍 명소 7곳을 절정 시기와 함께 정리했습니다.
 
@@ -89,6 +92,10 @@ imageCreditUrl: https://unsplash.com
 - 남이섬(차로 20분)과 연계하면 알찬 1박 2일 코스가 됩니다
 - 주변에 반려견 동반 가능한 펜션이 다수 있습니다
 
+춘천·괴산처럼 차로 1시간 넘게 가는 코스라면 뒷좌석 카시트가 있으면 덜 지칩니다. 도고 강아지 카시트는 앞이 망사로 열려 있어 보호자가 확인하기 쉽고, 가격은 3만원대입니다.
+
+<p style="margin: 0 0 0.6rem;"><a href="https://link.coupang.com/a/jnXlryc3Fs" target="_blank" rel="sponsored nofollow noopener" style="color: #1a73e8; font-weight: 600; text-decoration: none;">도고 강아지 카시트 쿠팡에서 보기</a></p>
+
 ## 5. 올림픽공원 — 서울 동남권 최대 가을 산책지
 
 **위치**: 서울 송파구 올림픽로 424  
@@ -153,6 +160,20 @@ imageCreditUrl: https://unsplash.com
 1. **즉시 먹은 것의 사진을 찍어둡니다** (수의사 진단에 중요)
 2. 억지로 토하게 하지 말고 **30분 이내에 가까운 동물병원을 방문**합니다
 3. 구토, 경련, 호흡곤란이 나타나면 **24시 응급 동물병원**으로 이동합니다
+
+## 겨울 산책·나들이 준비물
+
+단풍철이 지나도 체크리스트의 체온 관리와 물·간식 항목은 겨울 산책에 그대로 쓰입니다.
+
+겨울 산책은 아침·저녁 기온이 영하로 떨어지니 옷이 먼저입니다. 바잇미 발열 하네스 패딩은 하네스와 패딩이 하나라 목줄을 바로 걸 수 있고, 가격은 4만원대입니다.
+
+<p style="margin: 0 0 0.6rem;"><a href="https://link.coupang.com/a/jnXiXDZCG4" target="_blank" rel="sponsored nofollow noopener" style="color: #1a73e8; font-weight: 600; text-decoration: none;">바잇미 발열 하네스 패딩 쿠팡에서 보기</a></p>
+
+추워도 걷다 보면 물을 찾습니다. 딩동펫 2in1 휴대용 물병은 물통과 그릇이 붙어 있어 한 손으로 줄 수 있고, 가격은 5천원대입니다.
+
+<p style="margin: 0 0 0.6rem;"><a href="https://link.coupang.com/a/jnXhLYwaGW" target="_blank" rel="sponsored nofollow noopener" style="color: #1a73e8; font-weight: 600; text-decoration: none;">딩동펫 휴대용 물병 쿠팡에서 보기</a></p>
+
+<!-- 리드줄 링크 자리: 길이 옵션 확인 후 넣음 -->
 
 ## 한 줄 요약
 
